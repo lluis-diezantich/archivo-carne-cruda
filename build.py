@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 import shutil
@@ -65,12 +66,31 @@ def load(root=HERE):
         tsv = (root / "episodes.tsv").read_text(encoding="utf-8")
     except OSError as err:
         raise BuildError(f"episodes.tsv: {err}") from err
-    return taxonomy, parse_episodes(tsv, tags, valid_ids(taxonomy))
+    eps = parse_episodes(tsv, tags, valid_ids(taxonomy))
+    orphans = sorted(set(tags) - {e["u"] for e in eps})
+    return taxonomy, eps, orphans
+
+
+def version(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:10]
+
+
+def stamp(out):
+    data = version(out / "data.json")
+    js = out / "app.js"
+    js.write_text(
+        js.read_text(encoding="utf-8").replace('"data.json"', f'"data.json?v={data}"'), encoding="utf-8"
+    )
+    page = out / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for name in ("app.css", "app.js"):
+        html = html.replace(f'"{name}"', f'"{name}?v={version(out / name)}"')
+    page.write_text(html, encoding="utf-8")
 
 
 def build(root=HERE, out=None):
     out = out or root / "site"
-    taxonomy, eps = load(root)
+    taxonomy, eps, orphans = load(root)
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(HERE / "src", out)
@@ -78,17 +98,23 @@ def build(root=HERE, out=None):
     (out / "data.json").write_text(
         json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
     )
-    return eps
+    stamp(out)
+    return eps, orphans
 
 
 def stats():
-    taxonomy, eps = load()
+    taxonomy, eps, orphans = load()
     c = Counter(s for e in eps for s in e["s"])
     for t in taxonomy:
         print(t["label"])
         for s in t["subs"]:
             print(f"  {c[s['id']]:5}  {s['label']}")
-    print(f"untagged: {sum(1 for e in eps if not e['s'])}")
+    untagged = [e for e in eps if not e["s"]]
+    print(f"untagged: {len(untagged)}")
+    for e in untagged:
+        print(f"  {e['d']}  {e['t']}  {e['u']}")
+    if orphans:
+        print(f"tags for unknown episodes: {len(orphans)}")
 
 
 def main():
@@ -96,8 +122,12 @@ def main():
         if "--stats" in sys.argv:
             stats()
         else:
-            eps = build()
+            eps, orphans = build()
             print(f"wrote site/ with {len(eps)} episodes")
+            for url in orphans:
+                print(
+                    f"warning: tags.json has tags for an episode not in episodes.tsv: {url}", file=sys.stderr
+                )
     except BuildError as err:
         sys.exit(f"build failed: {err}")
 

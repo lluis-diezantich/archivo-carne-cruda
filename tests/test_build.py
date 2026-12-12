@@ -43,10 +43,21 @@ def test_build_writes_site(tmp_path):
     (tmp_path / "tags.json").write_text(json.dumps({URL: ["history.memory"]}), encoding="utf-8")
     (tmp_path / "episodes.tsv").write_text(f"2020-01-01\tT\t{URL}\n", encoding="utf-8")
     out = tmp_path / "site"
-    build.build(tmp_path, out)
+    _, orphans = build.build(tmp_path, out)
+    assert orphans == []
     data = json.loads((out / "data.json").read_text(encoding="utf-8"))
     assert data["episodes"][0]["s"] == ["history.memory"]
-    assert {"index.html", "app.js", "app.css"} <= {p.name for p in out.iterdir()}
+    html = (out / "index.html").read_text(encoding="utf-8")
+    assert '"app.css?v=' in html and '"app.js?v=' in html
+    assert '"data.json?v=' in (out / "app.js").read_text(encoding="utf-8")
+
+
+def test_load_reports_orphan_tags(tmp_path):
+    (tmp_path / "taxonomy.json").write_text(json.dumps(TAXONOMY), encoding="utf-8")
+    gone = "https://www.ivoox.com/gone.html"
+    (tmp_path / "tags.json").write_text(json.dumps({URL: [], gone: ["history.memory"]}), encoding="utf-8")
+    (tmp_path / "episodes.tsv").write_text(f"2020-01-01\tT\t{URL}\n", encoding="utf-8")
+    assert build.load(tmp_path)[2] == [gone]
 
 
 def test_missing_file_is_a_build_error(tmp_path):
@@ -55,5 +66,5 @@ def test_missing_file_is_a_build_error(tmp_path):
 
 
 def test_real_data_is_valid():
-    taxonomy, eps = build.load()
+    taxonomy, eps, orphans = build.load()
     assert len(eps) > 2000

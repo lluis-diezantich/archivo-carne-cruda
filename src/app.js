@@ -182,6 +182,12 @@ function toggleTheme(t) {
   refresh();
 }
 
+function addSub(s) {
+  state.themes.add(themeOf(s));
+  state.subs.add(s);
+  refresh();
+}
+
 function toggleSub(s) {
   state.themes.add(themeOf(s));
   state.subs.has(s) ? state.subs.delete(s) : state.subs.add(s);
@@ -202,6 +208,13 @@ function resetAll() {
   state.year = null;
   setQuery("");
   refresh();
+}
+
+function showSummary() {
+  const p = $("panel");
+  const stickyTop = parseFloat(getComputedStyle(p).top) || 0;
+  const y = $("summary").getBoundingClientRect().top + scrollY - p.offsetHeight - stickyTop - 12;
+  scrollTo({ top: Math.max(0, y) });
 }
 
 function fitPanel() {
@@ -254,23 +267,24 @@ $("years").onclick = ev => {
 $("list").onclick = ev => {
   const b = ev.target.closest(".tag");
   if (!b) return;
-  toggleSub(b.dataset.s);
-  $("summary").scrollIntoView({ block: "start" });
+  addSub(b.dataset.s);
+  showSummary();
 };
 $("summary").onclick = ev => {
   const b = ev.target.closest(".pill");
   if (b) removeFilter(b.dataset.x);
 };
 $("more").onclick = ev => {
-  if (ev.target.closest("#moreBtn")) {
-    state.shown += PAGE;
-    renderList();
-  }
+  if (!ev.target.closest("#moreBtn")) return;
+  const first = state.shown;
+  state.shown += PAGE;
+  renderList();
+  $("list").querySelectorAll(".row a.title")[first]?.focus();
 };
 $("reset").onclick = resetAll;
 $("done").onclick = () => {
   setOpen(false);
-  $("summary").scrollIntoView({ block: "start" });
+  showSummary();
 };
 $("q").oninput = ev => {
   clearTimeout(timer);

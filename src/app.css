@@ -434,7 +434,6 @@ button {
   margin: 0 max(28px, calc((100% - 1180px) / 2));
 }
 .summary {
-  scroll-margin-top: 90px;
   display: flex;
   align-items: center;
   gap: 10px;

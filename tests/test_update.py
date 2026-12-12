@@ -1,3 +1,4 @@
+import urllib.error
 from pathlib import Path
 
 import pytest
@@ -64,3 +65,12 @@ def test_update_respects_robots(tmp_path):
     tsv.write_text("", encoding="utf-8")
     with pytest.raises(update.UpdateError, match="robots"):
         update.update(tsv, fake_get({1: PAGE}, ROBOTS_BLOCKED), delay=0)
+
+
+def test_network_errors_become_update_errors(monkeypatch):
+    def boom(*args, **kwargs):
+        raise urllib.error.URLError("offline")
+
+    monkeypatch.setattr(update.urllib.request, "urlopen", boom)
+    with pytest.raises(update.UpdateError, match="could not fetch"):
+        update.fetch(update.ROBOTS)

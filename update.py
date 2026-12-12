@@ -2,6 +2,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 import urllib.robotparser
 from pathlib import Path
@@ -23,8 +24,11 @@ class UpdateError(Exception):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8")
+    except (urllib.error.URLError, TimeoutError, UnicodeDecodeError) as err:
+        raise UpdateError(f"could not fetch {url}: {err}") from err
 
 
 def allowed(url, robots_txt):

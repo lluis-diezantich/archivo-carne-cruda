@@ -55,12 +55,19 @@
             stroke="currentColor"
             stroke-width="2.2"
             stroke-linecap="round"
+            aria-hidden="true"
           >
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" />
           </svg>
-          <input type="search" id="q" placeholder="Buscar en títulos…" autocomplete="off" />
-          <kbd>/</kbd>
+          <input
+            type="search"
+            id="q"
+            placeholder="Buscar en títulos…"
+            aria-label="Buscar en títulos"
+            autocomplete="off"
+          />
+          <kbd aria-hidden="true">/</kbd>
         </label>
       </div>
       <div class="chips themes" id="chips"></div>
@@ -75,7 +82,7 @@
     </div>
 
     <main class="wrap">
-      <div class="summary" id="summary"></div>
+      <div class="summary" id="summary" aria-live="polite">Cargando episodios…</div>
       <div class="grid" id="list"></div>
       <div class="more" id="more"></div>
     </main>

@@ -69,6 +69,47 @@ test("no horizontal overflow", async ({ page }) => {
   expect(overflow).toBeLessThanOrEqual(0);
 });
 
+test("search box has a readable name", async ({ page }) => {
+  await expect(page.getByRole("searchbox", { name: "Buscar en títulos" })).toBeVisible();
+});
+
+test("show more keeps keyboard focus in the list", async ({ page }) => {
+  await page.locator("#moreBtn").focus();
+  await page.keyboard.press("Enter");
+  await expect(rows(page)).toHaveCount(50);
+  await expect(page.locator("#list .row").nth(25).locator("a.title")).toBeFocused();
+});
+
+async function summaryVisible(page) {
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () =>
+          document.getElementById("summary").getBoundingClientRect().top -
+          document.getElementById("panel").getBoundingClientRect().bottom,
+      ),
+    )
+    .toBeGreaterThanOrEqual(0);
+}
+
+test("tag in the list adds the filter and shows the count", async ({ page }) => {
+  const tag = page.locator("#list .row").nth(10).locator(".tag").first();
+  const id = await tag.getAttribute("data-s");
+  await tag.click();
+  await expect(page.locator(`#summary .pill[data-x="${id}"]`)).toBeVisible();
+  await summaryVisible(page);
+  await page.locator(`#list .tag[data-s="${id}"]`).first().click();
+  await expect(page.locator(`#summary .pill[data-x="${id}"]`)).toBeVisible();
+});
+
+test("closing the phone panel shows the count", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "phone only");
+  await page.mouse.wheel(0, 2000);
+  await page.locator("#xpand").click();
+  await page.locator("#done").click();
+  await summaryVisible(page);
+});
+
 async function seriousViolations(page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   return violations

@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- Search box has a proper name for screen readers; "Mostrar más" keeps keyboard focus in the list.
+- After closing the phone panel or tapping a tag, the episode count is no longer hidden under the panel.
+- Tapping a tag in the list only adds that filter, never removes it.
+- "Cargando episodios…" while the data loads.
+- Built files get a content hash in their links, so a deploy never mixes old and new files.
+- `update.py` reports network errors clearly; `build.py` warns about tags for unknown episodes and `--stats` lists untagged episodes.
+- The Pages workflow runs the Python tests before deploying.
+
 ## 0.3.0 (2026-12-12)
 
 - Weekly update: `update.py` fetches new episodes from iVoox and a workflow opens a pull request with them.

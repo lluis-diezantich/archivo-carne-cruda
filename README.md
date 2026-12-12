@@ -21,7 +21,7 @@ The page loads `data.json`, so it needs a local server; opening `site/index.html
 - `taxonomy.json`: 13 themes and 68 subthemes, with Spanish labels
 - `tags.json`: 1–3 subthemes per episode, keyed by iVoox link; tagged by Claude from the titles
 - `src/`: the page (`index.html`, `app.css`, `app.js`); `build.py` copies it to `site/` and writes `site/data.json`
-- `build.py`: checks the data and builds the site; `--stats` prints episodes per subtheme and how many are untagged
+- `build.py`: checks the data and builds the site; `--stats` prints episodes per subtheme and lists untagged episodes
 - `update.py`: adds new episodes from iVoox to `episodes.tsv`
 
 ## Development
