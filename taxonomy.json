@@ -1,0 +1,352 @@
+[
+  {
+    "id": "politics",
+    "label": "Política española",
+    "subs": [
+      {
+        "id": "politics.elections",
+        "label": "Elecciones y partidos"
+      },
+      {
+        "id": "politics.government",
+        "label": "Gobierno y leyes"
+      },
+      {
+        "id": "politics.left",
+        "label": "La izquierda (PSOE, Podemos, Sumar...)"
+      },
+      {
+        "id": "politics.corruption-courts",
+        "label": "Corrupción y tribunales"
+      },
+      {
+        "id": "politics.monarchy",
+        "label": "Monarquía"
+      },
+      {
+        "id": "politics.regions",
+        "label": "Cataluña, Euskadi y otras comunidades"
+      },
+      {
+        "id": "politics.police-repression",
+        "label": "Policía, cárceles y represión"
+      },
+      {
+        "id": "politics.activism",
+        "label": "Protesta y activismo"
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "label": "Vivienda y trabajo",
+    "subs": [
+      {
+        "id": "work.housing",
+        "label": "Vivienda y desahucios"
+      },
+      {
+        "id": "work.jobs",
+        "label": "Empleo, huelgas y sindicatos"
+      },
+      {
+        "id": "work.economy",
+        "label": "Economía, desigualdad y ricos"
+      },
+      {
+        "id": "work.public-services",
+        "label": "Servicios públicos y Estado del bienestar"
+      }
+    ]
+  },
+  {
+    "id": "world",
+    "label": "Internacional",
+    "subs": [
+      {
+        "id": "world.palestine-israel",
+        "label": "Palestina e Israel"
+      },
+      {
+        "id": "world.middle-east",
+        "label": "Oriente Medio y Asia"
+      },
+      {
+        "id": "world.ukraine-russia",
+        "label": "Ucrania y Rusia"
+      },
+      {
+        "id": "world.us",
+        "label": "Estados Unidos y Trump"
+      },
+      {
+        "id": "world.latin-america",
+        "label": "América Latina"
+      },
+      {
+        "id": "world.sahara-morocco",
+        "label": "Sáhara Occidental y Marruecos"
+      },
+      {
+        "id": "world.africa",
+        "label": "África"
+      },
+      {
+        "id": "world.europe",
+        "label": "Europa y UE"
+      },
+      {
+        "id": "world.geopolitics",
+        "label": "Guerra y geopolítica"
+      }
+    ]
+  },
+  {
+    "id": "feminism",
+    "label": "Feminismo y LGTBI",
+    "subs": [
+      {
+        "id": "feminism.violence",
+        "label": "Violencia machista y abusos"
+      },
+      {
+        "id": "feminism.body-reproduction",
+        "label": "Aborto, maternidad y cuerpo"
+      },
+      {
+        "id": "feminism.sex-love",
+        "label": "Sexo, amor y relaciones"
+      },
+      {
+        "id": "feminism.lgtbi",
+        "label": "LGTBI y trans"
+      },
+      {
+        "id": "feminism.movement",
+        "label": "Movimiento feminista"
+      },
+      {
+        "id": "feminism.masculinity",
+        "label": "Masculinidad y machismo"
+      }
+    ]
+  },
+  {
+    "id": "migration",
+    "label": "Migración y racismo",
+    "subs": [
+      {
+        "id": "migration.borders",
+        "label": "Fronteras y migrantes"
+      },
+      {
+        "id": "migration.racism",
+        "label": "Racismo y antirracismo"
+      },
+      {
+        "id": "migration.roma",
+        "label": "Pueblo gitano"
+      }
+    ]
+  },
+  {
+    "id": "climate",
+    "label": "Clima y mundo rural",
+    "subs": [
+      {
+        "id": "climate.climate",
+        "label": "Cambio climático"
+      },
+      {
+        "id": "climate.energy",
+        "label": "Energía y minería"
+      },
+      {
+        "id": "climate.disasters",
+        "label": "Agua, incendios y catástrofes"
+      },
+      {
+        "id": "climate.nature",
+        "label": "Animales y naturaleza"
+      },
+      {
+        "id": "climate.rural",
+        "label": "España rural"
+      },
+      {
+        "id": "climate.food",
+        "label": "Alimentación y agricultura"
+      },
+      {
+        "id": "climate.tourism-cities",
+        "label": "Turismo y ciudades"
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "label": "Historia y memoria",
+    "subs": [
+      {
+        "id": "history.franco-memory",
+        "label": "Franquismo y memoria histórica"
+      },
+      {
+        "id": "history.republic-civil-war",
+        "label": "República y Guerra Civil"
+      },
+      {
+        "id": "history.transition",
+        "label": "La Transición"
+      },
+      {
+        "id": "history.colonialism",
+        "label": "Colonialismo y esclavitud"
+      },
+      {
+        "id": "history.ancient-medieval",
+        "label": "Antigüedad y Edad Media"
+      },
+      {
+        "id": "history.eta-gal",
+        "label": "ETA y GAL"
+      },
+      {
+        "id": "history.womens-history",
+        "label": "Historia de las mujeres"
+      },
+      {
+        "id": "history.other",
+        "label": "Otra historia"
+      }
+    ]
+  },
+  {
+    "id": "media",
+    "label": "Ultraderecha y medios",
+    "subs": [
+      {
+        "id": "media.far-right",
+        "label": "Ultraderecha"
+      },
+      {
+        "id": "media.disinformation",
+        "label": "Bulos y desinformación"
+      },
+      {
+        "id": "media.journalism",
+        "label": "Periodismo y medios"
+      },
+      {
+        "id": "media.social-media",
+        "label": "Redes sociales y cultura de internet"
+      }
+    ]
+  },
+  {
+    "id": "science",
+    "label": "Ciencia, tecnología y salud",
+    "subs": [
+      {
+        "id": "science.tech",
+        "label": "IA y tecnología"
+      },
+      {
+        "id": "science.health",
+        "label": "Salud y sanidad"
+      },
+      {
+        "id": "science.mental-health",
+        "label": "Salud mental"
+      },
+      {
+        "id": "science.drugs",
+        "label": "Drogas"
+      },
+      {
+        "id": "science.science",
+        "label": "Ciencia y espacio"
+      }
+    ]
+  },
+  {
+    "id": "culture",
+    "label": "Cultura",
+    "subs": [
+      {
+        "id": "culture.music",
+        "label": "Música"
+      },
+      {
+        "id": "culture.film-tv",
+        "label": "Cine y televisión"
+      },
+      {
+        "id": "culture.books",
+        "label": "Libros y escritores"
+      },
+      {
+        "id": "culture.art-theater",
+        "label": "Arte, cómic y teatro"
+      },
+      {
+        "id": "culture.comedy",
+        "label": "Cómicos y humoristas"
+      },
+      {
+        "id": "culture.sports",
+        "label": "Deporte"
+      },
+      {
+        "id": "culture.radio-podcasts",
+        "label": "Radio y pódcast"
+      }
+    ]
+  },
+  {
+    "id": "ideas",
+    "label": "Ideas y sociedad",
+    "subs": [
+      {
+        "id": "ideas.philosophy",
+        "label": "Filosofía y ensayo"
+      },
+      {
+        "id": "ideas.generations",
+        "label": "Jóvenes y generaciones"
+      },
+      {
+        "id": "ideas.society",
+        "label": "Sociedad y formas de vida"
+      },
+      {
+        "id": "ideas.religion",
+        "label": "Religión"
+      }
+    ]
+  },
+  {
+    "id": "humor",
+    "label": "Secciones de humor",
+    "subs": [
+      {
+        "id": "humor.sections",
+        "label": "Debatuiter, Cousas de Antía, Alpilpil..."
+      }
+    ]
+  },
+  {
+    "id": "show",
+    "label": "Sobre el programa",
+    "subs": [
+      {
+        "id": "show.year-review",
+        "label": "Resúmenes del año y lo mejor"
+      },
+      {
+        "id": "show.meta",
+        "label": "Novedades, especiales y giras"
+      }
+    ]
+  }
+]

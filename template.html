@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archivo Carne Cruda</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --surface: #ffffff; --surface-2: #efede8; --fg: #18181b; --muted: #71717a;
+    --line: rgba(24, 24, 27, .08); --accent: #d4342a; --accent-ink: #fff;
+    --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04);
+    --shadow-hover: 0 2px 4px rgba(0,0,0,.06), 0 12px 32px rgba(0,0,0,.08);
+    --radius: 14px; --sat: 62%; --lit: 46%; --tint: 94%;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0e10; --surface: #18181b; --surface-2: #232327; --fg: #f4f4f5; --muted: #a1a1aa;
+      --line: rgba(255,255,255,.08); --accent: #ff5a4e;
+      --shadow: 0 1px 2px rgba(0,0,0,.4); --shadow-hover: 0 8px 28px rgba(0,0,0,.5);
+      --sat: 70%; --lit: 68%; --tint: 18%;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 15px/1.5 ui-sans-serif, -apple-system, "SF Pro Text", "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  button { font: inherit; color: inherit; }
+
+  .hero { padding: 36px 28px 22px; }
+  .hero-inner, .wrap { max-width: 1180px; margin: 0 auto; }
+  .hero-inner { display: flex; justify-content: space-between; align-items: flex-end; gap: 18px 40px; flex-wrap: wrap; }
+  .hero h1 { margin: 0 0 6px; font-size: clamp(30px, 5vw, 46px); line-height: 1.05; letter-spacing: -.025em; font-weight: 800; color: var(--fg); }
+  .hero h1::after { content: "."; color: var(--accent); }
+  .note { margin: 0; font-size: 12.5px; color: var(--muted); max-width: 460px; }
+  .side { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; font-size: 13px; }
+  .side .nums { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .side .nums b { color: var(--fg); font-weight: 600; }
+  .side nav { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 8px 16px; }
+  .side nav a { color: var(--muted); text-decoration: none; transition: color .12s, background .12s; }
+  .side nav a.web { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); font-weight: 600; }
+  .side nav a.support { color: var(--fg); font-weight: 500; }
+  .side nav a.web:hover { color: var(--fg); }
+  .side nav a.support:hover { color: var(--accent); }
+  .icons { display: inline-flex; gap: 2px; }
+  .icons a.ico { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; }
+  .icons a.ico:hover { color: var(--fg); background: var(--surface-2); }
+
+  .panel {
+    position: sticky; top: 0; z-index: 5; margin: 0 max(28px, calc((100% - 1180px) / 2));
+    background: color-mix(in srgb, var(--surface) 86%, transparent);
+    backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 16px 18px 12px;
+  }
+  .panel.stuck { border-radius: 0 0 18px 18px; }
+  .top { display: flex; gap: 10px 18px; align-items: center; flex-wrap: wrap; }
+  .search { position: relative; flex: 1 1 280px; }
+  .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+  .search input {
+    width: 100%; padding: 11px 44px 11px 38px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--fg); font: inherit; outline: none; transition: border-color .15s, box-shadow .15s;
+  }
+  .search input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+  .search kbd {
+    position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font: 11px ui-monospace, monospace;
+    color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; background: var(--surface-2);
+  }
+  .toggle { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
+  .toggle input { display: none; }
+  .toggle i { width: 32px; height: 18px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); position: relative; transition: background .2s; }
+  .toggle i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--muted); transition: transform .2s, background .2s; }
+  .toggle input:checked + i { background: var(--accent); border-color: transparent; }
+  .toggle input:checked + i::after { transform: translateX(14px); background: #fff; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 2px 2px; }
+  .chip {
+    --c: hsl(var(--h) var(--sat) var(--lit)); --t: hsl(var(--h) 70% var(--tint));
+    flex: none; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap;
+    border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 500;
+    transition: transform .12s, background .15s, border-color .15s;
+  }
+  .chip:hover { transform: translateY(-1px); border-color: var(--c); }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .chip .n { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .chip.on { background: var(--c); border-color: var(--c); color: #fff; }
+  .chip.on .dot { background: #fff; }
+  .chip.on .n { color: rgba(255,255,255,.8); }
+  .chip.zero { opacity: .4; }
+  .subs { padding-top: 10px; margin-top: 8px; border-top: 1px dashed var(--line); }
+  .subs:empty { display: none; }
+  .subs .chip { font-size: 12px; padding: 4px 10px; background: var(--t); border-color: transparent; }
+  .subs .chip.on { background: var(--c); }
+
+  .bar { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-top: 12px; }
+  .years { flex: 1; display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+  .yr { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .yr i { width: 100%; border-radius: 4px 4px 1px 1px; background: var(--accent); opacity: .28; min-height: 2px; transition: opacity .15s, height .25s; }
+  .yr.on i { opacity: .9; }
+  .yr:hover i { opacity: 1; }
+  .yr span { font-size: 10px; color: var(--muted); margin-top: 3px; font-variant-numeric: tabular-nums; }
+  .yr::before {
+    content: attr(data-tip); position: absolute; bottom: calc(100% + 4px); padding: 3px 7px; border-radius: 6px; font-size: 11px;
+    background: var(--fg); color: var(--bg); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .12s;
+  }
+  .yr:hover::before { opacity: 1; }
+  .reset { border: 0; background: none; color: var(--accent); cursor: pointer; font-size: 13px; font-weight: 600; padding: 4px 0; white-space: nowrap; }
+  .reset[hidden] { display: none; }
+
+  .wrap { padding: 22px 28px 60px; }
+  .summary { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; color: var(--muted); font-size: 14px; }
+  .summary strong { color: var(--fg); font-size: 18px; font-variant-numeric: tabular-nums; }
+  .pill {
+    --c: hsl(var(--h) var(--sat) var(--lit)); display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 99px; padding: 3px 6px 3px 10px; cursor: pointer;
+  }
+  .pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+  .pill span { width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font-size: 11px; }
+  .pill:hover span { background: var(--accent); color: #fff; }
+
+  .grid { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .row {
+    --c: hsl(var(--h) var(--sat) var(--lit)); display: grid; grid-template-columns: 110px 1fr; gap: 4px 18px;
+    padding: 12px 18px; border-top: 1px solid var(--line); transition: background .12s;
+  }
+  .row:first-child { border-top: 0; }
+  .row:hover { background: color-mix(in srgb, var(--c) 6%, var(--surface)); }
+  .row time {
+    display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted);
+    font-variant-numeric: tabular-nums; font-weight: 500; padding-top: 2px; white-space: nowrap;
+  }
+  .row time::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--c); }
+  .row a.title { color: var(--fg); text-decoration: none; font-weight: 550; line-height: 1.4; }
+  .row a.title:hover { color: var(--c); text-decoration: underline; text-underline-offset: 3px; }
+  .tags { grid-column: 2; display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag {
+    --c: hsl(var(--h) var(--sat) var(--lit)); --t: hsl(var(--h) 70% var(--tint));
+    font-size: 11.5px; font-weight: 500; color: var(--c); background: var(--t); border: 0; border-radius: 6px; padding: 2px 8px; cursor: pointer;
+  }
+  .tag:hover { background: var(--c); color: #fff; }
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+  .empty b { display: block; font-size: 18px; color: var(--fg); margin-bottom: 4px; }
+  .more { display: flex; justify-content: center; margin-top: 24px; }
+  .more button {
+    border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 20px; cursor: pointer;
+    font-weight: 600; box-shadow: var(--shadow); transition: transform .12s;
+  }
+  .more button:hover { transform: translateY(-1px); }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+  @media (max-width: 640px) {
+    .hero { padding: 24px 18px 16px; }
+    .side { align-items: flex-start; }
+    .side nav { justify-content: flex-start; }
+    .panel { margin: 0 10px; padding: 12px; }
+    .wrap { padding: 18px 12px 48px; }
+    .row { grid-template-columns: 1fr; }
+    .tags { grid-column: 1; }
+    .search kbd { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <h1>Archivo Carne Cruda</h1>
+      <p class="note">Proyecto personal de un oyente, sin ánimo de lucro y sin ninguna relación oficial con Carne Cruda. Hecho para explorar el archivo.</p>
+    </div>
+    <div class="side">
+      <div class="nums" id="stats"></div>
+      <nav><a class="web" href="https://www.eldiario.es/carnecruda/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Web del programa</a><span class="icons"><a class="ico" href="https://x.com/carnecrudaradio" target="_blank" rel="noopener" title="X" aria-label="X"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a class="ico" href="https://bsky.app/profile/carnecrudaradio.bsky.social" target="_blank" rel="noopener" title="Bluesky" aria-label="Bluesky"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg></a><a class="ico" href="https://www.instagram.com/carnecruda/" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a class="ico" href="https://www.tiktok.com/@carnecrudaradio" target="_blank" rel="noopener" title="TikTok" aria-label="TikTok"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="ico" href="https://www.youtube.com/@CarneCrudaCC" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a class="ico" href="https://t.me/carnecruda" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a><a class="ico" href="https://www.ivoox.com/en/podcast-carne-cruda-programas_sq_f157350_1.html" target="_blank" rel="noopener" title="iVoox" aria-label="iVoox"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></a></span><a class="web support" href="https://carnecruda.es/hazte_productor/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Hazte productor/a</a></nav>
+    </div>
+  </div>
+</section>
+
+<div class="panel" id="panel">
+  <div class="top">
+    <label class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="Buscar en títulos…" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="chips subs" id="subs"></div>
+  <div class="bar">
+    <div class="years" id="years"></div>
+    <button class="reset" id="reset" hidden>Limpiar filtros</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="summary" id="summary"></div>
+  <div class="grid" id="list"></div>
+  <div class="more" id="more"></div>
+</main>
+
+<script>
+const EPS = /*DATA*/[];
+const TAXONOMY = /*TAXONOMY*/[];
+const PAGE = 150;
+const state = { themes: new Set(), subs: new Set(), year: null, q: "", rep: true, shown: PAGE };
+const $ = id => document.getElementById(id);
+const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const LABEL = {}, HUE = {};
+TAXONOMY.forEach((t, i) => {
+  HUE[t.id] = Math.round((i * 360) / TAXONOMY.length + 8) % 360;
+  LABEL[t.id] = t.label;
+  t.subs.forEach(s => { LABEL[s.id] = s.label; });
+});
+const themeOf = id => id.split(".")[0];
+const hue = id => HUE[themeOf(id)] ?? 0;
+const fmt = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", year: "numeric" });
+EPS.forEach(e => {
+  e.f = fold(e.t); e.y = e.d.slice(0, 4); e.th = [...new Set(e.s.map(themeOf))];
+  e.nice = fmt.format(new Date(e.d + "T12:00:00"));
+});
+const YEARS = [...new Set(EPS.map(e => e.y))].sort();
+$("stats").innerHTML = `<b>${EPS.length.toLocaleString("es-ES")}</b> episodios · <b>${YEARS[0]}–${YEARS[YEARS.length - 1]}</b> · <b>${TAXONOMY.length}</b> temas`;
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+function criteria() {
+  const out = [];
+  for (const t of state.themes) {
+    const picked = [...state.subs].filter(s => themeOf(s) === t);
+    if (picked.length) picked.forEach(s => out.push(e => e.s.includes(s)));
+    else out.push(e => e.th.includes(t));
+  }
+  return out;
+}
+
+function matches(e, skip) {
+  if (state.rep && e.rep) return false;
+  if (skip !== "year" && state.year && e.y !== state.year) return false;
+  if (state.q && !state.q.split(/\s+/).every(w => e.f.includes(w))) return false;
+  if (skip !== "themes") {
+    const c = criteria();
+    if (c.length && !c.some(f => f(e))) return false;
+  }
+  return true;
+}
+
+function renderChips() {
+  const base = EPS.filter(e => matches(e, "themes"));
+  $("chips").innerHTML = TAXONOMY.map(t => {
+    const n = base.filter(e => e.th.includes(t.id)).length;
+    const cls = state.themes.has(t.id) ? " on" : n ? "" : " zero";
+    return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-t="${t.id}"><span class="dot"></span>${t.label}<span class="n">${n}</span></button>`;
+  }).join("");
+  $("subs").innerHTML = TAXONOMY.filter(t => state.themes.has(t.id)).map(t => t.subs.map(s => {
+    const n = base.filter(e => e.s.includes(s.id)).length;
+    const cls = state.subs.has(s.id) ? " on" : n ? "" : " zero";
+    return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-s="${s.id}">${s.label}<span class="n">${n}</span></button>`;
+  }).join("")).join("");
+}
+
+function renderYears() {
+  const base = EPS.filter(e => matches(e, "year"));
+  const counts = YEARS.map(y => base.filter(e => e.y === y).length);
+  const max = Math.max(1, ...counts);
+  $("years").innerHTML = YEARS.map((y, i) =>
+    `<div class="yr${!state.year || state.year === y ? " on" : ""}" data-y="${y}" data-tip="${y} · ${counts[i]}">
+       <i style="height:${Math.max(2, (counts[i] / max) * 30)}px"></i><span>${y.slice(2)}</span></div>`).join("");
+}
+
+function renderSummary(total) {
+  const pills = [];
+  for (const t of state.themes) {
+    const picked = [...state.subs].filter(s => themeOf(s) === t);
+    (picked.length ? picked : [t]).forEach(id =>
+      pills.push(`<button class="pill" style="--h:${hue(id)}" data-x="${id}">${LABEL[id]}<span>✕</span></button>`));
+  }
+  if (state.year) pills.push(`<button class="pill" style="--h:4" data-x="year">${state.year}<span>✕</span></button>`);
+  if (state.q) pills.push(`<button class="pill" style="--h:220" data-x="q">“${esc($("q").value.trim())}”<span>✕</span></button>`);
+  $("summary").innerHTML = `<strong>${total.toLocaleString("es-ES")}</strong> episodios${pills.length ? " ·" : ""} ${pills.join("")}`;
+  $("reset").hidden = !pills.length;
+}
+
+function card(e) {
+  const main = e.s[0] ? hue(e.s[0]) : 0;
+  const tags = e.s.map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${s}">${LABEL[s] || s}</button>`).join("");
+  return `<div class="row" style="--h:${main}">
+    <time datetime="${e.d}">${e.nice}</time>
+    <a class="title" href="${e.u}" target="_blank" rel="noopener">${esc(e.t)}</a>
+    <div class="tags">${tags}</div>
+  </div>`;
+}
+
+function renderList() {
+  const hits = EPS.filter(e => matches(e));
+  renderSummary(hits.length);
+  $("list").innerHTML = hits.length
+    ? hits.slice(0, state.shown).map(card).join("")
+    : `<div class="empty" style="grid-column:1/-1"><b>Sin resultados</b>Prueba con menos filtros o con otra búsqueda.</div>`;
+  $("more").innerHTML = hits.length > state.shown ? `<button id="moreBtn">Mostrar más · quedan ${hits.length - state.shown}</button>` : "";
+}
+
+function render() { renderChips(); renderYears(); renderList(); }
+function refresh() { state.shown = PAGE; render(); }
+
+function toggleTheme(t) {
+  if (state.themes.has(t)) {
+    state.themes.delete(t);
+    [...state.subs].filter(s => themeOf(s) === t).forEach(s => state.subs.delete(s));
+  } else state.themes.add(t);
+  refresh();
+}
+
+function toggleSub(s) {
+  state.themes.add(themeOf(s));
+  state.subs.has(s) ? state.subs.delete(s) : state.subs.add(s);
+  refresh();
+}
+
+function removeFilter(x) {
+  if (x === "year") state.year = null;
+  else if (x === "q") { state.q = ""; $("q").value = ""; }
+  else if (x.includes(".")) state.subs.delete(x);
+  else { toggleTheme(x); return; }
+  refresh();
+}
+
+$("chips").onclick = ev => { const b = ev.target.closest(".chip"); if (b) toggleTheme(b.dataset.t); };
+$("subs").onclick = ev => { const b = ev.target.closest(".chip"); if (b) toggleSub(b.dataset.s); };
+$("list").onclick = ev => { const b = ev.target.closest(".tag"); if (b) { toggleSub(b.dataset.s); $("panel").scrollIntoView({ block: "start" }); } };
+$("summary").onclick = ev => { const b = ev.target.closest(".pill"); if (b) removeFilter(b.dataset.x); };
+$("years").onclick = ev => { const b = ev.target.closest(".yr"); if (!b) return; state.year = state.year === b.dataset.y ? null : b.dataset.y; refresh(); };
+$("more").onclick = ev => { if (ev.target.id === "moreBtn") { state.shown += PAGE; renderList(); } };
+let timer;
+$("q").oninput = ev => { clearTimeout(timer); timer = setTimeout(() => { state.q = fold(ev.target.value.trim()); refresh(); }, 120); };
+$("reset").onclick = () => { state.themes.clear(); state.subs.clear(); state.year = null; state.q = ""; $("q").value = ""; refresh(); };
+document.addEventListener("keydown", ev => {
+  if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); }
+  if (ev.key === "Escape" && document.activeElement === $("q")) { $("q").value = ""; state.q = ""; $("q").blur(); refresh(); }
+});
+new IntersectionObserver(([e]) => $("panel").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1] }).observe($("panel"));
+render();
+</script>
+</body>
+</html>
