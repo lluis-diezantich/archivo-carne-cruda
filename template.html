@@ -181,9 +181,11 @@
     .themes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 10px 12px 2px;
       -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
     .themes::-webkit-scrollbar { display: none; }
-    .themes .xpand { display: inline-flex; margin-right: 40px; }
+    .themes .xpand { display: inline-grid; place-items: center; padding: 0; width: 34px; height: 32px; }
+    .themes .chip:last-child { margin-right: 40px; }
     .panel.wide .themes { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; }
-    .panel.wide .themes .xpand { margin-right: 0; }
+    .panel.wide .themes .chip:last-child { margin-right: 0; }
+    .panel.wide .themes .xpand { color: var(--accent); }
     .yr::before { display: none; }
     .bar { flex-direction: column-reverse; align-items: stretch; gap: 6px; }
     .reset { align-self: flex-end; }
@@ -294,8 +296,11 @@ function renderChips() {
     const cls = state.themes.has(t.id) ? " on" : n ? "" : " zero";
     return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-t="${t.id}"><span class="dot"></span>${t.label}<span class="n">${n}</span></button>`;
   }).join("");
-  row.insertAdjacentHTML("beforeend",
-    `<button class="chip xpand" id="xpand">${$("panel").classList.contains("wide") ? "Menos ▴" : `Ver todos · ${TAXONOMY.length} ▾`}</button>`);
+  const wide = $("panel").classList.contains("wide");
+  row.insertAdjacentHTML("afterbegin",
+    `<button class="chip xpand" id="xpand" aria-expanded="${wide}" aria-label="${wide ? "Ver menos temas" : "Ver todos los temas"}" title="${wide ? "Ver menos" : "Ver todos"}">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${wide ? '<path d="m6 15 6-6 6 6"/>' : '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'}</svg>
+    </button>`);
   row.scrollLeft = keep;
   const on = row.querySelector(".chip.on");
   if (on && row.scrollWidth > row.clientWidth) {
