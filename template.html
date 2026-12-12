@@ -23,7 +23,7 @@
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
-    margin: 0; background: var(--bg); color: var(--fg);
+    overflow-x: clip; margin: 0; background: var(--bg); color: var(--fg);
     font: 15px/1.5 ui-sans-serif, -apple-system, "SF Pro Text", "Inter", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
@@ -89,6 +89,7 @@
   .chip.on .dot { background: #fff; }
   .chip.on .n { color: rgba(255,255,255,.8); }
   .chip.zero { opacity: .4; }
+  .xpand { display: none; background: var(--surface-2); border-color: transparent; color: var(--muted); font-weight: 600; }
   .subs { padding-top: 10px; margin-top: 8px; border-top: 1px dashed var(--line); }
   .subs:empty { display: none; }
   .subs .chip { font-size: 12px; padding: 4px 10px; background: var(--t); border-color: transparent; }
@@ -178,7 +179,10 @@
     .themes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 10px 12px 2px;
       -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
     .themes::-webkit-scrollbar { display: none; }
-    .themes .chip:last-child { margin-right: 40px; }
+    .themes .xpand { display: inline-flex; margin-right: 40px; }
+    .panel.wide .themes { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+    .panel.wide .themes .xpand { margin-right: 0; }
+    .yr::before { display: none; }
     .bar { flex-direction: column-reverse; align-items: stretch; gap: 6px; }
     .reset { align-self: flex-end; }
     .years { gap: 3px; height: 40px; }
@@ -286,6 +290,8 @@ function renderChips() {
     const cls = state.themes.has(t.id) ? " on" : n ? "" : " zero";
     return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-t="${t.id}"><span class="dot"></span>${t.label}<span class="n">${n}</span></button>`;
   }).join("");
+  row.insertAdjacentHTML("beforeend",
+    `<button class="chip xpand" id="xpand">${$("panel").classList.contains("wide") ? "Menos ▴" : `Ver todos · ${TAXONOMY.length} ▾`}</button>`);
   row.scrollLeft = keep;
   const on = row.querySelector(".chip.on");
   if (on && row.scrollWidth > row.clientWidth) {
@@ -374,7 +380,12 @@ function setOpen(open) {
 }
 $("ftoggle").onclick = () => setOpen(!$("panel").classList.contains("open"));
 $("done").onclick = () => { setOpen(false); $("summary").scrollIntoView({ block: "start" }); };
-$("chips").onclick = ev => { const b = ev.target.closest(".chip"); if (b) toggleTheme(b.dataset.t); };
+$("chips").onclick = ev => {
+  const b = ev.target.closest(".chip");
+  if (!b) return;
+  if (b.id === "xpand") { $("panel").classList.toggle("wide"); $("chips").scrollLeft = 0; renderChips(); return; }
+  toggleTheme(b.dataset.t);
+};
 $("subs").onclick = ev => { const b = ev.target.closest(".chip"); if (b) toggleSub(b.dataset.s); };
 $("list").onclick = ev => { const b = ev.target.closest(".tag"); if (b) { toggleSub(b.dataset.s); $("panel").scrollIntoView({ block: "start" }); } };
 $("summary").onclick = ev => { const b = ev.target.closest(".pill"); if (b) removeFilter(b.dataset.x); };
