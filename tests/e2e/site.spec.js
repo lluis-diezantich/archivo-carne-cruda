@@ -134,6 +134,41 @@ test("closing the phone panel shows the count", async ({ page, isMobile }) => {
   await summaryVisible(page);
 });
 
+test("search suggests tags, sections and guests", async ({ page }) => {
+  await page.locator("#q").fill("colonial");
+  const sug = page.locator('#suggest .sug[data-kind="s"]').first();
+  await expect(sug).toBeVisible();
+  const id = await sug.getAttribute("data-id");
+  await sug.click();
+  await expect(page.locator("#q")).toHaveValue("");
+  await expect(page.locator(`#summary .pill[data-x="${id}"]`)).toBeVisible();
+
+  await page.reload();
+  await page.locator("#q").fill("alba rico");
+  await page.locator('#suggest .sug[data-kind="g"]').first().click();
+  await expect(page.locator('#summary .pill[data-x="g:Santiago Alba Rico"]')).toBeVisible();
+  await expect(page.locator("#list .row").first()).toContainText("Santiago Alba");
+});
+
+test("section filter", async ({ page, isMobile }) => {
+  if (isMobile) await page.locator("#xpand").click();
+  await page.locator("#secgroup summary").click();
+  await page.locator('#secs [data-sec="puto-mikel"]').click();
+  await expect(page.locator('#summary .pill[data-x="sec:puto-mikel"]')).toBeVisible();
+  const titles = await page.locator("#list a.title").allTextContents();
+  expect(titles.length).toBeGreaterThan(0);
+  for (const t of titles) expect(t.toLowerCase().replace(/\s/g, "")).toContain("putomikel");
+});
+
+test("guest and section tags in the list add filters", async ({ page }) => {
+  const guest = page.locator("#list .tag.guest").first();
+  const name = await guest.getAttribute("data-g");
+  await guest.click();
+  await expect(page.locator(`#summary .pill[data-x="g:${name}"]`)).toBeVisible();
+  await page.locator("#list .tag.sec").first().click();
+  await expect(page.locator('#summary .pill[data-x^="sec:"]')).toBeVisible();
+});
+
 async function seriousViolations(page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   return violations
@@ -148,10 +183,14 @@ for (const colorScheme of ["light", "dark"]) {
     test("no serious accessibility problems", async ({ page, isMobile }) => {
       expect(await seriousViolations(page)).toEqual([]);
 
-      await page.locator('#chips [data-t="world"]').click();
       if (isMobile) await page.locator("#xpand").click();
+      await page.locator("#secgroup summary").click();
+      await page.locator('#secs [data-sec="derroteros"]').click();
+      await page.locator('#chips [data-t="world"]').click();
       await page.locator('#subs [data-s^="world."]').first().click();
-      await page.locator('#years [data-y="2020"]').click();
+      await page.locator('#years [data-y="2024"]').click();
+      await page.locator("#q").fill("al");
+      await expect(page.locator("#suggest .sug").first()).toBeVisible();
       expect(await seriousViolations(page)).toEqual([]);
     });
   });

@@ -322,6 +322,69 @@ button {
   border-color: var(--s);
 }
 
+.group {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+}
+.group summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  width: fit-content;
+}
+.group summary:hover {
+  color: var(--fg);
+}
+.secs {
+  padding-top: 8px;
+}
+.chip.sec,
+.secs .chip {
+  font-size: 12px;
+  padding: 4px 10px;
+}
+.chip.sec.on {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.suggest {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.suggest:empty {
+  display: none;
+}
+.sug {
+  --h: 0;
+  text-align: left;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  border: 1px dashed var(--line);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.sug small {
+  font-size: 10.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.sug:hover {
+  border-style: solid;
+  border-color: var(--fg);
+}
+
 .bar {
   display: flex;
   align-items: flex-end;
@@ -551,6 +614,20 @@ button {
   padding: 2px 8px;
   cursor: pointer;
 }
+.tag.sec {
+  background: var(--surface-2);
+  color: var(--fg);
+}
+.tag.guest {
+  background: none;
+  color: var(--muted);
+  padding-left: 2px;
+}
+.tag.sec:hover,
+.tag.guest:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
 .tag:hover {
   background: oklch(var(--solid) 0.13 calc(var(--h) + 22));
   color: var(--on-solid);
@@ -706,7 +783,15 @@ button {
     visibility: hidden;
   }
   .top {
+    flex-wrap: wrap;
+  }
+  .suggest {
     flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .sug {
+    flex: none;
   }
   .search {
     flex: 1 1 auto;

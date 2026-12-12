@@ -1,0 +1,167 @@
+[
+  {
+    "id": "derroteros",
+    "label": "Derroteros",
+    "match": ["^derroteros\\b"]
+  },
+  {
+    "id": "tomo-y-lomo",
+    "label": "Tomo y Lomo",
+    "match": ["\\btomo y lomo\\b"]
+  },
+  {
+    "id": "puto-mikel",
+    "label": "Puto Mikel",
+    "match": ["\\bputo ?mikel\\b"]
+  },
+  {
+    "id": "herstoricas",
+    "label": "Herstóricas",
+    "match": ["\\bherstoricas\\b"]
+  },
+  {
+    "id": "a-ciencias-y-a-locas",
+    "label": "A ciencias y a locas",
+    "match": ["\\ba ciencias y a locas\\b"]
+  },
+  {
+    "id": "mundo-a-distancia",
+    "label": "Mundo a distancia",
+    "match": ["\\bmundo a distancia\\b"]
+  },
+  {
+    "id": "sesion-continua",
+    "label": "Sesión continua",
+    "match": ["\\bsesion continua\\b"]
+  },
+  {
+    "id": "ensalada-tropical",
+    "label": "Ensalada tropical",
+    "match": ["\\bensalada tropical\\b"]
+  },
+  {
+    "id": "salvaje",
+    "label": "Salvaje",
+    "match": ["\\(salvaje\\b"]
+  },
+  {
+    "id": "planazo",
+    "label": "Planazo",
+    "match": ["\\((el )?planazo\\b"]
+  },
+  {
+    "id": "mundos-posibles",
+    "label": "Mundos posibles",
+    "match": ["\\bmundos posibles\\b"]
+  },
+  {
+    "id": "la-galeria",
+    "label": "La galería",
+    "match": ["\\(la galeria\\b"]
+  },
+  {
+    "id": "nido-de-rojos",
+    "label": "Nido de rojos",
+    "match": ["\\bnido de rojos\\b"]
+  },
+  {
+    "id": "hack-the-system",
+    "label": "Hack the system",
+    "match": ["\\bhack the system\\b"]
+  },
+  {
+    "id": "nuevo-mundo",
+    "label": "Nuevo mundo",
+    "match": ["\\(nuevo mundo\\b"]
+  },
+  {
+    "id": "documentales",
+    "label": "Documentales",
+    "match": ["\\(documental(es| sonoro)\\b"]
+  },
+  {
+    "id": "petazetas",
+    "label": "Petazetas",
+    "match": ["\\bpetazetas\\b"]
+  },
+  {
+    "id": "efecto-llamada",
+    "label": "Efecto llamada",
+    "match": ["\\befecto llamada\\b"]
+  },
+  {
+    "id": "temazo",
+    "label": "Temazo",
+    "match": ["\\(temazo\\b"]
+  },
+  {
+    "id": "deforme-semanal",
+    "label": "+ Deforme semanal",
+    "match": ["\\bdeforme semanal\\b"]
+  },
+  {
+    "id": "15m-el-podcast",
+    "label": "15M, el podcast",
+    "match": ["\\b15m,? el podcast\\b"]
+  },
+  {
+    "id": "un-podcast-para-unirlos",
+    "label": "Un podcast para unirlos a todos",
+    "match": ["\\bun podcast para unirlos a todos\\b"]
+  },
+  {
+    "id": "a-diestra-y-siniestra",
+    "label": "A diestra y siniestra",
+    "match": ["\\ba diestra y siniestra\\b"]
+  },
+  {
+    "id": "puro-cuento",
+    "label": "Puro cuento",
+    "match": ["\\(puro cuento\\b"]
+  },
+  {
+    "id": "toma-y-daca",
+    "label": "Toma y daca",
+    "match": ["\\btoma y daca\\b"]
+  },
+  {
+    "id": "hoja-de-router",
+    "label": "Hoja de router",
+    "match": ["\\bhoja de router\\b"]
+  },
+  {
+    "id": "amnistia",
+    "label": "Amnistía +",
+    "match": ["\\bamnistia \\+"]
+  },
+  {
+    "id": "carne-cruda-tour",
+    "label": "Carne Cruda Tour",
+    "match": ["\\bcarne ?cruda tour\\b"]
+  },
+  {
+    "id": "hora-25",
+    "label": "Carne Cruda en Hora 25",
+    "match": ["\\bhora 25\\b"]
+  },
+  {
+    "id": "companeros",
+    "label": "Compañeros",
+    "match": ["^\"?companeros\"?\\. episodio\\b"]
+  },
+  {
+    "id": "extra",
+    "label": "Carne Cruda Extra",
+    "match": ["\\bcarne ?cruda extra\\b"]
+  },
+  {
+    "id": "entrevista",
+    "label": "Entrevistas",
+    "match": ["\\((la )?entrevista\\)"]
+  },
+  {
+    "id": "programa-completo",
+    "label": "Programa completo",
+    "match": ["\\bprograma completo\\b"]
+  }
+]
