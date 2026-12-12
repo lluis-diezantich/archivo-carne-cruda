@@ -169,6 +169,39 @@ test("guest and section tags in the list add filters", async ({ page }) => {
   await expect(page.locator('#summary .pill[data-x^="sec:"]')).toBeVisible();
 });
 
+test("listened marks persist and can be hidden", async ({ page }) => {
+  const total0 = await total(page).textContent();
+  const second = rows(page).nth(1);
+  const title = await second.locator("a.title").textContent();
+  await second.locator(".check").click();
+  await expect(second).toHaveClass(/seen/);
+  await expect(page.locator("#hideSeen")).toContainText("1");
+
+  await page.reload();
+  await expect(rows(page).nth(1)).toHaveClass(/seen/);
+
+  await page.locator("#hideSeen").click();
+  await expect(page.locator("#hideSeen")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("#list a.title", { hasText: title })).toHaveCount(0);
+  expect(await total(page).textContent()).not.toBe(total0);
+
+  await page.reload();
+  await expect(page.locator("#hideSeen")).toHaveAttribute("aria-pressed", "true");
+  await page.locator("#hideSeen").click();
+  await page.locator("#list .row.seen .check").first().click();
+  await expect(page.locator("#list .row.seen")).toHaveCount(0);
+  await expect(total(page)).toHaveText(total0);
+});
+
+test("hiding while marking moves focus to the next episode", async ({ page }) => {
+  await rows(page).first().locator(".check").click();
+  await page.locator("#hideSeen").click();
+  const next = rows(page).first().locator(".check");
+  await next.focus();
+  await page.keyboard.press("Enter");
+  await expect(rows(page).first().locator(".check")).toBeFocused();
+});
+
 async function seriousViolations(page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   return violations
@@ -181,6 +214,7 @@ for (const colorScheme of ["light", "dark"]) {
     test.use({ colorScheme, reducedMotion: "reduce" });
 
     test("no serious accessibility problems", async ({ page, isMobile }) => {
+      await rows(page).first().locator(".check").click();
       expect(await seriousViolations(page)).toEqual([]);
 
       if (isMobile) await page.locator("#xpand").click();

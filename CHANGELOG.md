@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Listened marks: a check on each episode, saved in this browser; listened episodes are dimmed and can be hidden with "Ocultar escuchados".
 - Sections: 33 recurring sections (Puto Mikel, Derroteros, Tomo y Lomo…) found in the titles, as a filter in the panel and a tag on each episode.
 - Guests: 555 people across 701 episodes, shown on each episode and clickable as a filter.
 - Search suggests matching themes, subthemes, sections and guests as you type; picking one adds it as a filter.
