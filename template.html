@@ -7,7 +7,7 @@
 <style>
   :root {
     --bg: #f6f5f2; --surface: #ffffff; --surface-2: #efede8; --fg: #18181b; --muted: #71717a;
-    --line: rgba(24, 24, 27, .08); --accent: #d4342a; --accent-ink: #fff;
+    --line: rgba(24, 24, 27, .08); --accent: #d4342a;
     --shadow: 0 1px 2px rgba(0,0,0,.04), 0 4px 16px rgba(0,0,0,.04);
     --shadow-hover: 0 2px 4px rgba(0,0,0,.06), 0 12px 32px rgba(0,0,0,.08);
     --radius: 14px; --sat: 62%; --lit: 46%; --tint: 94%;
@@ -28,6 +28,7 @@
     -webkit-font-smoothing: antialiased;
   }
   button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   .hero { padding: 28px 28px 18px; }
   .hero-inner, .wrap { max-width: 1180px; margin: 0 auto; }
@@ -55,7 +56,6 @@
     backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
     border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 16px 18px 12px;
   }
-  .panel.stuck { border-radius: 0 0 18px 18px; }
   .top { display: flex; gap: 10px 18px; align-items: center; flex-wrap: wrap; }
   .search { position: relative; flex: 1 1 280px; }
   .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); }
@@ -68,12 +68,6 @@
     position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font: 11px ui-monospace, monospace;
     color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; background: var(--surface-2);
   }
-  .toggle { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
-  .toggle input { display: none; }
-  .toggle i { width: 32px; height: 18px; border-radius: 99px; background: var(--surface-2); border: 1px solid var(--line); position: relative; transition: background .2s; }
-  .toggle i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: var(--muted); transition: transform .2s, background .2s; }
-  .toggle input:checked + i { background: var(--accent); border-color: transparent; }
-  .toggle input:checked + i::after { transform: translateX(14px); background: #fff; }
 
   .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 2px 2px; }
   .chip {
@@ -97,7 +91,7 @@
 
   .bar { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; margin-top: 12px; }
   .years { flex: 1; display: flex; align-items: flex-end; gap: 3px; height: 44px; }
-  .yr { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .yr { border: 0; background: none; padding: 0; flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
   .yr i { width: 100%; border-radius: 4px 4px 1px 1px; background: var(--accent); opacity: .28; min-height: 2px; transition: opacity .15s, height .25s; }
   .yr.on i { opacity: .9; }
   .yr:hover i { opacity: 1; }
@@ -154,7 +148,6 @@
     font-weight: 600; box-shadow: var(--shadow); transition: transform .12s;
   }
   .more button:hover { transform: translateY(-1px); }
-  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
   @media (max-width: 640px) {
     .hero { padding: 18px 12px 12px; }
     .hero-inner { gap: 8px; }
@@ -239,29 +232,35 @@
 </footer>
 
 <script>
-const EPS = /*DATA*/[];
-const TAXONOMY = /*TAXONOMY*/[];
 const PAGE = 25;
-const state = { themes: new Set(), subs: new Set(), year: null, q: "", rep: true, shown: PAGE };
+const TAXONOMY = /*TAXONOMY*/[];
+const EPS = (/*DATA*/[]).filter(e => !e.rep);
 const $ = id => document.getElementById(id);
 const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const themeOf = id => id.split(".")[0];
+const fmt = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", year: "numeric" });
+const count = n => n.toLocaleString("es-ES");
+
 const LABEL = {}, HUE = {};
 TAXONOMY.forEach((t, i) => {
   HUE[t.id] = Math.round((i * 360) / TAXONOMY.length + 8) % 360;
   LABEL[t.id] = t.label;
   t.subs.forEach(s => { LABEL[s.id] = s.label; });
 });
-const themeOf = id => id.split(".")[0];
 const hue = id => HUE[themeOf(id)] ?? 0;
-const fmt = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", year: "numeric" });
+
 EPS.forEach(e => {
-  e.f = fold(e.t); e.y = e.d.slice(0, 4); e.th = [...new Set(e.s.map(themeOf))];
-  e.nice = fmt.format(new Date(e.d + "T12:00:00"));
+  e.f = fold(e.t);
+  e.y = e.d.slice(0, 4);
+  e.th = [...new Set(e.s.map(themeOf))];
+  e.nice = fmt.format(new Date(`${e.d}T12:00:00`));
 });
 const YEARS = [...new Set(EPS.map(e => e.y))].sort();
-const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
-function criteria() {
+const state = { themes: new Set(), subs: new Set(), year: null, q: "", raw: "", shown: PAGE };
+
+function themeTests() {
   const out = [];
   for (const t of state.themes) {
     const picked = [...state.subs].filter(s => themeOf(s) === t);
@@ -271,89 +270,102 @@ function criteria() {
   return out;
 }
 
-function matches(e, skip) {
-  if (state.rep && e.rep) return false;
-  if (skip !== "year" && state.year && e.y !== state.year) return false;
-  if (state.q && !state.q.split(/\s+/).every(w => e.f.includes(w))) return false;
-  if (skip !== "themes") {
-    const c = criteria();
-    if (c.length && !c.some(f => f(e))) return false;
-  }
-  return true;
+function filtered(skip) {
+  const tests = skip === "themes" ? [] : themeTests();
+  const words = state.q ? state.q.split(/\s+/) : [];
+  return EPS.filter(e =>
+    (skip === "year" || !state.year || e.y === state.year) &&
+    words.every(w => e.f.includes(w)) &&
+    (!tests.length || tests.some(f => f(e))));
 }
 
+const phone = matchMedia("(max-width: 640px)");
+const isOpen = () => $("panel").classList.contains("open");
+
 function renderChips() {
-  const base = EPS.filter(e => matches(e, "themes"));
-  const row = $("chips"), keep = row.scrollLeft;
-  row.innerHTML = TAXONOMY.map(t => {
-    const n = base.filter(e => e.th.includes(t.id)).length;
-    const cls = state.themes.has(t.id) ? " on" : n ? "" : " zero";
-    return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-t="${t.id}"><span class="dot"></span>${t.label}<span class="n">${n}</span></button>`;
-  }).join("");
-  const open = $("panel").classList.contains("open");
-  const active = state.themes.size || state.year;
-  row.insertAdjacentHTML("afterbegin",
-    `<button class="chip xpand${active && !open ? " dot" : ""}" id="xpand" aria-expanded="${open}" aria-controls="filters"
+  const base = filtered("themes");
+  const row = $("chips"), keep = row.scrollLeft, open = isOpen();
+  const focused = document.activeElement?.closest?.("#chips .chip");
+  const refocus = focused && (focused.id ? "#xpand" : `[data-t="${focused.dataset.t}"]`);
+  const dot = !open && (state.themes.size || state.year) ? " dot" : "";
+  const arrow = open ? "m6 15 6-6 6 6" : "m6 9 6 6 6-6";
+  row.innerHTML =
+    `<button class="chip xpand${dot}" id="xpand" aria-expanded="${open}" aria-controls="filters"
        aria-label="${open ? "Cerrar filtros" : "Ver todos los temas y filtros"}" title="${open ? "Cerrar" : "Ver todo"}">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${open ? "m6 15 6-6 6 6" : "m6 9 6 6 6-6"}"/></svg>
-    </button>`);
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${arrow}"/></svg>
+    </button>` +
+    TAXONOMY.map(t => {
+      const n = base.filter(e => e.th.includes(t.id)).length, on = state.themes.has(t.id);
+      return `<button class="chip${on ? " on" : n ? "" : " zero"}" style="--h:${HUE[t.id]}" data-t="${esc(t.id)}" aria-pressed="${on}"><span class="dot"></span>${esc(t.label)}<span class="n">${n}</span></button>`;
+    }).join("");
   row.scrollLeft = keep;
-  const on = row.querySelector(".chip.on");
+  if (refocus) row.querySelector(refocus)?.focus({ preventScroll: true });
+  const on = row.querySelector(".chip.on"), arrowW = $("xpand").offsetWidth + 16;
   if (on && row.scrollWidth > row.clientWidth) {
     const l = on.offsetLeft - row.offsetLeft, r = l + on.offsetWidth;
-    if (l < row.scrollLeft || r > row.scrollLeft + row.clientWidth - 40) row.scrollLeft = l - 12;
+    if (l - arrowW < row.scrollLeft || r > row.scrollLeft + row.clientWidth - 40) row.scrollLeft = l - arrowW;
   }
   $("subs").innerHTML = TAXONOMY.filter(t => state.themes.has(t.id)).map(t => t.subs.map(s => {
-    const n = base.filter(e => e.s.includes(s.id)).length;
-    const cls = state.subs.has(s.id) ? " on" : n ? "" : " zero";
-    return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-s="${s.id}">${s.label}<span class="n">${n}</span></button>`;
+    const n = base.filter(e => e.s.includes(s.id)).length, on = state.subs.has(s.id);
+    return `<button class="chip${on ? " on" : n ? "" : " zero"}" style="--h:${HUE[t.id]}" data-s="${esc(s.id)}" aria-pressed="${on}">${esc(s.label)}<span class="n">${n}</span></button>`;
   }).join("")).join("");
 }
 
 function renderYears() {
-  const base = EPS.filter(e => matches(e, "year"));
+  const base = filtered("year");
   const counts = YEARS.map(y => base.filter(e => e.y === y).length);
   const max = Math.max(1, ...counts);
-  $("years").innerHTML = YEARS.map((y, i) =>
-    `<div class="yr${!state.year || state.year === y ? " on" : ""}" data-y="${y}" data-tip="${y} · ${counts[i]}">
-       <i style="height:${Math.max(2, (counts[i] / max) * 30)}px"></i><span>${y.slice(2)}</span></div>`).join("");
+  $("years").innerHTML = YEARS.map((y, i) => {
+    const on = state.year === y;
+    return `<button class="yr${!state.year || on ? " on" : ""}" data-y="${y}" data-tip="${y} · ${counts[i]}"
+       aria-pressed="${on}" aria-label="${y}: ${counts[i]} episodios">
+       <i style="height:${Math.max(2, (counts[i] / max) * 30)}px"></i><span>${y.slice(2)}</span></button>`;
+  }).join("");
 }
 
 function renderSummary(total) {
+  const pill = (h, x, label) => `<button class="pill" style="--h:${h}" data-x="${esc(x)}" aria-label="Quitar filtro ${esc(label)}">${esc(label)}<span aria-hidden="true">✕</span></button>`;
   const pills = [];
   for (const t of state.themes) {
     const picked = [...state.subs].filter(s => themeOf(s) === t);
-    (picked.length ? picked : [t]).forEach(id =>
-      pills.push(`<button class="pill" style="--h:${hue(id)}" data-x="${id}">${LABEL[id]}<span>✕</span></button>`));
+    (picked.length ? picked : [t]).forEach(id => pills.push(pill(hue(id), id, LABEL[id])));
   }
-  if (state.year) pills.push(`<button class="pill" style="--h:4" data-x="year">${state.year}<span>✕</span></button>`);
-  if (state.q) pills.push(`<button class="pill" style="--h:220" data-x="q">“${esc($("q").value.trim())}”<span>✕</span></button>`);
-  $("summary").innerHTML = `<strong>${total.toLocaleString("es-ES")}</strong> episodios${pills.length ? " ·" : ""} ${pills.join("")}`;
+  if (state.year) pills.push(pill(4, "year", state.year));
+  if (state.q) pills.push(pill(220, "q", `“${state.raw}”`));
+  $("summary").innerHTML = `<strong>${count(total)}</strong> episodios${pills.length ? " ·" : ""} ${pills.join("")}`;
   $("reset").hidden = !pills.length;
-  $("done").textContent = `Ver ${total.toLocaleString("es-ES")} episodios`;
+  $("done").textContent = `Ver ${count(total)} episodios`;
 }
 
-function card(e) {
-  const main = e.s[0] ? hue(e.s[0]) : 0;
-  const tags = e.s.map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${s}">${LABEL[s] || s}</button>`).join("");
-  return `<div class="row" style="--h:${main}">
+function row(e) {
+  const tags = e.s.map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${esc(s)}">${esc(LABEL[s] || s)}</button>`).join("");
+  return `<div class="row" style="--h:${e.s[0] ? hue(e.s[0]) : 0}">
     <time datetime="${e.d}">${e.nice}</time>
-    <a class="title" href="${e.u}" target="_blank" rel="noopener">${esc(e.t)}</a>
+    <a class="title" href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>
     <div class="tags">${tags}</div>
   </div>`;
 }
 
 function renderList() {
-  const hits = EPS.filter(e => matches(e));
+  const hits = filtered();
   renderSummary(hits.length);
   $("list").innerHTML = hits.length
-    ? hits.slice(0, state.shown).map(card).join("")
-    : `<div class="empty" style="grid-column:1/-1"><b>Sin resultados</b>Prueba con menos filtros o con otra búsqueda.</div>`;
-  $("more").innerHTML = hits.length > state.shown ? `<button id="moreBtn">Mostrar más · quedan ${hits.length - state.shown}</button>` : "";
+    ? hits.slice(0, state.shown).map(row).join("")
+    : `<div class="empty"><b>Sin resultados</b>Prueba con menos filtros o con otra búsqueda.</div>`;
+  const left = hits.length - state.shown;
+  $("more").innerHTML = left > 0 ? `<button id="moreBtn">Mostrar más · quedan ${count(left)}</button>` : "";
 }
 
 function render() { renderChips(); renderYears(); renderList(); }
 function refresh() { state.shown = PAGE; render(); }
+
+let timer;
+function setQuery(raw) {
+  clearTimeout(timer);
+  $("q").value = raw;
+  state.raw = raw.trim();
+  state.q = fold(state.raw);
+}
 
 function toggleTheme(t) {
   if (state.themes.has(t)) {
@@ -371,18 +383,24 @@ function toggleSub(s) {
 
 function removeFilter(x) {
   if (x === "year") state.year = null;
-  else if (x === "q") { state.q = ""; $("q").value = ""; }
+  else if (x === "q") setQuery("");
   else if (x.includes(".")) state.subs.delete(x);
-  else { toggleTheme(x); return; }
+  else state.themes.has(x) && toggleTheme(x);
   refresh();
 }
 
-const phone = matchMedia("(max-width: 640px)");
+function resetAll() {
+  state.themes.clear(); state.subs.clear(); state.year = null;
+  setQuery("");
+  refresh();
+}
+
 function fitPanel() {
   const p = $("panel");
-  if (p.classList.contains("open")) p.style.maxHeight = `${innerHeight - Math.max(0, p.getBoundingClientRect().top) - 8}px`;
+  if (isOpen()) p.style.maxHeight = `${Math.round((visualViewport?.height ?? innerHeight) - Math.max(0, p.getBoundingClientRect().top) - 8)}px`;
   else p.style.removeProperty("max-height");
 }
+
 function setOpen(open) {
   const p = $("panel");
   p.classList.toggle("open", open);
@@ -391,28 +409,53 @@ function setOpen(open) {
   fitPanel();
   renderChips();
 }
+
+document.addEventListener("touchmove", ev => {
+  if (document.documentElement.classList.contains("lock") && !ev.target.closest("#panel")) ev.preventDefault();
+}, { passive: false });
 addEventListener("resize", fitPanel);
+visualViewport?.addEventListener("resize", fitPanel);
 phone.addEventListener("change", () => setOpen(false));
-$("done").onclick = () => { setOpen(false); $("summary").scrollIntoView({ block: "start" }); };
+
 $("chips").onclick = ev => {
   const b = ev.target.closest(".chip");
   if (!b) return;
-  if (b.id === "xpand") { setOpen(!$("panel").classList.contains("open")); return; }
-  toggleTheme(b.dataset.t);
+  if (b.id === "xpand") setOpen(!isOpen());
+  else toggleTheme(b.dataset.t);
 };
 $("subs").onclick = ev => { const b = ev.target.closest(".chip"); if (b) toggleSub(b.dataset.s); };
-$("list").onclick = ev => { const b = ev.target.closest(".tag"); if (b) { toggleSub(b.dataset.s); $("panel").scrollIntoView({ block: "start" }); } };
+$("years").onclick = ev => {
+  const b = ev.target.closest(".yr");
+  if (!b) return;
+  state.year = state.year === b.dataset.y ? null : b.dataset.y;
+  refresh();
+};
+$("list").onclick = ev => {
+  const b = ev.target.closest(".tag");
+  if (!b) return;
+  toggleSub(b.dataset.s);
+  $("summary").scrollIntoView({ block: "start" });
+};
 $("summary").onclick = ev => { const b = ev.target.closest(".pill"); if (b) removeFilter(b.dataset.x); };
-$("years").onclick = ev => { const b = ev.target.closest(".yr"); if (!b) return; state.year = state.year === b.dataset.y ? null : b.dataset.y; refresh(); };
-$("more").onclick = ev => { if (ev.target.id === "moreBtn") { state.shown += PAGE; renderList(); } };
-let timer;
-$("q").oninput = ev => { clearTimeout(timer); timer = setTimeout(() => { state.q = fold(ev.target.value.trim()); refresh(); }, 120); };
-$("reset").onclick = () => { state.themes.clear(); state.subs.clear(); state.year = null; state.q = ""; $("q").value = ""; refresh(); };
+$("more").onclick = ev => { if (ev.target.closest("#moreBtn")) { state.shown += PAGE; renderList(); } };
+$("reset").onclick = resetAll;
+$("done").onclick = () => { setOpen(false); $("summary").scrollIntoView({ block: "start" }); };
+$("q").oninput = ev => {
+  clearTimeout(timer);
+  const raw = ev.target.value;
+  timer = setTimeout(() => { setQuery(raw); refresh(); }, 150);
+};
+
 document.addEventListener("keydown", ev => {
-  if (ev.key === "/" && document.activeElement !== $("q")) { ev.preventDefault(); $("q").focus(); }
-  if (ev.key === "Escape" && document.activeElement === $("q")) { $("q").value = ""; state.q = ""; $("q").blur(); refresh(); }
+  const typing = ev.target.closest?.("input, textarea, [contenteditable]");
+  if (ev.key === "/" && !typing && !ev.metaKey && !ev.ctrlKey && !ev.altKey) { ev.preventDefault(); $("q").focus(); }
+  if (ev.key === "Escape") {
+    if (ev.target === $("q") && $("q").value) { setQuery(""); refresh(); }
+    else if (isOpen()) setOpen(false);
+    else $("q").blur();
+  }
 });
-new IntersectionObserver(([e]) => $("panel").classList.toggle("stuck", e.intersectionRatio < 1), { threshold: [1] }).observe($("panel"));
+
 render();
 </script>
 </body>
