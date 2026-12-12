@@ -1,0 +1,16 @@
+{
+  "name": "carne-cruda-archive",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "serve": "python3 -m http.server 8000 -d site",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "prettier": "^3.10.2"
+  }
+}
