@@ -120,7 +120,7 @@
     background: var(--accent); color: #fff; font-weight: 600; position: sticky; bottom: 0;
   }
 
-  .wrap { padding: 22px 28px 60px; }
+  .wrap { padding: 22px 0 60px; max-width: none; margin: 0 max(28px, calc((100% - 1180px) / 2)); }
   .summary { scroll-margin-top: 90px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; color: var(--muted); font-size: 14px; }
   .summary strong { color: var(--fg); font-size: 18px; font-variant-numeric: tabular-nums; }
   .pill {
@@ -166,7 +166,7 @@
     .note { max-width: none; }
     .side nav { justify-content: flex-start; }
     .panel { margin: 0 10px; padding: 12px; }
-    .wrap { padding: 18px 12px 48px; }
+    .wrap { padding: 18px 0 48px; margin: 0 10px; }
     .row { grid-template-columns: 1fr; }
     .tags { grid-column: 1; }
     .search kbd { display: none; }
@@ -175,8 +175,15 @@
     .filters { display: none; max-height: 65vh; overflow-y: auto; overscroll-behavior: contain; margin: 0 -12px; padding: 0 12px; }
     .panel.open .filters { display: block; }
     .done { display: block; }
-    .years { gap: 2px; }
-    .yr span { font-size: 9px; }
+    .themes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 10px 12px 2px;
+      -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); }
+    .themes::-webkit-scrollbar { display: none; }
+    .themes .chip:last-child { margin-right: 40px; }
+    .bar { flex-direction: column-reverse; align-items: stretch; gap: 6px; }
+    .reset { align-self: flex-end; }
+    .years { gap: 3px; height: 40px; }
+    .yr span { font-size: 10px; }
+    .yr:nth-child(even) span { visibility: hidden; }
     .top { flex-wrap: nowrap; }
     .search { flex: 1 1 auto; min-width: 0; }
   }
@@ -209,8 +216,8 @@
       Filtros<span class="badge" id="badge" hidden></span>
     </button>
   </div>
+  <div class="chips themes" id="chips"></div>
   <div class="filters" id="filters">
-    <div class="chips" id="chips"></div>
     <div class="chips subs" id="subs"></div>
     <div class="bar">
       <div class="years" id="years"></div>
@@ -273,11 +280,18 @@ function matches(e, skip) {
 
 function renderChips() {
   const base = EPS.filter(e => matches(e, "themes"));
-  $("chips").innerHTML = TAXONOMY.map(t => {
+  const row = $("chips"), keep = row.scrollLeft;
+  row.innerHTML = TAXONOMY.map(t => {
     const n = base.filter(e => e.th.includes(t.id)).length;
     const cls = state.themes.has(t.id) ? " on" : n ? "" : " zero";
     return `<button class="chip${cls}" style="--h:${HUE[t.id]}" data-t="${t.id}"><span class="dot"></span>${t.label}<span class="n">${n}</span></button>`;
   }).join("");
+  row.scrollLeft = keep;
+  const on = row.querySelector(".chip.on");
+  if (on && row.scrollWidth > row.clientWidth) {
+    const l = on.offsetLeft - row.offsetLeft, r = l + on.offsetWidth;
+    if (l < row.scrollLeft || r > row.scrollLeft + row.clientWidth - 40) row.scrollLeft = l - 12;
+  }
   $("subs").innerHTML = TAXONOMY.filter(t => state.themes.has(t.id)).map(t => t.subs.map(s => {
     const n = base.filter(e => e.s.includes(s.id)).length;
     const cls = state.subs.has(s.id) ? " on" : n ? "" : " zero";
