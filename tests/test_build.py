@@ -68,3 +68,24 @@ def test_missing_file_is_a_build_error(tmp_path):
 def test_real_data_is_valid():
     taxonomy, eps, orphans = build.load()
     assert len(eps) > 2000
+
+
+@pytest.mark.parametrize(
+    "taxonomy, message",
+    [
+        ([], "non-empty"),
+        ([{"id": "a", "label": "A", "subs": []}], "needs an id"),
+        ([{"id": "a", "label": "A", "subs": [{"id": "b.x", "label": "X"}]}], "must start with 'a.'"),
+        ([{"id": "a", "label": "A", "subs": [{"id": "a.x"}]}], "needs a label"),
+        (
+            [
+                {"id": "a", "label": "A", "subs": [{"id": "a.x", "label": "X"}]},
+                {"id": "a", "label": "B", "subs": [{"id": "a.y", "label": "Y"}]},
+            ],
+            "duplicate id 'a'",
+        ),
+    ],
+)
+def test_bad_taxonomy_is_rejected(taxonomy, message):
+    with pytest.raises(build.BuildError, match=message):
+        build.check_taxonomy(taxonomy)

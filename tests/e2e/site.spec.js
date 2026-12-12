@@ -69,6 +69,30 @@ test("no horizontal overflow", async ({ page }) => {
   expect(overflow).toBeLessThanOrEqual(0);
 });
 
+test("typing before the data loads keeps the loading message", async ({ page }) => {
+  let release;
+  const gate = new Promise(r => (release = r));
+  await page.route(/data\.json/, async route => {
+    await gate;
+    await route.continue();
+  });
+  await page.goto("/");
+  await page.locator("#q").fill("sahara");
+  await page.waitForTimeout(300);
+  await expect(page.locator("#summary")).toHaveText("Cargando episodios…");
+  release();
+  await expect(page.locator("#summary .pill")).toContainText("sahara");
+});
+
+test("a failed load keeps the error message", async ({ page }) => {
+  await page.route(/data\.json/, route => route.fulfill({ status: 500 }));
+  await page.goto("/");
+  await expect(page.locator("#summary")).toContainText("No se han podido cargar");
+  await page.locator("#q").fill("x");
+  await page.waitForTimeout(300);
+  await expect(page.locator("#summary")).toContainText("No se han podido cargar");
+});
+
 test("search box has a readable name", async ({ page }) => {
   await expect(page.getByRole("searchbox", { name: "Buscar en títulos" })).toBeVisible();
 });

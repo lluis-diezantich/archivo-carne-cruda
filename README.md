@@ -35,9 +35,11 @@ npm ci && npx playwright install chromium
 npx playwright test       # browser tests, desktop and phone, including accessibility checks
 ```
 
-Pull requests run lint, formatting, Python tests and browser tests (`ci.yml`). Merging to `main` deploys to GitHub Pages (`pages.yml`).
+Pushing to `main` runs the Python tests and deploys to GitHub Pages (`pages.yml`).
 
-Every Monday `update.yml` looks for new episodes and opens a pull request adding them. GitHub does not run CI on pull requests opened by a workflow, so close and reopen that pull request to trigger the checks before merging. New episodes have no tags until they are added to `tags.json`.
+`ci.yml` (lint, formatting, Python and browser tests) and `update.yml` (fetch new episodes and open a pull request with them) are disabled for now. Run their checks locally, and run `python3 update.py` by hand to add new episodes. New episodes have no tags until they are added to `tags.json`.
+
+To turn them back on, run `gh workflow enable ci.yml` and `gh workflow enable update.yml`. `update.yml` then runs every Monday. GitHub does not run CI on pull requests opened by a workflow, so close and reopen that pull request to trigger the checks.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to fix a tag and [CHANGELOG.md](CHANGELOG.md) for releases.
 

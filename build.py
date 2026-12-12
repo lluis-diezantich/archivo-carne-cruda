@@ -21,6 +21,25 @@ def read_json(path):
         raise BuildError(f"{path.name}: {err}") from err
 
 
+def check_taxonomy(taxonomy):
+    if not isinstance(taxonomy, list) or not taxonomy:
+        raise BuildError("taxonomy.json: expected a non-empty list of themes")
+    seen = set()
+    for t in taxonomy:
+        if not t.get("id") or not t.get("label") or not t.get("subs"):
+            raise BuildError(f"taxonomy.json: theme {t.get('id')!r} needs an id, a label and subthemes")
+        ids = [t["id"]] + [s.get("id") for s in t["subs"]]
+        for i, s in enumerate(t["subs"]):
+            if not s.get("label"):
+                raise BuildError(f"taxonomy.json: subtheme {ids[i + 1]!r} needs a label")
+            if not str(s.get("id", "")).startswith(t["id"] + "."):
+                raise BuildError(f"taxonomy.json: subtheme {s.get('id')!r} must start with {t['id'] + '.'!r}")
+        for i in ids:
+            if i in seen:
+                raise BuildError(f"taxonomy.json: duplicate id {i!r}")
+            seen.add(i)
+
+
 def valid_ids(taxonomy):
     return {s["id"] for t in taxonomy for s in t["subs"]}
 
@@ -61,6 +80,7 @@ def parse_episodes(tsv, tags, valid):
 
 def load(root=HERE):
     taxonomy = read_json(root / "taxonomy.json")
+    check_taxonomy(taxonomy)
     tags = read_json(root / "tags.json")
     try:
         tsv = (root / "episodes.tsv").read_text(encoding="utf-8")

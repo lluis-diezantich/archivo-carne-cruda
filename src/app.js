@@ -40,6 +40,7 @@ function prepare(data) {
   YEARS = [...new Set(EPS.map(e => e.y))].sort();
 }
 
+let loaded = false;
 const state = { themes: new Set(), subs: new Set(), year: null, q: "", raw: "", shown: PAGE };
 
 function themeTests() {
@@ -147,6 +148,7 @@ function row(e) {
 }
 
 function renderList() {
+  if (!loaded) return;
   const hits = filtered();
   renderSummary(hits.length);
   $("list").innerHTML = hits.length
@@ -157,6 +159,7 @@ function renderList() {
 }
 
 function render() {
+  if (!loaded) return;
   renderChips();
   renderYears();
   renderList();
@@ -317,6 +320,7 @@ fetch("data.json")
   })
   .then(data => {
     prepare(data);
+    loaded = true;
     render();
   })
   .catch(() => {
