@@ -618,13 +618,7 @@ button {
   background: var(--surface-2);
   color: var(--fg);
 }
-.tag.guest {
-  background: none;
-  color: var(--muted);
-  padding-left: 2px;
-}
-.tag.sec:hover,
-.tag.guest:hover {
+.tag.sec:hover {
   background: var(--fg);
   color: var(--bg);
 }

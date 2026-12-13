@@ -7,8 +7,7 @@
 - New subthemes: "Coronavirus y pandemia" (48 episodes), "Educación y universidad" (17) and "Derechos humanos y genocidios" (15).
 - New subtheme "Colonialismo actual y neocolonialismo" under Internacional (28 episodes: Sáhara, Palestina, extractivism, imperialism); the history subtheme is renamed "Historia colonial y esclavitud".
 - Sections: 33 recurring sections (Puto Mikel, Derroteros, Tomo y Lomo…) found in the titles, as a filter in the panel and a tag on each episode.
-- Guests: 555 people across 701 episodes, shown on each episode and clickable as a filter.
-- Search suggests matching themes, subthemes, sections and guests as you type; picking one adds it as a filter.
+- Search suggests matching themes, subthemes and sections as you type; picking one adds it as a filter.
 - Search box has a proper name for screen readers; "Mostrar más" keeps keyboard focus in the list.
 - After closing the phone panel or tapping a tag, the episode count is no longer hidden under the panel.
 - Tapping a tag in the list only adds that filter, never removes it.

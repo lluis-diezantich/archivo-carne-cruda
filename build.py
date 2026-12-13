@@ -69,14 +69,6 @@ def sections_of(title, compiled):
     return [sid for sid, patterns in compiled if any(p.search(folded) for p in patterns)]
 
 
-def check_guests(guests):
-    if not isinstance(guests, dict):
-        raise BuildError("guests.json: expected an object of url -> names")
-    for url, names in guests.items():
-        if not isinstance(names, list) or not all(isinstance(n, str) and n.strip() for n in names):
-            raise BuildError(f"guests.json {url}: expected a list of names")
-
-
 def read_optional(path, default):
     return read_json(path) if path.exists() else default
 
@@ -129,14 +121,11 @@ def load(root=HERE):
         raise BuildError(f"episodes.tsv: {err}") from err
     sections = read_optional(root / "sections.json", [])
     compiled = check_sections(sections)
-    guests = read_optional(root / "guests.json", {})
-    check_guests(guests)
     eps = parse_episodes(tsv, tags, valid_ids(taxonomy))
     for e in eps:
         e["sec"] = sections_of(e["t"], compiled)
-        e["g"] = guests.get(e["u"], [])
     urls = {e["u"] for e in eps}
-    orphans = sorted((set(tags) | set(guests)) - urls)
+    orphans = sorted(set(tags) - urls)
     return Data(taxonomy, sections, eps, orphans)
 
 
@@ -186,8 +175,6 @@ def stats():
     sc = Counter(s for e in eps for s in e["sec"])
     for s in sections:
         print(f"  {sc[s['id']]:5}  {s['label']}")
-    gc = Counter(g for e in eps for g in e["g"])
-    print(f"guests: {len(gc)} people in {sum(1 for e in eps if e['g'])} episodes")
     untagged = [e for e in eps if not e["s"]]
     print(f"untagged: {len(untagged)}")
     for e in untagged:
@@ -204,7 +191,7 @@ def main():
             eps, orphans = build()
             print(f"wrote site/ with {len(eps)} episodes")
             for url in orphans:
-                print(f"warning: tags or guests for an unknown episode: {url}", file=sys.stderr)
+                print(f"warning: tags for an unknown episode: {url}", file=sys.stderr)
     except BuildError as err:
         sys.exit(f"build failed: {err}")
 

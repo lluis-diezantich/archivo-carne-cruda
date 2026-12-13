@@ -1,7 +1,6 @@
 const PAGE = 25;
 let TAXONOMY = [],
   SECTIONS = [],
-  GUESTS = [],
   EPS = [],
   YEARS = [];
 const SECTION = {};
@@ -44,11 +43,7 @@ function prepare(data) {
     e.th = [...new Set(e.s.map(themeOf))];
     e.nice = fmt.format(new Date(`${e.d}T12:00:00`));
     e.sec = e.sec || [];
-    e.g = e.g || [];
   });
-  const guests = new Map();
-  EPS.forEach(e => e.g.forEach(g => guests.set(g, (guests.get(g) || 0) + 1)));
-  GUESTS = [...guests].map(([name, n]) => ({ name, n, f: fold(name) }));
   YEARS = [...new Set(EPS.map(e => e.y))].sort();
 }
 
@@ -57,7 +52,6 @@ const state = {
   themes: new Set(),
   subs: new Set(),
   secs: new Set(),
-  guests: new Set(),
   year: null,
   q: "",
   raw: "",
@@ -81,7 +75,6 @@ function filtered(skip) {
     e =>
       (skip === "year" || !state.year || e.y === state.year) &&
       (skip === "secs" || !state.secs.size || e.sec.some(s => state.secs.has(s))) &&
-      (!state.guests.size || e.g.some(g => state.guests.has(g))) &&
       words.every(w => e.f.includes(w)) &&
       (!tests.length || tests.some(f => f(e))),
   );
@@ -170,13 +163,9 @@ function renderSuggest() {
     const r = rank(fold(s.label));
     if (r >= 0 && !state.secs.has(s.id)) items.push({ r, kind: "sec", id: s.id, label: s.label });
   });
-  GUESTS.forEach(g => {
-    const r = rank(g.f);
-    if (r >= 0 && !state.guests.has(g.name)) items.push({ r, kind: "g", id: g.name, label: g.name, n: g.n });
-  });
-  const order = { t: 0, s: 1, sec: 2, g: 3 };
-  items.sort((a, b) => a.r - b.r || order[a.kind] - order[b.kind] || (b.n || 0) - (a.n || 0));
-  const kinds = { t: "Tema", s: "Tema", sec: "Sección", g: "Invitado/a" };
+  const order = { t: 0, s: 1, sec: 2 };
+  items.sort((a, b) => a.r - b.r || order[a.kind] - order[b.kind]);
+  const kinds = { t: "Tema", s: "Tema", sec: "Sección" };
   box.innerHTML = items
     .slice(0, 8)
     .map(
@@ -207,7 +196,6 @@ function renderSummary(total) {
     (picked.length ? picked : [t]).forEach(id => pills.push(pill(hue(id), id, LABEL[id])));
   }
   state.secs.forEach(s => pills.push(pill(30, `sec:${s}`, SECTION[s])));
-  state.guests.forEach(g => pills.push(pill(260, `g:${g}`, g)));
   if (state.year) pills.push(pill(4, "year", state.year));
   if (state.q) pills.push(pill(220, "q", `“${state.raw}”`));
   $("summary").innerHTML =
@@ -221,8 +209,7 @@ function row(e) {
     e.sec.map(s => `<button class="tag sec" data-sec="${esc(s)}">${esc(SECTION[s] || s)}</button>`).join("") +
     e.s
       .map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${esc(s)}">${esc(LABEL[s] || s)}</button>`)
-      .join("") +
-    e.g.map(g => `<button class="tag guest" data-g="${esc(g)}">con ${esc(g)}</button>`).join("");
+      .join("");
   return `<div class="row" style="--h:${e.s[0] ? hue(e.s[0]) : 0}">
     <time datetime="${e.d}">${e.nice}</time>
     <a class="title" href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>
@@ -288,14 +275,12 @@ function addFilter(kind, id) {
     state.themes.add(themeOf(id));
     state.subs.add(id);
   } else if (kind === "sec") state.secs.add(id);
-  else if (kind === "g") state.guests.add(id);
   refresh();
 }
 
 function removeFilter(x) {
   if (x === "year") state.year = null;
   else if (x.startsWith("sec:")) state.secs.delete(x.slice(4));
-  else if (x.startsWith("g:")) state.guests.delete(x.slice(2));
   else if (x === "q") setQuery("");
   else if (x.includes(".")) state.subs.delete(x);
   else state.themes.has(x) && toggleTheme(x);
@@ -306,7 +291,6 @@ function resetAll() {
   state.themes.clear();
   state.subs.clear();
   state.secs.clear();
-  state.guests.clear();
   state.year = null;
   setQuery("");
   refresh();
@@ -370,7 +354,6 @@ $("list").onclick = ev => {
   const b = ev.target.closest(".tag");
   if (!b) return;
   if (b.dataset.sec) addFilter("sec", b.dataset.sec);
-  else if (b.dataset.g) addFilter("g", b.dataset.g);
   else addSub(b.dataset.s);
   showSummary();
 };

@@ -134,7 +134,7 @@ test("closing the phone panel shows the count", async ({ page, isMobile }) => {
   await summaryVisible(page);
 });
 
-test("search suggests tags, sections and guests", async ({ page }) => {
+test("search suggests tags and sections", async ({ page }) => {
   await page.locator("#q").fill("colonial");
   const sug = page.locator('#suggest .sug[data-kind="s"]').first();
   await expect(sug).toBeVisible();
@@ -144,10 +144,9 @@ test("search suggests tags, sections and guests", async ({ page }) => {
   await expect(page.locator(`#summary .pill[data-x="${id}"]`)).toBeVisible();
 
   await page.reload();
-  await page.locator("#q").fill("alba rico");
-  await page.locator('#suggest .sug[data-kind="g"]').first().click();
-  await expect(page.locator('#summary .pill[data-x="g:Santiago Alba Rico"]')).toBeVisible();
-  await expect(page.locator("#list .row").first()).toContainText("Santiago Alba");
+  await page.locator("#q").fill("mikel");
+  await page.locator('#suggest .sug[data-kind="sec"]').first().click();
+  await expect(page.locator('#summary .pill[data-x="sec:puto-mikel"]')).toBeVisible();
 });
 
 test("section filter", async ({ page, isMobile }) => {
@@ -160,11 +159,7 @@ test("section filter", async ({ page, isMobile }) => {
   for (const t of titles) expect(t.toLowerCase().replace(/\s/g, "")).toContain("putomikel");
 });
 
-test("guest and section tags in the list add filters", async ({ page }) => {
-  const guest = page.locator("#list .tag.guest").first();
-  const name = await guest.getAttribute("data-g");
-  await guest.click();
-  await expect(page.locator(`#summary .pill[data-x="g:${name}"]`)).toBeVisible();
+test("section tags in the list add filters", async ({ page }) => {
   await page.locator("#list .tag.sec").first().click();
   await expect(page.locator('#summary .pill[data-x^="sec:"]')).toBeVisible();
 });

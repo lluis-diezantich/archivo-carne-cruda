@@ -115,27 +115,18 @@ def test_bad_sections_are_rejected(sections, message):
         build.check_sections(sections)
 
 
-@pytest.mark.parametrize("guests", [[], {URL: "Ana"}, {URL: [""]}, {URL: [1]}])
-def test_bad_guests_are_rejected(guests):
-    with pytest.raises(build.BuildError, match="guests.json"):
-        build.check_guests(guests)
-
-
-def test_build_adds_sections_and_guests(tmp_path):
+def test_build_adds_sections(tmp_path):
     (tmp_path / "taxonomy.json").write_text(json.dumps(TAXONOMY), encoding="utf-8")
     (tmp_path / "tags.json").write_text("{}", encoding="utf-8")
     (tmp_path / "sections.json").write_text(json.dumps(SECTIONS), encoding="utf-8")
-    (tmp_path / "guests.json").write_text(json.dumps({URL: ["Ana Pérez"]}), encoding="utf-8")
     (tmp_path / "episodes.tsv").write_text(f"2020-01-01\tAlgo (PUTO MIKEL)\t{URL}\n", encoding="utf-8")
     out = tmp_path / "site"
     build.build(tmp_path, out)
     data = json.loads((out / "data.json").read_text(encoding="utf-8"))
     assert data["sections"] == [{"id": "mikel", "label": "Puto Mikel"}]
     assert data["episodes"][0]["sec"] == ["mikel"]
-    assert data["episodes"][0]["g"] == ["Ana Pérez"]
 
 
-def test_real_sections_and_guests_load():
+def test_real_sections_load():
     data = build.load()
     assert sum(1 for e in data.eps if e["sec"]) > 500
-    assert sum(1 for e in data.eps if e["g"]) > 500
