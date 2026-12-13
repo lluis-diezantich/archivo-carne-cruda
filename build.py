@@ -9,6 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+MAX_TAGS = 4
 Data = namedtuple("Data", "taxonomy sections eps orphans")
 
 
@@ -93,6 +94,8 @@ def parse_episodes(tsv, tags, valid):
         if url in seen:
             raise BuildError(f"episodes.tsv line {n}: duplicate url {url}")
         seen.add(url)
+        if len(tags.get(url, [])) > MAX_TAGS:
+            raise BuildError(f"tags.json {url}: more than {MAX_TAGS} subthemes")
         bad = [s for s in tags.get(url, []) if s not in valid]
         if bad:
             raise BuildError(f"tags.json {url}: unknown ids {bad}")

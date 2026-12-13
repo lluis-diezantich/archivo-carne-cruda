@@ -32,10 +32,6 @@ function prepare(data) {
       LABEL[s.id] = s.label;
     });
   });
-  SECTIONS = data.sections || [];
-  SECTIONS.forEach(s => {
-    SECTION[s.id] = s.label;
-  });
   EPS = data.episodes.filter(e => !e.rep);
   EPS.forEach(e => {
     e.f = fold(e.t);
@@ -43,6 +39,12 @@ function prepare(data) {
     e.th = [...new Set(e.s.map(themeOf))];
     e.nice = fmt.format(new Date(`${e.d}T12:00:00`));
     e.sec = e.sec || [];
+  });
+  const total = {};
+  EPS.forEach(e => e.sec.forEach(s => (total[s] = (total[s] || 0) + 1)));
+  SECTIONS = (data.sections || []).slice().sort((a, b) => (total[b.id] || 0) - (total[a.id] || 0));
+  SECTIONS.forEach(s => {
+    SECTION[s.id] = s.label;
   });
   YEARS = [...new Set(EPS.map(e => e.y))].sort();
 }
@@ -52,6 +54,7 @@ const state = {
   themes: new Set(),
   subs: new Set(),
   secs: new Set(),
+  auto: new Set(),
   year: null,
   q: "",
   raw: "",
@@ -90,7 +93,7 @@ function renderChips() {
     open = isOpen();
   const focused = document.activeElement?.closest?.("#chips .chip");
   const refocus = focused && (focused.id ? "#xpand" : `[data-t="${focused.dataset.t}"]`);
-  const dot = !open && (state.themes.size || state.year) ? " dot" : "";
+  const dot = !open && (state.themes.size || state.secs.size || state.year) ? " dot" : "";
   const arrow = open ? "m6 15 6-6 6 6" : "m6 9 6 6 6-6";
   row.innerHTML =
     `<button class="chip xpand${dot}" id="xpand" aria-expanded="${open}" aria-controls="filters"
@@ -128,14 +131,11 @@ function renderSections() {
   const base = filtered("secs");
   const counts = Object.fromEntries(SECTIONS.map(s => [s.id, 0]));
   base.forEach(e => e.sec.forEach(s => counts[s]++));
-  const list = [...SECTIONS].sort((a, b) => counts[b.id] - counts[a.id]);
-  $("secs").innerHTML = list
-    .map(s => {
-      const n = counts[s.id],
-        on = state.secs.has(s.id);
-      return `<button class="chip sec${on ? " on" : n ? "" : " zero"}" data-sec="${esc(s.id)}" aria-pressed="${on}"${on || n ? "" : " disabled"}>${esc(s.label)}<span class="n">${n}</span></button>`;
-    })
-    .join("");
+  $("secs").innerHTML = SECTIONS.map(s => {
+    const n = counts[s.id],
+      on = state.secs.has(s.id);
+    return `<button class="chip sec${on ? " on" : n ? "" : " zero"}" data-sec="${esc(s.id)}" aria-pressed="${on}"${on || n ? "" : " disabled"}>${esc(s.label)}<span class="n">${n}</span></button>`;
+  }).join("");
 }
 
 function renderSuggest() {
@@ -228,13 +228,36 @@ function renderList() {
   $("more").innerHTML = left > 0 ? `<button id="moreBtn">Mostrar más · quedan ${count(left)}</button>` : "";
 }
 
+const FOCUS_AREAS = ["subs", "secs", "years", "summary", "suggest"];
+const FOCUS_KEYS = ["s", "sec", "y", "x", "id"];
+
+function focusSpot() {
+  const a = document.activeElement;
+  const area = a && FOCUS_AREAS.find(id => $(id).contains(a));
+  if (!area) return null;
+  const key = FOCUS_KEYS.find(k => a.dataset[k] != null);
+  const buttons = [...$(area).querySelectorAll("button")];
+  return { area, key, value: key && a.dataset[key], index: buttons.indexOf(a) };
+}
+
+function restoreFocus(spot) {
+  if (!spot) return;
+  const box = $(spot.area);
+  const same = spot.key && box.querySelector(`button[data-${spot.key}="${CSS.escape(spot.value)}"]`);
+  const buttons = [...box.querySelectorAll("button:not([disabled])")];
+  const next = same || buttons[spot.index] || buttons[spot.index - 1] || $("q");
+  next.focus({ preventScroll: true });
+}
+
 function render() {
   if (!loaded) return;
+  const spot = focusSpot();
   renderChips();
   renderSections();
   renderYears();
   renderSuggest();
   renderList();
+  restoreFocus(spot);
 }
 function refresh() {
   state.shown = PAGE;
@@ -249,32 +272,54 @@ function setQuery(raw) {
   state.q = fold(state.raw);
 }
 
+function dropSubs(t) {
+  [...state.subs].filter(s => themeOf(s) === t).forEach(s => state.subs.delete(s));
+}
+
+function dropAutoTheme(t) {
+  if (state.auto.has(t) && ![...state.subs].some(s => themeOf(s) === t)) {
+    state.themes.delete(t);
+    state.auto.delete(t);
+  }
+}
+
 function toggleTheme(t) {
+  state.auto.delete(t);
   if (state.themes.has(t)) {
     state.themes.delete(t);
-    [...state.subs].filter(s => themeOf(s) === t).forEach(s => state.subs.delete(s));
+    dropSubs(t);
   } else state.themes.add(t);
   refresh();
 }
 
-function addSub(s) {
-  state.themes.add(themeOf(s));
+function pickSub(s) {
+  const t = themeOf(s);
+  if (!state.themes.has(t)) {
+    state.themes.add(t);
+    state.auto.add(t);
+  }
   state.subs.add(s);
+}
+
+function addSub(s) {
+  pickSub(s);
   refresh();
 }
 
 function toggleSub(s) {
-  state.themes.add(themeOf(s));
-  state.subs.has(s) ? state.subs.delete(s) : state.subs.add(s);
+  if (state.subs.has(s)) {
+    state.subs.delete(s);
+    dropAutoTheme(themeOf(s));
+  } else pickSub(s);
   refresh();
 }
 
 function addFilter(kind, id) {
-  if (kind === "t") state.themes.add(id);
-  else if (kind === "s") {
-    state.themes.add(themeOf(id));
-    state.subs.add(id);
-  } else if (kind === "sec") state.secs.add(id);
+  if (kind === "t") {
+    state.themes.add(id);
+    state.auto.delete(id);
+  } else if (kind === "s") pickSub(id);
+  else if (kind === "sec") state.secs.add(id);
   refresh();
 }
 
@@ -282,8 +327,10 @@ function removeFilter(x) {
   if (x === "year") state.year = null;
   else if (x.startsWith("sec:")) state.secs.delete(x.slice(4));
   else if (x === "q") setQuery("");
-  else if (x.includes(".")) state.subs.delete(x);
-  else state.themes.has(x) && toggleTheme(x);
+  else if (x.includes(".")) {
+    state.subs.delete(x);
+    dropAutoTheme(themeOf(x));
+  } else state.themes.has(x) && toggleTheme(x);
   refresh();
 }
 
@@ -291,6 +338,7 @@ function resetAll() {
   state.themes.clear();
   state.subs.clear();
   state.secs.clear();
+  state.auto.clear();
   state.year = null;
   setQuery("");
   refresh();

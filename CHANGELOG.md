@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Keyboard focus stays in place when toggling chips, year bars and pills; section chips keep a fixed order; the phone arrow shows a dot for section filters; removing a subtheme picked from search or a tag also clears its theme; the build rejects more than 4 subthemes per episode.
 - Música is now its own theme, split by genre: rock/pop/indie, rap and urban, flamenco/copla/folk, singer-songwriters, Latin American and other.
 - "Cine y televisión" is split into "Cine" and "Series y televisión"; "Libros y escritores" into "Novela y poesía" and "Ensayo y no ficción".
 - New subthemes: "Coronavirus y pandemia" (48 episodes), "Educación y universidad" (17) and "Derechos humanos y genocidios" (15).

@@ -130,3 +130,10 @@ def test_build_adds_sections(tmp_path):
 def test_real_sections_load():
     data = build.load()
     assert sum(1 for e in data.eps if e["sec"]) > 500
+
+
+def test_more_than_four_subthemes_is_rejected():
+    taxonomy = [{"id": "a", "label": "A", "subs": [{"id": f"a.{i}", "label": str(i)} for i in range(5)]}]
+    tags = {URL: [f"a.{i}" for i in range(5)]}
+    with pytest.raises(build.BuildError, match="more than 4"):
+        build.parse_episodes(f"2020-01-01\tT\t{URL}\n", tags, build.valid_ids(taxonomy))

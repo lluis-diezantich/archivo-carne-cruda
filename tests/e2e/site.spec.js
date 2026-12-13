@@ -164,6 +164,56 @@ test("section tags in the list add filters", async ({ page }) => {
   await expect(page.locator('#summary .pill[data-x^="sec:"]')).toBeVisible();
 });
 
+test("keyboard focus stays on chips, bars and pills", async ({ page, isMobile }) => {
+  if (isMobile) await page.locator("#xpand").click();
+  await page.locator('#chips [data-t="history"]').click();
+  const sub = page.locator("#subs .chip").first();
+  const id = await sub.getAttribute("data-s");
+  await sub.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator(`#subs [data-s="${id}"]`)).toBeFocused();
+
+  await page.locator('#years [data-y="2020"]').focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator('#years [data-y="2020"]')).toBeFocused();
+
+  const pills = page.locator("#summary .pill");
+  const n = await pills.count();
+  await page.locator('#summary .pill[data-x="year"]').focus();
+  await page.keyboard.press("Enter");
+  await expect(pills).toHaveCount(n - 1);
+  await expect(pills.last()).toBeFocused();
+});
+
+test("section chips keep their order while filtering", async ({ page, isMobile }) => {
+  if (isMobile) await page.locator("#xpand").click();
+  await page.locator("#secgroup summary").click();
+  const order = () => page.locator("#secs .chip").evaluateAll(b => b.map(x => x.dataset.sec).join());
+  const before = await order();
+  await page.locator('#years [data-y="2015"]').click();
+  expect(await order()).toBe(before);
+});
+
+test("phone arrow shows a dot when only a section is selected", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "phone only");
+  await page.locator("#xpand").click();
+  await page.locator("#secgroup summary").click();
+  await page.locator('#secs [data-sec="puto-mikel"]').click();
+  await page.locator("#done").click();
+  await expect(page.locator("#xpand")).toHaveClass(/dot/);
+});
+
+test("removing a subtheme picked from search clears its theme too", async ({ page }) => {
+  const all = await total(page).textContent();
+  await page.locator("#q").fill("colonial");
+  const sug = page.locator('#suggest .sug[data-kind="s"]').first();
+  const id = await sug.getAttribute("data-id");
+  await sug.click();
+  await page.locator(`#summary .pill[data-x="${id}"]`).click();
+  await expect(page.locator("#summary .pill")).toHaveCount(0);
+  await expect(total(page)).toHaveText(all);
+});
+
 async function seriousViolations(page) {
   const { violations } = await new AxeBuilder({ page }).analyze();
   return violations
