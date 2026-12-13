@@ -18,7 +18,7 @@ The page loads `data.json`, so it needs a local server; opening `site/index.html
 ## Files
 
 - `episodes.tsv`: date, title and iVoox link per episode, scraped from the iVoox feed
-- `taxonomy.json`: 13 themes and 68 subthemes, with Spanish labels
+- `taxonomy.json`: 14 themes and 79 subthemes, with Spanish labels
 - `tags.json`: 1–4 subthemes per episode, keyed by iVoox link; tagged by Claude from the titles
 - `sections.json`: the show's recurring sections (Puto Mikel, Derroteros…) with title patterns; `build.py` finds them in each title, so new episodes get them automatically
 - `guests.json`: guests per episode, keyed by iVoox link; picked out of the titles by Claude, so new episodes need adding by hand

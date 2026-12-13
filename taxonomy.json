@@ -56,6 +56,10 @@
       {
         "id": "work.public-services",
         "label": "Servicios públicos y Estado del bienestar"
+      },
+      {
+        "id": "work.education",
+        "label": "Educación y universidad"
       }
     ]
   },
@@ -102,6 +106,10 @@
       {
         "id": "world.geopolitics",
         "label": "Guerra y geopolítica"
+      },
+      {
+        "id": "world.human-rights",
+        "label": "Derechos humanos y genocidios"
       }
     ]
   },
@@ -260,6 +268,10 @@
         "label": "Salud y sanidad"
       },
       {
+        "id": "science.pandemic",
+        "label": "Coronavirus y pandemia"
+      },
+      {
         "id": "science.mental-health",
         "label": "Salud mental"
       },
@@ -278,16 +290,20 @@
     "label": "Cultura",
     "subs": [
       {
-        "id": "culture.music",
-        "label": "Música"
+        "id": "culture.film",
+        "label": "Cine"
       },
       {
-        "id": "culture.film-tv",
-        "label": "Cine y televisión"
+        "id": "culture.tv",
+        "label": "Series y televisión"
       },
       {
-        "id": "culture.books",
-        "label": "Libros y escritores"
+        "id": "culture.fiction",
+        "label": "Novela y poesía"
+      },
+      {
+        "id": "culture.nonfiction",
+        "label": "Ensayo y no ficción"
       },
       {
         "id": "culture.art-theater",
@@ -304,6 +320,36 @@
       {
         "id": "culture.radio-podcasts",
         "label": "Radio y pódcast"
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "label": "Música",
+    "subs": [
+      {
+        "id": "music.rock",
+        "label": "Rock, pop e indie"
+      },
+      {
+        "id": "music.rap",
+        "label": "Rap, hip hop y urbana"
+      },
+      {
+        "id": "music.flamenco",
+        "label": "Flamenco, copla y folk"
+      },
+      {
+        "id": "music.songwriters",
+        "label": "Cantautores"
+      },
+      {
+        "id": "music.latin",
+        "label": "Música latinoamericana"
+      },
+      {
+        "id": "music.other",
+        "label": "Otra música"
       }
     ]
   },

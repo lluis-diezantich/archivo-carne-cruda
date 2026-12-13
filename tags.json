@@ -23,7 +23,7 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/1922-el-ano-cambio-historia-de-audios-mp3_rf_100229161_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/2-000-anos-buitres-okupas-rentistas-puto-audios-mp3_rf_134166428_1.html": [
 "history.other",
@@ -129,7 +129,8 @@
 "https://www.ivoox.com/en/7291-muertos-ayuso-no-quiere-que-audios-mp3_rf_141329717_1.html": [
 "work.public-services",
 "politics.regions",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/8216no8217-podemos-8216si8217-de-audios-mp3_rf_122656773_1.html": [
 "politics.government",
@@ -148,7 +149,7 @@
 "work.housing"
 ],
 "https://www.ivoox.com/en/8220modelo-778221-carceles-transicion-sesion-audios-mp3_rf_92707424_1.html": [
-"culture.film-tv",
+"culture.film",
 "history.transition",
 "politics.police-repression"
 ],
@@ -180,7 +181,7 @@
 ],
 "https://www.ivoox.com/en/a-fresca-pepe-viyuela-fillas-audios-mp3_rf_179941764_1.html": [
 "culture.comedy",
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/a-hierro-sangre-esclavos-del-franquismo-audios-mp3_rf_144797043_1.html": [
 "history.franco-memory"
@@ -225,7 +226,7 @@
 ],
 "https://www.ivoox.com/en/aceleracion-espiritu-nuestro-tiempo-tomo-y-audios-mp3_rf_81709291_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/aceptar-cookies-hacen-tus-datos-carne-audios-mp3_rf_145710019_1.html": [
 "science.tech"
@@ -272,7 +273,7 @@
 "climate.rural"
 ],
 "https://www.ivoox.com/en/agustin-gomez-arcos-segunda-vida-del-escritor-audios-mp3_rf_163515385_1.html": [
-"culture.books",
+"culture.fiction",
 "history.franco-memory",
 "feminism.lgtbi"
 ],
@@ -280,27 +281,27 @@
 "science.tech"
 ],
 "https://www.ivoox.com/en/aitana-sanchez-gijon-baja-a-tierra-desde-las-audios-mp3_rf_139170643_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/akelarre-brujas-cine-riot-girls-ginebras-audios-mp3_rf_66730136_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/alana-portero-nando-lopez-orgullo-clase-audios-mp3_rf_110892653_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/alba-flores-flor-antonio-carne-cruda-audios-mp3_rf_163163939_1.html": [
-"culture.film-tv",
+"culture.film",
 "migration.roma"
 ],
 "https://www.ivoox.com/en/alba-flores-rozalen-teatro-figaro-audios-mp3_rf_32731209_1.html": [
 "show.meta"
 ],
 "https://www.ivoox.com/en/albert-pla-mesias-provocacion-carne-cruda-audios-mp3_rf_119767767_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/alberto-garcia-alix-fieramente-humano-carne-cruda-1428-audios-mp3_rf_136275172_1.html": [
 "culture.art-theater"
@@ -311,7 +312,7 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/alberto-san-juan-desmonta-espana-unica-carne-audios-mp3_rf_125486765_1.html": [
-"culture.film-tv",
+"culture.film",
 "politics.regions"
 ],
 "https://www.ivoox.com/en/alerta-flequillos-como-responder-a-fachas-carne-audios-mp3_rf_183890275_1.html": [
@@ -319,7 +320,7 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/aloha-nos-vamos-a-hawai-carne-cruda-audios-mp3_rf_151038459_1.html": [
-"culture.music",
+"music.other",
 "world.us"
 ],
 "https://www.ivoox.com/en/alquiler-nueva-lucha-clases-carne-cruda-audios-mp3_rf_170588967_1.html": [
@@ -335,11 +336,11 @@
 "politics.regions"
 ],
 "https://www.ivoox.com/en/alucinaciones-musica-comics-psicodelicos-temazo-carne-audios-mp3_rf_148734087_1.html": [
-"culture.music",
+"music.rock",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/amaral-dolce-vita-tiempos-amargos-carne-cruda-audios-mp3_rf_139566048_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/amazonas-prime-esta-selva-no-se-vende-carne-audios-mp3_rf_162602122_1.html": [
 "climate.nature",
@@ -369,8 +370,8 @@
 "politics.elections"
 ],
 "https://www.ivoox.com/en/anabel-alonso-jimena-amarillo-roja-para-audios-mp3_rf_157869546_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.tv",
+"music.rock",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/anarquia-relacional-repensar-nuestros-afectos-carne-cruda-1315-audios-mp3_rf_124338112_1.html": [
@@ -390,7 +391,7 @@
 ],
 "https://www.ivoox.com/en/ander-izagirre-cronista-cumbres-abismos-carne-audios-mp3_rf_78636466_1.html": [
 "media.journalism",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/andreu-escriva-desmontando-capitalismo-verde-carne-cruda-audios-mp3_rf_103773926_1.html": [
 "climate.climate",
@@ -405,18 +406,18 @@
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/anne-waldman-ultima-beatnik-ensalada-tropical-audios-mp3_rf_96160671_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/anorexia-toni-mejias-chikos-del-maiz-rompe-el-audios-mp3_rf_71568717_1.html": [
 "science.mental-health",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/antartida-viaje-a-confines-a-ciencias-y-audios-mp3_rf_77413857_1.html": [
 "science.science",
 "climate.climate"
 ],
 "https://www.ivoox.com/en/anton-reixa-antisistema-sistema-carne-cruda-1470-audios-mp3_rf_140223936_1.html": [
-"culture.music",
+"music.rock",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/apartheid-israel-estalla-sobre-palestina-carne-audios-mp3_rf_69978206_1.html": [
@@ -434,7 +435,8 @@
 ],
 "https://www.ivoox.com/en/arabia-saudi-feminismo-entre-rejas-amnistia-carne-audios-mp3_rf_161591081_1.html": [
 "world.middle-east",
-"feminism.movement"
+"feminism.movement",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/argelia-sahara-espana-hay-detras-audios-mp3_rf_88746389_1.html": [
 "world.sahara-morocco",
@@ -512,11 +514,11 @@
 "work.public-services"
 ],
 "https://www.ivoox.com/en/backstage-pasa-parte-atras-audios-mp3_rf_88213869_1.html": [
-"culture.music",
+"music.other",
 "work.jobs"
 ],
 "https://www.ivoox.com/en/bafles-drogas-megamix-historia-del-desfase-temazo-audios-mp3_rf_134366828_1.html": [
-"culture.music",
+"music.other",
 "science.drugs"
 ],
 "https://www.ivoox.com/en/barbaros-historia-del-odio-al-extranjero-puto-mikel-audios-mp3_rf_146509502_1.html": [
@@ -528,18 +530,18 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/belen-gopegui-como-escapar-del-gran-hermano-carne-audios-mp3_rf_141586690_1.html": [
-"culture.books",
+"culture.fiction",
 "science.tech"
 ],
 "https://www.ivoox.com/en/belen-gopegui-feria-del-libro-mas-audios-mp3_rf_75901001_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/beriain-fraile-periodismo-punto-de-audios-mp3_rf_69648592_1.html": [
 "media.journalism",
 "world.africa"
 ],
 "https://www.ivoox.com/en/berlanga-retrato-del-esperpento-espanol-carne-cruda-958-audios-mp3_rf_78163489_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/bielorrusia-migrantes-como-arma-politica-mundo-a-distancia-audios-mp3_rf_78418499_1.html": [
 "migration.borders",
@@ -558,21 +560,21 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/blackwater-joana-marcus-david-ucles-bestsellers-bien-audios-mp3_rf_135183117_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/blade-runner-40-anos-pelicula-que-audios-mp3_rf_89159317_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/bob-pop-fuera-serie-sesion-continua-audios-mp3_rf_81083856_1.html": [
-"culture.film-tv",
+"culture.tv",
 "culture.comedy",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/body-horror-terrores-del-cuerpo-toma-y-audios-mp3_rf_182919997_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/bomba-estereo-perrear-planeta-carne-cruda-audios-mp3_rf_77453772_1.html": [
-"culture.music",
+"music.latin",
 "climate.climate",
 "world.latin-america"
 ],
@@ -586,7 +588,7 @@
 ],
 "https://www.ivoox.com/en/bosque-sonoro-cuentan-plantas-ensalada-audios-mp3_rf_144327902_1.html": [
 "climate.nature",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/bots-trolls-guerra-cultural-la-audios-mp3_rf_146760220_1.html": [
 "media.social-media",
@@ -594,8 +596,8 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/boxeadores-pandilleros-camellos-espana-la-audios-mp3_rf_78800822_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.flamenco",
 "history.transition"
 ],
 "https://www.ivoox.com/en/breton-limites-del-true-crime-carne-audios-mp3_rf_143960972_1.html": [
@@ -625,7 +627,7 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/camila-sosa-yo-se-quien-soy-puro-cuento-audios-mp3_rf_175141625_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/camino-a-generales-pactos-a-izquierda-y-audios-mp3_rf_109781363_1.html": [
@@ -637,7 +639,7 @@
 "work.jobs"
 ],
 "https://www.ivoox.com/en/canallas-quinquis-vuelve-cine-barrio-audios-mp3_rf_86332002_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/canarias-nueva-crisis-cayucos-carne-audios-mp3_rf_118843235_1.html": [
 "migration.borders"
@@ -674,18 +676,18 @@
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/carla-simon-ganadora-berlinale-sesion-continua-audios-mp3_rf_83920045_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carmen-laforet-mujer-nueva-tomo-y-audios-mp3_rf_77494714_1.html": [
-"culture.books",
+"culture.fiction",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/carmen-martin-gaite-lo-raro-es-no-leerla-audios-mp3_rf_144577011_1.html": [
-"culture.books",
+"culture.fiction",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/carne-cruda-10-hovik-keuchkerian-boxeador-de-audios-mp3_rf_3751022_1.html": [
-"culture.books",
+"culture.fiction",
 "culture.sports"
 ],
 "https://www.ivoox.com/en/carne-cruda-10n-el-otro-debate-597-audios-mp3_rf_43898246_1.html": [
@@ -702,25 +704,26 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-13-tortura-espana-la-audios-mp3_rf_3788223_1.html": [
-"politics.police-repression"
+"politics.police-repression",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/carne-cruda-14f-procesismo-o-progresismo-817-audios-mp3_rf_65443916_1.html": [
 "politics.regions",
 "politics.elections"
 ],
 "https://www.ivoox.com/en/carne-cruda-15-los-enemigos-siempre-audios-mp3_rf_3816331_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-15m-plazas-a-audios-mp3_rf_51067684_1.html": [
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-16-belen-gopegui-formas-de-audios-mp3_rf_3834100_1.html": [
-"culture.books",
+"culture.fiction",
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-17-alberto-san-juan-autorretrato-audios-mp3_rf_3844887_1.html": [
 "culture.art-theater",
-"culture.film-tv",
+"culture.film",
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-18-julian-assange-google-es-audios-mp3_rf_3862763_1.html": [
@@ -730,7 +733,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-19-africa-no-existe-audios-mp3_rf_3872100_1.html": [
 "world.africa",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-02-04-2014-salir-del-armario-en-audios-mp3_rf_2987148_1.html": [
 "feminism.lgtbi",
@@ -738,16 +741,17 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-02-05-14-desde-festival-audios-mp3_rf_3079506_1.html": [
 "world.sahara-morocco",
-"culture.film-tv",
+"culture.film",
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-02-07-14-paquito-d-rivera-60-audios-mp3_rf_3277707_1.html": [
-"culture.music"
+"music.other",
+"music.latin"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-04-04-2014-edificio-espana-docu-audios-mp3_rf_2994199_1.html": [
 "work.housing",
 "work.economy",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-04-06-2014-a-tercera-audios-mp3_rf_3188603_1.html": [
 "politics.monarchy",
@@ -762,14 +766,14 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-06-06-2014-la-vida-secreta-de-audios-mp3_rf_3196590_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-07-02-2014-la-voz-los-audios-mp3_rf_2825746_1.html": [
 "ideas.generations",
 "ideas.society"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-07-03-2014-sinfonia-mujeres-compositoras-audios-mp3_rf_2899986_1.html": [
-"culture.music",
+"music.other",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-07-05-2014-plantarle-cara-al-cancer-audios-mp3_rf_3094742_1.html": [
@@ -787,7 +791,7 @@
 "migration.borders"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-09-05-2014-isaias-lafuente-y-el-audios-mp3_rf_3101580_1.html": [
-"culture.books",
+"culture.nonfiction",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-09-07-14-carne-cruda-2-0-audios-mp3_rf_3298601_1.html": [
@@ -802,14 +806,14 @@
 "media.social-media"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-12-02-2014-terele-pavez-eres-la-audios-mp3_rf_2826807_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-12-03-2014-diario-un-audios-mp3_rf_2916538_1.html": [
 "science.drugs",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-13-06-14-lolo-rico-viva-audios-mp3_rf_3220029_1.html": [
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-14-02-2014-especial-tragedia-ceuta-audios-mp3_rf_2834075_1.html": [
 "migration.borders"
@@ -858,7 +862,7 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-21-02-2014-75-anos-sin-antonio-audios-mp3_rf_2855970_1.html": [
-"culture.books",
+"culture.fiction",
 "history.republic-civil-war"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-21-03-2014-22m-marchas-la-audios-mp3_rf_2946056_1.html": [
@@ -867,7 +871,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-21-05-2014-jesus-quintero-loco-audios-mp3_rf_3140659_1.html": [
 "culture.radio-podcasts",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-22-01-2014-chollos-legales-de-audios-mp3_rf_2751227_1.html": [
 "politics.corruption-courts",
@@ -878,7 +882,7 @@
 "work.public-services"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-23-05-2014-angel-petisme-ministro-de-audios-mp3_rf_3148594_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-24-01-2014-retrato-etarra-audios-mp3_rf_2756412_1.html": [
 "history.eta-gal"
@@ -899,21 +903,21 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-27-06-14-kepa-junkera-la-audios-mp3_rf_3263047_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-28-02-2014-como-defenderse-las-audios-mp3_rf_2877861_1.html": [
 "work.economy"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-28-03-2014-ramon-barea-premio-nacional-audios-mp3_rf_2970417_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-28-05-2014-iu-podemos-equo-frente-audios-mp3_rf_3164585_1.html": [
 "politics.left",
 "politics.elections"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-30-04-2014-25-anos-subterfuge-audios-mp3_rf_3073292_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-30-05-2014-raul-cimas-es-un-audios-mp3_rf_3172177_1.html": [
 "culture.comedy"
@@ -947,7 +951,7 @@
 "https://www.ivoox.com/en/carne-cruda-2-0-hora-25-03-04-2014-audios-mp3_rf_2991289_1.html": [
 "humor.sections",
 "media.far-right",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-hora-25-04-04-2014-audios-mp3_rf_2995069_1.html": [
 "humor.sections",
@@ -1165,10 +1169,10 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/carne-cruda-2-0-john-the-conqueror-los-audios-mp3_rf_2834076_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-20-las-autoridades-advierten-leer-audios-mp3_rf_3888627_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-2020-cuentame-como-te-ha-audios-mp3_rf_62917641_1.html": [
 "show.year-review"
@@ -1185,21 +1189,21 @@
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/carne-cruda-22-es-peligroso-ir-a-audios-mp3_rf_3927641_1.html": [
-"culture.film-tv",
+"culture.film",
 "media.journalism",
 "science.tech"
 ],
 "https://www.ivoox.com/en/carne-cruda-23-el-gran-wyoming-no-estamos-audios-mp3_rf_3945116_1.html": [
 "culture.comedy",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-24-hernan-zin-jon-sistiaga-audios-mp3_rf_3956089_1.html": [
 "world.palestine-israel",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-25-la-isla-minima-julio-audios-mp3_rf_3976263_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "world.middle-east"
 ],
 "https://www.ivoox.com/en/carne-cruda-26-especial-elecciones-grecia-audios-mp3_rf_3985044_1.html": [
@@ -1211,7 +1215,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-27-ciutat-morta-las-audios-mp3_rf_4005239_1.html": [
 "politics.police-repression",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-28-por-mundo-sin-ela-audios-mp3_rf_4014240_1.html": [
 "science.health"
@@ -1233,7 +1237,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-31-maruja-torres-nunca-se-audios-mp3_rf_4063629_1.html": [
 "media.journalism",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-32-herve-falciani-exclusiva-audios-mp3_rf_4073556_1.html": [
 "work.economy",
@@ -1241,7 +1245,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-33-paula-bonet-dibuja-a-audios-mp3_rf_4093567_1.html": [
 "culture.art-theater",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-34-jefe-ue-audios-mp3_rf_4107222_1.html": [
 "world.europe",
@@ -1255,7 +1259,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-35-la-historia-las-audios-mp3_rf_4127396_1.html": [
 "history.womens-history",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-36-como-ser-autonomo-y-audios-mp3_rf_4138556_1.html": [
 "work.jobs"
@@ -1269,7 +1273,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-38-pablo-iglesias-eskorzo-audios-mp3_rf_4170125_1.html": [
 "politics.left",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-39-machismos-2-0-audios-mp3_rf_4196172_1.html": [
 "feminism.masculinity",
@@ -1280,18 +1284,18 @@
 "science.drugs"
 ],
 "https://www.ivoox.com/en/carne-cruda-39-soziedad-alkoholica-audios-mp3_rf_4194474_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-40-la-siniestra-primera-novela-de-audios-mp3_rf_4204207_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-41-david-trueba-francisco-audios-mp3_rf_4226311_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-42-las-leyes-mordazas-audios-mp3_rf_4236509_1.html": [
 "politics.police-repression",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-43-todo-sobre-cannabis-audios-mp3_rf_4256797_1.html": [
 "science.drugs"
@@ -1307,13 +1311,13 @@
 "culture.radio-podcasts"
 ],
 "https://www.ivoox.com/en/carne-cruda-46-concierto-freedonia-audios-mp3_rf_4314804_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-46-concierto-los-nastys-audios-mp3_rf_4314752_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-46-concierto-neuman-audios-mp3_rf_4314526_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-46-festin-carne-cruda-audios-mp3_rf_4298279_1.html": [
 "show.meta"
@@ -1323,7 +1327,8 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-48-def-con-dos-sin-mordaza-audios-mp3_rf_4329144_1.html": [
-"culture.music",
+"music.rock",
+"music.rap",
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/carne-cruda-49-manuela-carmena-ada-audios-mp3_rf_4350476_1.html": [
@@ -1335,12 +1340,12 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-51-viggo-mortensen-rumbo-al-audios-mp3_rf_4385889_1.html": [
 "world.sahara-morocco",
-"culture.film-tv",
+"culture.film",
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/carne-cruda-52-rosa-montero-nueva-audios-mp3_rf_4396533_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-53-las-farmaceuticas-perjudican-seriamente-audios-mp3_rf_4418132_1.html": [
 "science.health",
@@ -1351,12 +1356,12 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/carne-cruda-55-jose-luis-cuerda-entrevista-audios-mp3_rf_4451068_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-55-jose-luis-cuerda-y-audios-mp3_rf_4449151_1.html": [
-"culture.film-tv",
+"culture.film",
 "show.meta",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-56-ignacio-escolar-habla-de-audios-mp3_rf_4461479_1.html": [
 "politics.corruption-courts",
@@ -1364,7 +1369,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-56-yes-we-fuck-entrevista-audios-mp3_rf_4461599_1.html": [
 "feminism.sex-love",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-56-yes-we-fuck-programa-audios-mp3_rf_4460110_1.html": [
 "feminism.sex-love"
@@ -1376,18 +1381,18 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-58-15m-daniel-guzman-audios-mp3_rf_4494937_1.html": [
 "politics.activism",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-58-barbijaputa-soto-ivars-audios-mp3_rf_4495961_1.html": [
 "feminism.movement",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-58-daniel-guzman-entrevista-audios-mp3_rf_4495949_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-59-servando-rocha-el-ejercito-audios-mp3_rf_4517045_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-6-por-hay-tanta-audios-mp3_rf_3696214_1.html": [
 "politics.corruption-courts"
@@ -1470,7 +1475,7 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-68-cesar-strawberry-entrevista-audios-mp3_rf_4663098_1.html": [
-"culture.music",
+"music.rock",
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/carne-cruda-68-ex-teniente-segura-entrevista-audios-mp3_rf_4663305_1.html": [
@@ -1486,7 +1491,7 @@
 "https://www.ivoox.com/en/carne-cruda-68-zaida-cantera-ex-teniente-audios-mp3_rf_4657340_1.html": [
 "feminism.violence",
 "politics.corruption-courts",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-69-charlie-hebdo-el-audios-mp3_rf_4677289_1.html": [
 "culture.comedy",
@@ -1552,13 +1557,13 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-74-las-mujeres-la-audios-mp3_rf_4745114_1.html": [
 "history.womens-history",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-75-juanma-bajo-ulloa-el-audios-mp3_rf_4797761_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-76-1080-recetas-para-pasar-audios-mp3_rf_4857158_1.html": [
-"culture.books",
+"culture.fiction",
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-77-cien-dias-manuela-audios-mp3_rf_8389107_1.html": [
@@ -1568,10 +1573,10 @@
 "migration.borders"
 ],
 "https://www.ivoox.com/en/carne-cruda-79-un-dia-perfecto-con-audios-mp3_rf_8431677_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-8-la-locura-evaristo-audios-mp3_rf_3723452_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-80-ultimas-victimas-del-franquismo-audios-mp3_rf_8540786_1.html": [
 "history.franco-memory",
@@ -1585,7 +1590,7 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-8220el-ano-del-descubrimiento8221-la-audios-mp3_rf_65481889_1.html": [
-"culture.film-tv",
+"culture.film",
 "work.jobs"
 ],
 "https://www.ivoox.com/en/carne-cruda-8220mi-padre-me-encerro-por-audios-mp3_rf_64560440_1.html": [
@@ -1598,27 +1603,28 @@
 "history.eta-gal"
 ],
 "https://www.ivoox.com/en/carne-cruda-85-amenabar-la-religion-podria-audios-mp3_rf_8722652_1.html": [
-"culture.film-tv",
+"culture.film",
 "ideas.religion"
 ],
 "https://www.ivoox.com/en/carne-cruda-85-la-regresion-amenabar-audios-mp3_rf_8722872_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-86-en-despacho-de-audios-mp3_rf_8817624_1.html": [
 "politics.left",
 "politics.regions"
 ],
 "https://www.ivoox.com/en/carne-cruda-87-el-iconoclasta-pau-riba-audios-mp3_rf_8837553_1.html": [
-"culture.music"
+"music.songwriters",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-88-como-asesinar-un-audios-mp3_rf_8859160_1.html": [
 "world.geopolitics",
 "science.tech",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-89-narcos-xoel-lopez-audios-mp3_rf_8949717_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.tv",
+"music.songwriters",
 "science.drugs"
 ],
 "https://www.ivoox.com/en/carne-cruda-8m-el-feminismo-contrataca-524-audios-mp3_rf_33158245_1.html": [
@@ -1653,7 +1659,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-acampadas-contra-genocidio-audios-mp3_rf_128691357_1.html": [
 "world.palestine-israel",
-"politics.activism"
+"politics.activism",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/carne-cruda-activismo-feminista-hacktivismo-anticolonial-hack-audios-mp3_rf_60932952_1.html": [
 "politics.activism",
@@ -1669,17 +1676,18 @@
 "climate.nature"
 ],
 "https://www.ivoox.com/en/carne-cruda-ahogados-tercera-ola-audios-mp3_rf_64117691_1.html": [
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-al-andalus-muy-espanol-mucho-audios-mp3_rf_60261125_1.html": [
 "history.ancient-medieval"
 ],
 "https://www.ivoox.com/en/carne-cruda-alba-flores-rozalen-vis-audios-mp3_rf_33365092_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.tv",
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-albert-pla-no-puedo-decir-audios-mp3_rf_25125222_1.html": [
-"culture.music",
+"music.songwriters",
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/carne-cruda-alberto-garzon-carne-cruda-audios-mp3_rf_48836262_1.html": [
@@ -1706,14 +1714,14 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-amaya-valdemoro-alice-wonder-audios-mp3_rf_37870170_1.html": [
 "culture.sports",
-"culture.music",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-amin-maalouf-faro-ante-audios-mp3_rf_65299695_1.html": [
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-ana-tijoux-voz-rebelde-audios-mp3_rf_58116237_1.html": [
-"culture.music",
+"music.rap",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-analisis-sentencia-del-audios-mp3_rf_43068113_1.html": [
@@ -1721,10 +1729,10 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-andres-neuman-viajero-del-tiempo-audios-mp3_rf_25587454_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-andres-trapiello-rastreando-rastro-audios-mp3_rf_29578796_1.html": [
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-anguita-salud-republica-667-audios-mp3_rf_49989298_1.html": [
 "politics.left",
@@ -1740,7 +1748,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-antonio-maestre-contra-patriotas-audios-mp3_rf_58297891_1.html": [
 "media.far-right",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-antonio-maestre-del-franquismo-al-audios-mp3_rf_43493375_1.html": [
 "history.franco-memory",
@@ -1748,11 +1756,12 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-antonio-martinez-ron-maria-rodes-audios-mp3_rf_27132985_1.html": [
 "science.science",
-"culture.music",
-"culture.books"
+"music.songwriters",
+"culture.nonfiction",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-antonio-torre-interpreta-audios-mp3_rf_30389419_1.html": [
-"culture.film-tv",
+"culture.film",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-apuestas-nueva-adiccion-507-audios-mp3_rf_31911189_1.html": [
@@ -1761,10 +1770,10 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-arde-cataluna-david-fernandez-audios-mp3_rf_43347049_1.html": [
 "politics.regions",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-arde-granada-vuelven-los-planetas-audios-mp3_rf_46876001_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-argumosa-burbuja-del-audios-mp3_rf_33721122_1.html": [
 "work.housing"
@@ -1778,7 +1787,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-ayuso-room-mate-las-audios-mp3_rf_51030197_1.html": [
 "politics.corruption-courts",
-"work.public-services"
+"work.public-services",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-bancos-partidos-jueces-montesquieu-audios-mp3_rf_30019973_1.html": [
 "politics.corruption-courts",
@@ -1789,7 +1799,7 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-banquete-literario-2018-tomo-y-audios-mp3_rf_30899762_1.html": [
-"culture.books",
+"culture.fiction",
 "show.year-review"
 ],
 "https://www.ivoox.com/en/carne-cruda-bds-boicot-a-israel-en-audios-mp3_rf_35924417_1.html": [
@@ -1798,10 +1808,10 @@
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/carne-cruda-belen-rueda-sin-miedo-a-audios-mp3_rf_23332863_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-benito-zambrano-a-intemperie-audios-mp3_rf_44586232_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-big-data-contra-corrupcion-audios-mp3_rf_23469732_1.html": [
 "science.tech",
@@ -1809,21 +1819,22 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-bill-gates-5g-vacunas-y-audios-mp3_rf_52418549_1.html": [
 "media.disinformation",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-bob-pop-guru-de-audios-mp3_rf_31666220_1.html": [
-"culture.film-tv",
+"culture.tv",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/carne-cruda-bolivia-golpe-estado-604-audios-mp3_rf_44445296_1.html": [
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-booktubers-club-los-audios-mp3_rf_23070739_1.html": [
-"culture.books",
+"culture.fiction",
 "media.social-media"
 ],
 "https://www.ivoox.com/en/carne-cruda-brays-efe-triunfa-paquita-audios-mp3_rf_27018665_1.html": [
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-brexit-ahora-si-793-audios-mp3_rf_63793288_1.html": [
 "world.europe"
@@ -1857,11 +1868,12 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-capitalismo-vena-negocio-audios-mp3_rf_64940701_1.html": [
 "science.health",
-"work.economy"
+"work.economy",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-carlos-bardem-pony-bravo-audios-mp3_rf_38823571_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-carlos-sanchez-mato-lo-audios-mp3_rf_22756068_1.html": [
 "politics.left",
@@ -1869,39 +1881,39 @@
 "show.year-review"
 ],
 "https://www.ivoox.com/en/carne-cruda-carlos-vermut-najwa-nimri-y-audios-mp3_rf_29601789_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-carme-chaparro-se-ha-escrito-audios-mp3_rf_27207141_1.html": [
-"culture.books",
+"culture.fiction",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-carmen-machi-actriz-con-audios-mp3_rf_23042505_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-carmena-novedades-carminha-en-audios-mp3_rf_32545324_1.html": [
 "politics.left",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-carne-cruda-desde-festival-audios-mp3_rf_25871695_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-carola-rackete-la-mujer-que-audios-mp3_rf_41999215_1.html": [
 "migration.borders",
 "world.europe"
 ],
 "https://www.ivoox.com/en/carne-cruda-celebra-dia-del-libro-audios-mp3_rf_50347956_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-celebramos-20-anos-de-audios-mp3_rf_22260544_1.html": [
-"culture.music"
+"music.latin"
 ],
 "https://www.ivoox.com/en/carne-cruda-cesar-rendueles-contra-desigualdad-audios-mp3_rf_60836882_1.html": [
 "work.economy",
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/carne-cruda-cesc-gay-dirige-a-sbaraglia-audios-mp3_rf_25018321_1.html": [
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/carne-cruda-chalecos-amarillos-arden-paris-y-audios-mp3_rf_30869107_1.html": [
 "world.europe",
@@ -1909,14 +1921,14 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-chicas-furiosas-putochinomaricon-audios-mp3_rf_31528023_1.html": [
 "feminism.movement",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-chile-despierta-contra-capital-audios-mp3_rf_43773725_1.html": [
 "world.latin-america",
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-christina-rosenvinge-en-crudo-y-audios-mp3_rf_23302050_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-ciencia-espana-a-hombros-audios-mp3_rf_64214965_1.html": [
 "science.science",
@@ -1926,14 +1938,14 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/carne-cruda-cine-distopico-para-tiempos-catastroficos-audios-mp3_rf_49593334_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-cine-hecho-solo-mujeres-audios-mp3_rf_33119846_1.html": [
-"culture.film-tv",
+"culture.film",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-cine-social-iluminar-sombras-audios-mp3_rf_60352779_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-clases-para-generacion-de-audios-mp3_rf_26004148_1.html": [
 "science.tech",
@@ -1960,47 +1972,53 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/carne-cruda-como-recupere-habla-el-audios-mp3_rf_26234816_1.html": [
-"culture.books",
+"culture.nonfiction",
 "science.health"
 ],
 "https://www.ivoox.com/en/carne-cruda-como-sobrevivir-a-cuarentena-audios-mp3_rf_49137882_1.html": [
 "science.mental-health",
-"ideas.society"
+"ideas.society",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-con-quien-pactara-pedro-sanchez-audios-mp3_rf_35124698_1.html": [
 "politics.elections",
 "politics.government"
 ],
 "https://www.ivoox.com/en/carne-cruda-conciertos-crudo-arizona-audios-mp3_rf_3600883_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-control-migratorio-negocio-millonario-763-audios-mp3_rf_60308832_1.html": [
 "migration.borders"
 ],
 "https://www.ivoox.com/en/carne-cruda-coronavirus-a-quien-golpea-mas-audios-mp3_rf_48984131_1.html": [
 "science.health",
-"work.economy"
+"work.economy",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-coronavirus-espana-vaciada-audios-mp3_rf_49522766_1.html": [
 "climate.rural",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-coronavirus-literatura-para-encierro-audios-mp3_rf_49367455_1.html": [
-"culture.books"
+"culture.fiction",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-coronavirus-mas-conectados-mas-controlados-audios-mp3_rf_49291572_1.html": [
 "science.tech",
-"politics.police-repression"
+"politics.police-repression",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-coronavirus-salud-de-audios-mp3_rf_48280389_1.html": [
 "science.health",
-"work.public-services"
+"work.public-services",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-corrupcion-ejercito-audios-mp3_rf_3585353_1.html": [
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/carne-cruda-cristina-fallaras-dando-guerra-programa-audios-mp3_rf_23630664_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-cuando-tu-casa-no-es-audios-mp3_rf_49558353_1.html": [
@@ -2009,7 +2027,7 @@
 "https://www.ivoox.com/en/carne-cruda-daniel-bernabe-crisis-del-audios-mp3_rf_62363291_1.html": [
 "history.transition",
 "politics.left",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-data-poder-los-audios-mp3_rf_44836760_1.html": [
 "science.tech"
@@ -2031,11 +2049,12 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-deforme-semanal-maria-hesse-audios-mp3_rf_29249275_1.html": [
 "humor.sections",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-del-coronavirus-tambien-se-sale-audios-mp3_rf_49470056_1.html": [
 "science.health",
-"science.science"
+"science.science",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-del-muro-trump-al-audios-mp3_rf_31739712_1.html": [
 "migration.borders",
@@ -2053,15 +2072,16 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-desde-fic-barcelona-carne-audios-mp3_rf_131042261_1.html": [
-"culture.film-tv",
+"culture.film",
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-desescalada-como-vamos-a-salir-audios-mp3_rf_50467494_1.html": [
 "politics.government",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-destroy-ruta-del-bakalao-carne-audios-mp3_rf_96341735_1.html": [
-"culture.music",
+"music.other",
 "history.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-dia-trabajadores-quien-audios-mp3_rf_50580521_1.html": [
@@ -2082,7 +2102,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-ecologia-contra-coronavirus-a-audios-mp3_rf_50500423_1.html": [
 "climate.nature",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-economia-antivirus-a-quien-rescatan-audios-mp3_rf_49672025_1.html": [
 "work.economy",
@@ -2093,23 +2114,27 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-eduardo-casanova-a-flor-de-audios-mp3_rf_37349863_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-educacion-busca-del-tiempo-audios-mp3_rf_50078642_1.html": [
 "work.public-services",
-"ideas.generations"
+"ideas.generations",
+"work.education",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-educacion-toxica-pantallas-que-audios-mp3_rf_46310506_1.html": [
 "science.tech",
 "ideas.generations",
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-edurne-portela-radiografia-una-audios-mp3_rf_37311474_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/carne-cruda-efectos-psicologicos-cuarentena-audios-mp3_rf_49705335_1.html": [
-"science.mental-health"
+"science.mental-health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-1-octubre-un-audios-mp3_rf_29019033_1.html": [
 "politics.regions"
@@ -2139,18 +2164,21 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-el-colapso-hospitalario-654-audios-mp3_rf_49235410_1.html": [
 "science.health",
-"work.public-services"
+"work.public-services",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-columpio-asesino-en-crudo-audios-mp3_rf_48242168_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-coronavirus-mundo-audios-mp3_rf_50962019_1.html": [
 "world.geopolitics",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-crac-del-coronavirus-650-audios-mp3_rf_49052648_1.html": [
 "work.economy",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-debatuiter-08-10-14-audios-mp3_rf_3589854_1.html": [
 "humor.sections"
@@ -2159,15 +2187,16 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-drogas-hombre-que-audios-mp3_rf_56845170_1.html": [
-"culture.music",
+"music.rock",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-fotografo-del-sol-765-audios-mp3_rf_60449168_1.html": [
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-hoyo-biznaga-otros-audios-mp3_rf_50115044_1.html": [
-"culture.film-tv",
-"culture.art-theater"
+"culture.film",
+"culture.art-theater",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-infierno-lesbos-y-audios-mp3_rf_34352042_1.html": [
 "migration.borders",
@@ -2193,8 +2222,8 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-premio-nacional-comic-audios-mp3_rf_26609436_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-repartidor-gano-a-audios-mp3_rf_59198546_1.html": [
 "work.jobs"
@@ -2212,12 +2241,13 @@
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-underground-espanol-440-audios-mp3_rf_26487652_1.html": [
-"culture.music",
+"music.rock",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/carne-cruda-el-virus-corona-audios-mp3_rf_49091745_1.html": [
 "politics.monarchy",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-elecciones-28a-que-sera-sera-audios-mp3_rf_32667542_1.html": [
 "politics.elections"
@@ -2227,16 +2257,16 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/carne-cruda-elena-medel-novela-del-audios-mp3_rf_61379210_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-elvira-lindo-twanguero-saber-audios-mp3_rf_26772664_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-en-cine-iciar-audios-mp3_rf_3669286_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-en-espana-peor-en-audios-mp3_rf_56299171_1.html": [
 "science.science",
@@ -2258,11 +2288,12 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-entender-coronavirus-las-audios-mp3_rf_48804642_1.html": [
 "science.health",
-"science.science"
+"science.science",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-entrevista-a-dilma-rousseff-audios-mp3_rf_42345305_1.html": [
 "world.latin-america",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-entrevista-a-oskar-matute-de-audios-mp3_rf_61319634_1.html": [
 "politics.regions",
@@ -2279,7 +2310,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-entrevista-al-ministro-universidades-audios-mp3_rf_56348567_1.html": [
 "politics.government",
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-entrevista-al-vicepresidente-pablo-iglesias-audios-mp3_rf_56663499_1.html": [
 "politics.left",
@@ -2287,18 +2319,19 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-erika-lust-porno-al-margen-audios-mp3_rf_32458604_1.html": [
 "feminism.sex-love",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-esa-maldita-pared-historias-de-audios-mp3_rf_36499866_1.html": [
 "politics.police-repression",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-escif-ciudad-jara-arte-audios-mp3_rf_52969200_1.html": [
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/carne-cruda-escuelas-rurales-otra-forma-de-audios-mp3_rf_58433219_1.html": [
 "climate.rural",
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-espana-no-es-belen-616-audios-mp3_rf_45542844_1.html": [
 "migration.racism",
@@ -2310,7 +2343,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-espana-salvaje-el-libro-que-audios-mp3_rf_33976520_1.html": [
 "history.franco-memory",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-especial-26m-resultados-analisis-audios-mp3_rf_36366224_1.html": [
 "politics.elections"
@@ -2331,28 +2364,29 @@
 "politics.elections"
 ],
 "https://www.ivoox.com/en/carne-cruda-especial-kubrick-odisea-de-audios-mp3_rf_31331851_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-especial-mocion-censura-436-audios-mp3_rf_26276497_1.html": [
 "politics.government"
 ],
 "https://www.ivoox.com/en/carne-cruda-especial-oscar-wilde-vida-audios-mp3_rf_41606735_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-especial-scorsese-capo-del-audios-mp3_rf_44002325_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-esta-encimera-cuesta-pulmon-audios-mp3_rf_64068263_1.html": [
 "work.housing"
 ],
 "https://www.ivoox.com/en/carne-cruda-estado-desanimo-como-nos-audios-mp3_rf_58501001_1.html": [
-"science.mental-health"
+"science.mental-health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-estamos-solos-universo-audios-mp3_rf_57595333_1.html": [
 "science.science"
 ],
 "https://www.ivoox.com/en/carne-cruda-evaristo-paramos-vida-loca-audios-mp3_rf_30699971_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-facha-el-regreso-del-fascismo-audios-mp3_rf_34795038_1.html": [
 "media.far-right"
@@ -2368,18 +2402,19 @@
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-fermin-muguruza-cine-para-revolucion-audios-mp3_rf_29179631_1.html": [
-"culture.music",
-"culture.film-tv"
+"music.rock",
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-festin-literario-navideno-rarezas-del-audios-mp3_rf_45638963_1.html": [
-"culture.books",
+"culture.fiction",
 "show.year-review"
 ],
 "https://www.ivoox.com/en/carne-cruda-fiesta-de-fin-de-curso-audios-mp3_rf_53569295_1.html": [
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-filosofia-para-tiempos-coronavirus-audios-mp3_rf_49955545_1.html": [
-"ideas.philosophy"
+"ideas.philosophy",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-fue-unamuno-asesinado-el-audios-mp3_rf_60157452_1.html": [
 "history.franco-memory",
@@ -2391,7 +2426,7 @@
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-funtastic-festi-mas-loco-audios-mp3_rf_43457796_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-futuristas-distopicos-creadores-que-audios-mp3_rf_58026228_1.html": [
 "culture.art-theater",
@@ -2401,7 +2436,7 @@
 "world.palestine-israel"
 ],
 "https://www.ivoox.com/en/carne-cruda-gioconda-belli-bendigo-mi-sexo-audios-mp3_rf_23607938_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/carne-cruda-gitanos-temporeras-incendios-audios-mp3_rf_65984223_1.html": [
@@ -2415,10 +2450,11 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-gobierno-oposicion-frente-al-audios-mp3_rf_49816081_1.html": [
 "politics.government",
-"politics.elections"
+"politics.elections",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-god-save-the-queens-pioneras-audios-mp3_rf_34314330_1.html": [
-"culture.music",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-granada-tiembla-manual-para-terremotos-audios-mp3_rf_65580209_1.html": [
@@ -2426,14 +2462,14 @@
 "climate.disasters"
 ],
 "https://www.ivoox.com/en/carne-cruda-grandes-escritoras-actuales-tomo-y-audios-mp3_rf_53369116_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-grandes-parejas-del-rock-and-audios-mp3_rf_30570827_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-gustavo-salmeron-docu-audios-mp3_rf_23945114_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-habemus-gobierno-coalicion-la-audios-mp3_rf_46210964_1.html": [
 "politics.government",
@@ -2469,10 +2505,11 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-historia-espana-canciones-audios-mp3_rf_26754952_1.html": [
 "history.other",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-homenaje-a-victimas-del-audios-mp3_rf_52515067_1.html": [
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-hora-25-03-03-14-and-audios-mp3_rf_2888559_1.html": [
 "humor.sections",
@@ -2589,8 +2626,8 @@
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-hugo-silva-la-mala-audios-mp3_rf_51922857_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.tv",
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-i-escolar-j-bosch-audios-mp3_rf_26407788_1.html": [
 "politics.corruption-courts",
@@ -2598,7 +2635,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-inaki-gabilondo-morgan-desde-audios-mp3_rf_34891550_1.html": [
 "media.journalism",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-influencers-pueblo-orgullo-rural-audios-mp3_rf_65080999_1.html": [
 "climate.rural",
@@ -2609,18 +2646,18 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/carne-cruda-ingrid-garcia-jonnson-viene-la-audios-mp3_rf_34045734_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-inigo-errejon-carne-cruda-audios-mp3_rf_42511908_1.html": [
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-inigo-errejon-mueveloreina-el-audios-mp3_rf_26171917_1.html": [
 "politics.left",
-"culture.music",
+"music.rap",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/carne-cruda-insurreccion-novela-okupa-de-audios-mp3_rf_43183527_1.html": [
-"culture.books",
+"culture.fiction",
 "work.housing"
 ],
 "https://www.ivoox.com/en/carne-cruda-irene-montero-virginia-maestro-audios-mp3_rf_43622809_1.html": [
@@ -2628,21 +2665,21 @@
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-isabel-coixet-cine-se-audios-mp3_rf_57508264_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-isaki-lacuesta-maga-audios-mp3_rf_30256106_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-ivan-ferreiro-crudo-y-audios-mp3_rf_33804008_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-james-rhodes-en-crudo-y-audios-mp3_rf_31559024_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-javier-perez-andujar-escritor-audios-mp3_rf_33766578_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-joan-coscubiela-contra-extremismo-audios-mp3_rf_24261870_1.html": [
 "politics.regions",
@@ -2654,11 +2691,11 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-joaquin-reyes-ernesto-sevilla-audios-mp3_rf_29413800_1.html": [
 "culture.comedy",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-joe-sacco-califato-audios-mp3_rf_60656923_1.html": [
 "culture.art-theater",
-"culture.music",
+"music.flamenco",
 "world.palestine-israel"
 ],
 "https://www.ivoox.com/en/carne-cruda-jordi-evole-inigo-errejon-y-audios-mp3_rf_3638884_1.html": [
@@ -2667,28 +2704,29 @@
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/carne-cruda-josele-santiago-como-nunca-lo-audios-mp3_rf_22928512_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-jovenes-aunque-sobradamente-confinados-como-audios-mp3_rf_53110339_1.html": [
 "ideas.generations",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-joy-division-historia-contada-audios-mp3_rf_51704651_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-juan-diego-botto-fuera-de-audios-mp3_rf_27243397_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-juicio-a-assange-10-anos-audios-mp3_rf_62565070_1.html": [
 "media.journalism",
 "world.us"
 ],
 "https://www.ivoox.com/en/carne-cruda-julia-navarro-bestseller-de-audios-mp3_rf_30232137_1.html": [
-"culture.books",
+"culture.fiction",
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/carne-cruda-julian-lopez-lo-mejor-audios-mp3_rf_32318306_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-junqueras-el-psc-defiende-una-audios-mp3_rf_65125590_1.html": [
 "politics.regions",
@@ -2696,16 +2734,17 @@
 "humor.sections"
 ],
 "https://www.ivoox.com/en/carne-cruda-kamikazes-del-teatro-contra-miedo-audios-mp3_rf_64410035_1.html": [
-"culture.art-theater"
+"culture.art-theater",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-kase-o-en-crudo-en-audios-mp3_rf_44873700_1.html": [
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-kase-o-historia-audios-mp3_rf_63958511_1.html": [
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-kase-o-referendum-monarquia-audios-mp3_rf_30355740_1.html": [
-"culture.music",
+"music.rap",
 "politics.monarchy"
 ],
 "https://www.ivoox.com/en/carne-cruda-khashoggi-arabia-saudi-asesina-al-audios-mp3_rf_29534769_1.html": [
@@ -2713,10 +2752,10 @@
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-kiko-veneno-sigue-rompiendo-587-audios-mp3_rf_42942298_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-kirmen-uribe-irantzu-varela-la-audios-mp3_rf_26732123_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement",
 "migration.borders"
 ],
@@ -2728,7 +2767,8 @@
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-ciudad-donde-queremos-vivir-audios-mp3_rf_50777132_1.html": [
-"climate.tourism-cities"
+"climate.tourism-cities",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-colonizacion-america-a-audios-mp3_rf_57921806_1.html": [
 "history.colonialism",
@@ -2743,7 +2783,7 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-generacion-pasota-antonio-orejudo-audios-mp3_rf_28898231_1.html": [
-"culture.books",
+"culture.fiction",
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-guerra-del-taxi-509-audios-mp3_rf_32039267_1.html": [
@@ -2752,7 +2792,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-la-guerra-politica-la-audios-mp3_rf_57329169_1.html": [
 "politics.government",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-ingobernable-es-indesalojable-568-audios-mp3_rf_37666450_1.html": [
 "work.housing",
@@ -2779,14 +2820,14 @@
 "climate.climate"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-rebelion-jorge-ilegal-audios-mp3_rf_29388353_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-resistencia-a-antibioticos-es-audios-mp3_rf_25474499_1.html": [
 "science.health"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-revolucion-nihilista-tropical-ensalada-audios-mp3_rf_61023516_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-revolucion-podcasts-audios-mp3_rf_23720937_1.html": [
 "culture.radio-podcasts"
@@ -2795,17 +2836,18 @@
 "history.transition"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-trinchera-infinita-julieta-serrano-audios-mp3_rf_46841635_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-ultima-gran-novela-latinoamericana-audios-mp3_rf_57036475_1.html": [
-"culture.books",
+"culture.fiction",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-la-universidad-espanola-a-examen-audios-mp3_rf_28839434_1.html": [
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-las-cartas-amor-en-audios-mp3_rf_44284048_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/carne-cruda-las-cientificas-no-somos-un-audios-mp3_rf_47652823_1.html": [
@@ -2835,37 +2877,40 @@
 "history.ancient-medieval"
 ],
 "https://www.ivoox.com/en/carne-cruda-laura-restrepo-heredera-gabo-audios-mp3_rf_26126925_1.html": [
-"culture.books",
+"culture.fiction",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-lehman-brothers-10-anos-del-audios-mp3_rf_28559276_1.html": [
 "work.economy"
 ],
 "https://www.ivoox.com/en/carne-cruda-leila-guerriero-barbijaputa-escritoras-audios-mp3_rf_47155199_1.html": [
-"culture.books",
+"culture.nonfiction",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-leticia-dolera-arte-muhe-y-audios-mp3_rf_24758627_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/carne-cruda-ley-educacion-a-examen-audios-mp3_rf_60989638_1.html": [
 "work.public-services",
-"politics.government"
+"politics.government",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-libros-contra-encierro-el-audios-mp3_rf_65779525_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-libros-para-leer-a-oscuras-audios-mp3_rf_24702357_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-libros-rockeros-literatura-se-audios-mp3_rf_66024773_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-llevo-8-meses-sintomas-audios-mp3_rf_61111799_1.html": [
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-lo-mejor-del-ano-en-audios-mp3_rf_30728981_1.html": [
 "science.science",
@@ -2878,7 +2923,7 @@
 "show.year-review"
 ],
 "https://www.ivoox.com/en/carne-cruda-lola-duenas-madre-no-hay-audios-mp3_rf_29067748_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-los-400-golpes-carne-audios-mp3_rf_23982949_1.html": [
 "show.meta"
@@ -2888,7 +2933,7 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-los-chikos-del-maiz-en-audios-mp3_rf_42774141_1.html": [
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-los-confines-ciudad-audios-mp3_rf_57459492_1.html": [
 "work.economy",
@@ -2899,28 +2944,29 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-los-sanitarios-nos-dan-la-audios-mp3_rf_50312916_1.html": [
 "science.health",
-"work.public-services"
+"work.public-services",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-lucia-mbomio-ser-negra-en-audios-mp3_rf_47301263_1.html": [
 "migration.racism",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-luis-pastor-que-fue-de-audios-mp3_rf_23092788_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-mala-rodriguez-por-todas-audios-mp3_rf_29858184_1.html": [
-"culture.music",
+"music.rap",
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/carne-cruda-malagon-activista-del-humor-grafico-audios-mp3_rf_26107113_1.html": [
 "culture.comedy",
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-malas-noticias-berri-txarrak-se-audios-mp3_rf_36722047_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-malasana-bombas-rock-resistencia-audios-mp3_rf_35410017_1.html": [
-"culture.music",
+"music.rock",
 "history.transition"
 ],
 "https://www.ivoox.com/en/carne-cruda-maldito-estereotipo-medios-publicidad-y-audios-mp3_rf_66178183_1.html": [
@@ -2928,47 +2974,47 @@
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-manel-crudo-en-audios-mp3_rf_45362899_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-manifiesto-comunista-america-audios-mp3_rf_57698210_1.html": [
-"culture.books",
+"culture.nonfiction",
 "world.us",
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-manolo-garcia-ultimo-de-audios-mp3_rf_52152389_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-manteros-vivir-morir-huyendo-audios-mp3_rf_24629508_1.html": [
 "migration.racism",
 "migration.borders"
 ],
 "https://www.ivoox.com/en/carne-cruda-manu-chao-el-clandestino-605-audios-mp3_rf_44553704_1.html": [
-"culture.music"
+"music.latin"
 ],
 "https://www.ivoox.com/en/carne-cruda-manuel-vilas-triunfa-ordesa-audios-mp3_rf_26631677_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-mara-torres-informar-tiempos-audios-mp3_rf_25849576_1.html": [
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-maria-sanchez-mujeres-campo-audios-mp3_rf_32874190_1.html": [
-"culture.books",
+"culture.nonfiction",
 "climate.rural",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-mariano-barroso-juan-antonio-bayona-audios-mp3_rf_26383057_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-marina-garces-filosofia-combate-audios-mp3_rf_23441009_1.html": [
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/carne-cruda-marta-etura-pedro-vallin-e-audios-mp3_rf_45097902_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-marta-flich-crudo-pimento-audios-mp3_rf_39158201_1.html": [
 "work.economy",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-martha-cooper-fotografa-del-audios-mp3_rf_48710434_1.html": [
 "culture.art-theater"
@@ -2978,17 +3024,18 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-matematicas-coronavirus-dicen-audios-mp3_rf_50923327_1.html": [
 "science.science",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-maternidades-ser-o-no-ser-audios-mp3_rf_36646861_1.html": [
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/carne-cruda-mauro-entrialgo-dibujante-lo-audios-mp3_rf_24371401_1.html": [
-"culture.books",
+"culture.fiction",
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/carne-cruda-mayte-martin-cantaora-libre-audios-mp3_rf_23574798_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-medicina-rural-sanidad-en-audios-mp3_rf_60793669_1.html": [
 "science.health",
@@ -3013,14 +3060,15 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-migrantes-ante-coronavirus-fuera-audios-mp3_rf_50042327_1.html": [
 "migration.borders",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-miguel-noguera-humor-retorcido-445-audios-mp3_rf_26650920_1.html": [
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/carne-cruda-moderna-pueblo-superpoder-feminista-audios-mp3_rf_22729315_1.html": [
 "feminism.movement",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-moria-campo-concentracion-de-audios-mp3_rf_56935486_1.html": [
 "migration.borders",
@@ -3041,17 +3089,18 @@
 "https://www.ivoox.com/en/carne-cruda-mundo-enfermo-vacunacion-desigual-y-audios-mp3_rf_64886119_1.html": [
 "world.middle-east",
 "science.health",
-"world.geopolitics"
+"world.geopolitics",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-nacho-carretero-corredor-audios-mp3_rf_28924789_1.html": [
 "media.journalism",
 "world.us"
 ],
 "https://www.ivoox.com/en/carne-cruda-nacho-vegas-en-crudo-y-audios-mp3_rf_29089102_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-nazario-memorias-del-desenfreno-458-audios-mp3_rf_28646627_1.html": [
-"culture.books",
+"culture.nonfiction",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/carne-cruda-nazis-feminazis-planazo-de-audios-mp3_rf_51318661_1.html": [
@@ -3061,7 +3110,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-neurociencia-sinestesia-rock-and-audios-mp3_rf_29886258_1.html": [
 "science.science",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-nissan-alcoa-crisis-audios-mp3_rf_51672235_1.html": [
 "work.jobs",
@@ -3088,7 +3137,7 @@
 "migration.borders"
 ],
 "https://www.ivoox.com/en/carne-cruda-no-hay-peli-sin-barbara-audios-mp3_rf_22649519_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-no-me-acuerdo-que-audios-mp3_rf_25091227_1.html": [
 "science.health"
@@ -3102,7 +3151,8 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/carne-cruda-nos-conocimos-cuarentena-historias-audios-mp3_rf_52186882_1.html": [
-"ideas.society"
+"ideas.society",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-ocupacion-falsa-alarma-783-audios-mp3_rf_62307379_1.html": [
 "work.housing",
@@ -3110,7 +3160,8 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-ocurrio-dentro-sus-casas-audios-mp3_rf_50731182_1.html": [
 "feminism.violence",
-"ideas.society"
+"ideas.society",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-ofendiditos-como-conservadores-ridiculizan-audios-mp3_rf_35595446_1.html": [
 "politics.activism",
@@ -3124,7 +3175,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-orgullo-loco-love-of-audios-mp3_rf_26025529_1.html": [
 "science.mental-health",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-otros-airbnb-amazon-deliveroo-audios-mp3_rf_24124915_1.html": [
 "science.tech",
@@ -3132,37 +3183,39 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-pablo-carbonell-hay-hombre-audios-mp3_rf_38490875_1.html": [
 "culture.comedy",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-pablo-hasel-a-carcel-audios-mp3_rf_64774312_1.html": [
 "politics.police-repression",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-paco-leon-carolina-durante-audios-mp3_rf_30091853_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"culture.tv",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-paco-roca-cristina-duran-y-audios-mp3_rf_44721642_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-panza-burro-novela-audios-mp3_rf_58328057_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-pata-negra-anarquia-flamenco-audios-mp3_rf_33332315_1.html": [
-"culture.music"
+"music.flamenco",
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-patria-premio-nacional-narrativa-audios-mp3_rf_22349760_1.html": [
-"culture.books",
+"culture.fiction",
 "history.eta-gal"
 ],
 "https://www.ivoox.com/en/carne-cruda-paula-bonet-aitor-saraiba-audios-mp3_rf_25405448_1.html": [
-"culture.books",
+"culture.fiction",
 "culture.art-theater",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-pazo-meiras-triangulo-amor-audios-mp3_rf_28532106_1.html": [
 "history.franco-memory",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-pederastia-iglesia-un-audios-mp3_rf_31297379_1.html": [
 "ideas.religion",
@@ -3193,10 +3246,10 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-planeta-censura-a-gregorio-moran-audios-mp3_rf_3610816_1.html": [
 "media.journalism",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-poema-universal-poema-de-audios-mp3_rf_63081832_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-pontevedra-ciudad-los-audios-mp3_rf_107357060_1.html": [
 "climate.tourism-cities",
@@ -3232,11 +3285,13 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-que-hace-cada-pais-contra-audios-mp3_rf_49202688_1.html": [
 "world.geopolitics",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-que-pasa-material-audios-mp3_rf_49326224_1.html": [
 "science.health",
-"politics.government"
+"politics.government",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-que-son-cdr-420-audios-mp3_rf_25497685_1.html": [
 "politics.regions",
@@ -3247,14 +3302,15 @@
 "politics.monarchy"
 ],
 "https://www.ivoox.com/en/carne-cruda-quien-a-hierro-mata-pelicula-audios-mp3_rf_41243847_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-quien-puede-tener-nino-audios-mp3_rf_37622221_1.html": [
-"culture.film-tv",
+"culture.film",
+"culture.tv",
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/carne-cruda-quinquis-serie-b-destape-y-audios-mp3_rf_56385505_1.html": [
-"culture.film-tv",
+"culture.film",
 "history.transition"
 ],
 "https://www.ivoox.com/en/carne-cruda-rebelion-contra-cambio-climatico-audios-mp3_rf_34223405_1.html": [
@@ -3270,16 +3326,17 @@
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/carne-cruda-reinas-del-grito-chicas-cine-audios-mp3_rf_64979209_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-residencias-ancianos-solos-ante-audios-mp3_rf_49436868_1.html": [
 "work.public-services",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-residente-de-crisis-de-audios-mp3_rf_51440100_1.html": [
-"culture.music",
+"music.rap",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/carne-cruda-resumen-2020-ano-que-audios-mp3_rf_62790638_1.html": [
@@ -3291,7 +3348,8 @@
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/carne-cruda-reyes-del-rap-reinas-de-audios-mp3_rf_62622687_1.html": [
-"culture.music"
+"music.rap",
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-roberta-marrero-heroes-pop-de-audios-mp3_rf_28715639_1.html": [
 "feminism.lgtbi",
@@ -3302,44 +3360,45 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/carne-cruda-rocio-marquez-maga-del-audios-mp3_rf_33534137_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/carne-cruda-rockdelux-adios-a-revista-audios-mp3_rf_50848644_1.html": [
-"culture.music",
+"music.rock",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-rodrigo-cuevas-memoria-diversidad-audios-mp3_rf_60701177_1.html": [
-"culture.music",
+"music.flamenco",
 "feminism.lgtbi",
 "climate.rural"
 ],
 "https://www.ivoox.com/en/carne-cruda-roger-wolfe-poeta-del-realismo-audios-mp3_rf_31976161_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-rozalen-santero-brieva-putochinomaricon-y-audios-mp3_rf_41942591_1.html": [
-"culture.music",
+"music.songwriters",
+"music.rock",
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/carne-cruda-sabino-mendez-rocker-ilustrado-audios-mp3_rf_24147066_1.html": [
-"culture.music",
-"culture.books"
+"music.rock",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-salinger-guardian-si-mismo-audios-mp3_rf_50995398_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-salir-del-armario-con-beatriz-audios-mp3_rf_53061579_1.html": [
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/carne-cruda-salvemos-a-cultura-que-audios-mp3_rf_51149614_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/carne-cruda-sanar-al-planeta-ganaderia-ecologica-audios-mp3_rf_51219306_1.html": [
 "climate.food",
 "climate.climate"
 ],
 "https://www.ivoox.com/en/carne-cruda-santiago-alba-presenta-ultima-hora-audios-mp3_rf_37050564_1.html": [
-"culture.books",
+"culture.fiction",
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-satisfyer-revolucion-sexual-o-marketing-audios-mp3_rf_46627070_1.html": [
@@ -3363,7 +3422,8 @@
 "climate.climate"
 ],
 "https://www.ivoox.com/en/carne-cruda-sexo-cuarentena-amar-en-audios-mp3_rf_50385922_1.html": [
-"feminism.sex-love"
+"feminism.sex-love",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-sexo-sin-reglas-416-audios-mp3_rf_25310968_1.html": [
 "feminism.sex-love"
@@ -3372,10 +3432,11 @@
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/carne-cruda-siniestro-total-en-crudo-y-audios-mp3_rf_47693282_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-sobrevivir-al-coronavirus-hablan-los-audios-mp3_rf_51888698_1.html": [
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-sol-plaza-a-audios-mp3_rf_181676215_1.html": [
 "politics.activism",
@@ -3383,11 +3444,11 @@
 "work.housing"
 ],
 "https://www.ivoox.com/en/carne-cruda-soledad-puertolas-rompe-silencio-audios-mp3_rf_36229506_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/carne-cruda-sorogoyen-radiografia-del-antidisturbios-audios-mp3_rf_58163143_1.html": [
-"culture.film-tv",
+"culture.tv",
 "politics.police-repression",
 "humor.sections"
 ],
@@ -3396,7 +3457,7 @@
 "media.social-media"
 ],
 "https://www.ivoox.com/en/carne-cruda-star-wars-filosofia-e-ideologia-audios-mp3_rf_22838265_1.html": [
-"culture.film-tv",
+"culture.film",
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/carne-cruda-teatro-del-barrio-audios-mp3_rf_23374223_1.html": [
@@ -3409,7 +3470,8 @@
 "climate.food"
 ],
 "https://www.ivoox.com/en/carne-cruda-tener-cancer-pandemia-807-audios-mp3_rf_64719322_1.html": [
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-tenerife-leche-condensada-polvo-de-audios-mp3_rf_105446346_1.html": [
 "show.meta",
@@ -3426,27 +3488,27 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/carne-cruda-the-clash-la-unica-banda-audios-mp3_rf_47968294_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-the-kinks-reyes-con-audios-mp3_rf_22969896_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-todas-leen-a-clarice-lispector-audios-mp3_rf_64311860_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/carne-cruda-todo-tarantino-sesion-continua-556-audios-mp3_rf_36463994_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-todos-tenemos-cancer-cc384-a-audios-mp3_rf_23221310_1.html": [
 "science.health"
 ],
 "https://www.ivoox.com/en/carne-cruda-tom-waits-crooner-del-subsuelo-audios-mp3_rf_46541708_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-tour-tania-sanchez-leon-audios-mp3_rf_3806602_1.html": [
 "show.meta",
 "politics.left",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-trabajadores-lucha-alcoa-amazon-audios-mp3_rf_31361607_1.html": [
 "work.jobs"
@@ -3484,11 +3546,12 @@
 "climate.climate"
 ],
 "https://www.ivoox.com/en/carne-cruda-ursula-corbero-julio-medem-audios-mp3_rf_29743644_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-vacunas-para-cuando-cura-audios-mp3_rf_60497703_1.html": [
 "science.health",
-"humor.sections"
+"humor.sections",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/carne-cruda-valencia-20-febrero-audios-mp3_rf_47963372_1.html": [
 "show.meta"
@@ -3499,7 +3562,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-valtonyc-willy-toledo-strawberry-estreno-audios-mp3_rf_28505016_1.html": [
 "politics.police-repression",
-"culture.music",
+"music.rap",
 "show.meta"
 ],
 "https://www.ivoox.com/en/carne-cruda-venezuela-encrucijada-510-audios-mp3_rf_32271481_1.html": [
@@ -3515,10 +3578,11 @@
 "https://www.ivoox.com/en/carne-cruda-veto-parental-censura-las-audios-mp3_rf_46755584_1.html": [
 "work.public-services",
 "media.far-right",
-"feminism.lgtbi"
+"feminism.lgtbi",
+"work.education"
 ],
 "https://www.ivoox.com/en/carne-cruda-vetusta-morla-en-crudo-y-audios-mp3_rf_36928177_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-victimas-crisis-mentiras-audios-mp3_rf_23511895_1.html": [
 "work.economy"
@@ -3527,7 +3591,7 @@
 "history.eta-gal"
 ],
 "https://www.ivoox.com/en/carne-cruda-videoclips-armas-sumision-masiva-audios-mp3_rf_22948505_1.html": [
-"culture.music",
+"music.other",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/carne-cruda-videojuegos-nuevo-deporte-rey-audios-mp3_rf_30414066_1.html": [
@@ -3535,13 +3599,13 @@
 "science.tech"
 ],
 "https://www.ivoox.com/en/carne-cruda-viggo-mortensen-creador-total-732-audios-mp3_rf_57176801_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carne-cruda-violencia-policial-de-linares-a-audios-mp3_rf_65650638_1.html": [
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/carne-cruda-virginia-woolf-mundo-propio-audios-mp3_rf_48498280_1.html": [
-"culture.books",
+"culture.fiction",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/carne-cruda-vivir-cualquier-parte-formas-audios-mp3_rf_32919336_1.html": [
@@ -3551,10 +3615,11 @@
 "climate.rural"
 ],
 "https://www.ivoox.com/en/carne-cruda-xoel-lopez-en-crudo-y-audios-mp3_rf_22857338_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/carne-cruda-yellow-mellow-nathy-peluso-audios-mp3_rf_25739408_1.html": [
-"culture.music"
+"music.rock",
+"music.rap"
 ],
 "https://www.ivoox.com/en/carne-cruda-yo-mussolini-leo-bassi-contra-audios-mp3_rf_44033578_1.html": [
 "culture.comedy",
@@ -3562,7 +3627,7 @@
 ],
 "https://www.ivoox.com/en/carne-cruda-yo-sobrevivi-a-bataclan-audios-mp3_rf_29697063_1.html": [
 "world.europe",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-yolanda-diaz-ministra-trabajo-audios-mp3_rf_50542128_1.html": [
 "politics.left",
@@ -3570,7 +3635,7 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/carne-cruda-yosi-los-suaves-los-audios-mp3_rf_35871686_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/carne-cruda-zaldibar-problema-de-audios-mp3_rf_48184230_1.html": [
 "climate.disasters",
@@ -3593,11 +3658,12 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/carolina-yuste-infiltrada-goya-carne-audios-mp3_rf_138707552_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/carpetas-azules-archivos-tortura-carne-audios-mp3_rf_124165076_1.html": [
 "politics.police-repression",
-"history.franco-memory"
+"history.franco-memory",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/casa-piscina-sueno-humedo-la-audios-mp3_rf_71253271_1.html": [
 "work.economy",
@@ -3614,7 +3680,7 @@
 ],
 "https://www.ivoox.com/en/castillejo-cura-invento-spotify-de-audios-mp3_rf_71921379_1.html": [
 "history.other",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cataluna-despues-del-proces-nido-de-rojos-audios-mp3_rf_128804898_1.html": [
 "politics.regions"
@@ -3645,7 +3711,7 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/cc-001-rosendo-como-nunca-lo-habias-audios-mp3_rf_3565436_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-100-oigo-voces-pero-no-estoy-audios-mp3_rf_9281193_1.html": [
 "science.mental-health"
@@ -3654,14 +3720,14 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-102-barbara-lennie-chica-magica-audios-mp3_rf_9351031_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-103-pablo-casado-pp-el-caso-audios-mp3_rf_9362997_1.html": [
 "politics.elections",
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/cc-104-literatura-comprometida-contra-cultura-audios-mp3_rf_9414793_1.html": [
-"culture.books",
+"culture.fiction",
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/cc-105-yihadismo-lo-no-te-audios-mp3_rf_9427563_1.html": [
@@ -3669,13 +3735,13 @@
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/cc-106-vetusta-morla-como-hacerse-grandes-audios-mp3_rf_9439936_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-107-las-mentiras-transicion-audios-mp3_rf_9490702_1.html": [
 "history.transition"
 ],
 "https://www.ivoox.com/en/cc-108-la-droga-oral-chus-audios-mp3_rf_9503920_1.html": [
-"culture.film-tv",
+"culture.film",
 "science.drugs"
 ],
 "https://www.ivoox.com/en/cc-109-que-pasa-siria-programa-audios-mp3_rf_9515470_1.html": [
@@ -3708,19 +3774,19 @@
 "politics.elections"
 ],
 "https://www.ivoox.com/en/cc-117-nacho-vegas-candidato-populista-programa-audios-mp3_rf_9755377_1.html": [
-"culture.music",
+"music.songwriters",
 "politics.elections"
 ],
 "https://www.ivoox.com/en/cc-118-elecciones-20d-dia-despues-audios-mp3_rf_9812544_1.html": [
 "politics.elections"
 ],
 "https://www.ivoox.com/en/cc-119-quien-vive-ahi-juanito-audios-mp3_rf_9823471_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-120-lo-mejor-cultura-audios-mp3_rf_9912718_1.html": [
 "show.year-review",
-"culture.music",
-"culture.books"
+"music.other",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-121-lo-mejor-tecnologia-audios-mp3_rf_9923185_1.html": [
 "show.year-review",
@@ -3731,17 +3797,17 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-123-albert-pla-su-espana-audios-mp3_rf_9992641_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-124-entrevista-antonio-banos-cup-programa-audios-mp3_rf_10044876_1.html": [
 "politics.regions",
 "politics.left"
 ],
 "https://www.ivoox.com/en/cc-125-especial-david-bowie-programa-completo-audios-mp3_rf_10058201_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-126-el-comensal-otros-libros-audios-mp3_rf_10070774_1.html": [
-"culture.books",
+"culture.fiction",
 "show.year-review"
 ],
 "https://www.ivoox.com/en/cc-127-ramon-lobo-periodista-que-audios-mp3_rf_10123137_1.html": [
@@ -3755,45 +3821,45 @@
 ],
 "https://www.ivoox.com/en/cc-130-peris-mencheta-making-a-murderer-audios-mp3_rf_10202466_1.html": [
 "culture.art-theater",
-"culture.film-tv",
+"culture.tv",
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/cc-131-como-funciona-cerebro-programa-audios-mp3_rf_10215906_1.html": [
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-132-costa-gavras-cine-contra-poder-audios-mp3_rf_10228904_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-133-la-novia-movimiento-audios-mp3_rf_10285981_1.html": [
-"culture.music",
+"music.rock",
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/cc-134-barcenas-pp-el-audios-mp3_rf_10300001_1.html": [
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/cc-135-el-drogas-escribe-para-ninos-audios-mp3_rf_10313154_1.html": [
-"culture.music",
-"culture.books"
+"music.rock",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-136-pablo-iglesias-el-langui-audios-mp3_rf_10368514_1.html": [
 "politics.left",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/cc-137-deportes-para-robots-diego-audios-mp3_rf_10382512_1.html": [
 "science.tech",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-138-manuel-rivas-oscar-avendano-audios-mp3_rf_10396449_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-140-una-vuelta-al-tercer-mundo-audios-mp3_rf_10466994_1.html": [
 "world.geopolitics",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-141-transgenicos-biscuit-programa-completo-audios-mp3_rf_10481340_1.html": [
 "climate.food",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-142-entrevista-yanis-varoufakis-la-entrevista-audios-mp3_rf_10539558_1.html": [
 "world.europe",
@@ -3813,11 +3879,11 @@
 ],
 "https://www.ivoox.com/en/cc-144-cocaina-libros-otras-adicciones-audios-mp3_rf_10568602_1.html": [
 "science.drugs",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-145-luis-tosar-aurora-audios-mp3_rf_10627366_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.rock",
 "show.meta"
 ],
 "https://www.ivoox.com/en/cc-146-la-casa-paco-roca-audios-mp3_rf_10642400_1.html": [
@@ -3834,7 +3900,7 @@
 "https://www.ivoox.com/en/cc-149-ignacio-ramonet-quique-gonzalez-audios-mp3_rf_10732373_1.html": [
 "media.journalism",
 "world.latin-america",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-150-activistas-acosados-periodistas-perseguidos-programa-audios-mp3_rf_10748820_1.html": [
 "politics.police-repression",
@@ -3842,7 +3908,7 @@
 ],
 "https://www.ivoox.com/en/cc-151-quien-es-barbijaputa-soledad-audios-mp3_rf_10809155_1.html": [
 "feminism.movement",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-152-que-pasa-despues-la-audios-mp3_rf_10823326_1.html": [
 "world.geopolitics",
@@ -3850,25 +3916,25 @@
 ],
 "https://www.ivoox.com/en/cc-153-transgenicos-2-ninos-mutantes-audios-mp3_rf_10838021_1.html": [
 "climate.food",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-154-james-rhodes-pianista-autor-de-audios-mp3_rf_10893023_1.html": [
-"culture.music",
-"culture.books"
+"music.other",
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/cc-155-jose-sacristan-dada-programa-audios-mp3_rf_10906372_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-156-ondas-gravitacionales-programa-completo-audios-mp3_rf_10965525_1.html": [
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-157-manel-fontdevila-dorantes-programa-audios-mp3_rf_10979965_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-158-fermin-muguruza-yemen-programa-audios-mp3_rf_10993220_1.html": [
-"culture.music",
+"music.rock",
 "world.middle-east"
 ],
 "https://www.ivoox.com/en/cc-159-la-desfachatez-intelectual-programa-completo-audios-mp3_rf_11049944_1.html": [
@@ -3880,14 +3946,14 @@
 "science.tech"
 ],
 "https://www.ivoox.com/en/cc-161-cesc-gay-leon-benavente-audios-mp3_rf_11077515_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-162-jenn-diaz-nueva-martin-audios-mp3_rf_11134481_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-163-ilegales-30-anos-rock-audios-mp3_rf_11148294_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-164-panamapapers-fund-tony-manero-audios-mp3_rf_11162141_1.html": [
 "politics.corruption-courts",
@@ -3897,14 +3963,14 @@
 "https://www.ivoox.com/en/cc-165-el-roto-bisturi-de-audios-mp3_rf_11218101_1.html": [
 "culture.art-theater",
 "work.economy",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-166-isaac-rosa-historia-de-audios-mp3_rf_11234794_1.html": [
-"culture.books",
+"culture.fiction",
 "work.housing"
 ],
 "https://www.ivoox.com/en/cc-167-maria-moliner-diccionario-que-audios-mp3_rf_11250219_1.html": [
-"culture.books",
+"culture.nonfiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/cc-168-zika-ebola-gripe-como-audios-mp3_rf_11308204_1.html": [
@@ -3916,18 +3982,18 @@
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-170-enredados-ramas-de-audios-mp3_rf_11336876_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-171-malikian-genio-del-violin-audios-mp3_rf_11392266_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-172-que-pasara-26-j-audios-mp3_rf_11405772_1.html": [
 "politics.elections"
 ],
 "https://www.ivoox.com/en/cc-173-max-dibuja-a-el-bosco-audios-mp3_rf_11418900_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-174-campeonas-deportistas-invisibilizadas-programa-completo-audios-mp3_rf_11473613_1.html": [
 "feminism.movement",
@@ -3936,7 +4002,7 @@
 "https://www.ivoox.com/en/cc-175-manuel-jabois-historia-no-audios-mp3_rf_11488309_1.html": [
 "history.other",
 "media.journalism",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/cc-176-que-fue-del-15-m-programa-audios-mp3_rf_11504047_1.html": [
 "politics.activism",
@@ -3944,14 +4010,14 @@
 ],
 "https://www.ivoox.com/en/cc-177-inigo-errejon-corizonas-una-audios-mp3_rf_11558287_1.html": [
 "politics.left",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-178-mujeres-tecnologia-programa-completo-audios-mp3_rf_11571885_1.html": [
 "feminism.movement",
 "science.tech"
 ],
 "https://www.ivoox.com/en/cc-179-silvia-perez-cruz-terremoto-audios-mp3_rf_11585154_1.html": [
-"culture.music",
+"music.songwriters",
 "world.latin-america",
 "climate.disasters"
 ],
@@ -3959,22 +4025,22 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/cc-181-tomo-lomo-entrevista-a-audios-mp3_rf_11659355_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-182-tiburones-city-audios-mp3_rf_11671605_1.html": [
 "work.economy",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-183-poetico-festival-carnecrudatour-audios-mp3_rf_11725671_1.html": [
 "show.meta",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-184-capital-animal-programa-completo-audios-mp3_rf_11740519_1.html": [
 "climate.nature",
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-185-todos-hijos-puta-audios-mp3_rf_11753105_1.html": [
-"culture.film-tv",
+"culture.film",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-186-fotoperiodismo-programa-completo-audios-mp3_rf_11808771_1.html": [
@@ -3983,15 +4049,15 @@
 ],
 "https://www.ivoox.com/en/cc-187-el-mundo-tarantula-audios-mp3_rf_11823618_1.html": [
 "culture.comedy",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-188-virginie-despentes-chica-king-kong-audios-mp3_rf_11837151_1.html": [
-"culture.books",
+"culture.nonfiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/cc-189-nazario-scr-programa-completo-audios-mp3_rf_11895239_1.html": [
 "culture.art-theater",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-190-entrevista-a-toni-canto-audios-mp3_rf_11911337_1.html": [
 "politics.elections",
@@ -4003,7 +4069,7 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/cc-192-dia-musica-programa-completo-audios-mp3_rf_11974526_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-193-sistema-electoral-azpiroz-audios-mp3_rf_11989151_1.html": [
 "politics.elections",
@@ -4012,7 +4078,7 @@
 ],
 "https://www.ivoox.com/en/cc-194-refugiados-espana-solea-audios-mp3_rf_12000389_1.html": [
 "migration.borders",
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-195-analisis-postelectoral-26j-programa-completo-audios-mp3_rf_12050848_1.html": [
 "politics.elections"
@@ -4024,7 +4090,7 @@
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/cc-198-del-fonografo-al-mp3-la-audios-mp3_rf_12122610_1.html": [
-"culture.music",
+"music.other",
 "science.tech"
 ],
 "https://www.ivoox.com/en/cc-199-brexit-y-ahora-que-programa-audios-mp3_rf_12136564_1.html": [
@@ -4033,7 +4099,7 @@
 "https://www.ivoox.com/en/cc-200-indomables-miliciana-paul-fuster-audios-mp3_rf_12147446_1.html": [
 "history.republic-civil-war",
 "history.womens-history",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-201-descosiendo-a-zara-programa-completo-audios-mp3_rf_12196339_1.html": [
 "work.economy",
@@ -4056,24 +4122,24 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-205-eta-gernika-la-audios-mp3_rf_12899950_1.html": [
-"culture.film-tv",
+"culture.film",
 "history.eta-gal",
 "history.republic-civil-war"
 ],
 "https://www.ivoox.com/en/cc-206-martirio-mundo-peineta-audios-mp3_rf_12914722_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-207-preferentes-debatuiter-programa-completo-audios-mp3_rf_12976673_1.html": [
 "work.economy",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-208-tomo-lomo-miguel-del-audios-mp3_rf_12993439_1.html": [
-"culture.books",
+"culture.fiction",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/cc-209-cctour-raul-cimas-tony-moog-y-audios-mp3_rf_13009235_1.html": [
 "culture.comedy",
-"culture.music",
+"music.rock",
 "show.meta"
 ],
 "https://www.ivoox.com/en/cc-210-analisis-elecciones-galicia-pais-audios-mp3_rf_13074629_1.html": [
@@ -4081,11 +4147,11 @@
 "politics.regions"
 ],
 "https://www.ivoox.com/en/cc-211-viggo-mortensen-captain-fantastic-audios-mp3_rf_13089863_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-212-la-espana-racista-noi-audios-mp3_rf_13106362_1.html": [
 "migration.racism",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/cc-213-proceso-paz-colombia-audios-mp3_rf_13172784_1.html": [
 "world.latin-america"
@@ -4095,32 +4161,34 @@
 ],
 "https://www.ivoox.com/en/cc-215-no-es-pais-para-conos-audios-mp3_rf_13200995_1.html": [
 "feminism.movement",
-"culture.music"
+"music.latin"
 ],
 "https://www.ivoox.com/en/cc-216-dos-espanoles-nobel-programa-audios-mp3_rf_13267996_1.html": [
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-217-de-los-goonies-a-stranger-audios-mp3_rf_13299244_1.html": [
-"culture.film-tv"
+"culture.film",
+"culture.tv"
 ],
 "https://www.ivoox.com/en/cc-218-astral-velero-lujo-que-audios-mp3_rf_13364721_1.html": [
 "migration.borders"
 ],
 "https://www.ivoox.com/en/cc-219-elvira-navarro-limites-de-audios-mp3_rf_13382117_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-220-5-anos-del-fin-de-audios-mp3_rf_13397635_1.html": [
 "history.eta-gal",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-221-omega-20-anos-un-audios-mp3_rf_13465430_1.html": [
-"culture.music"
+"music.flamenco",
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-222-las-matematicas-estan-todas-audios-mp3_rf_13481400_1.html": [
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-223-chimo-bayo-ruta-audios-mp3_rf_13498742_1.html": [
-"culture.music",
+"music.other",
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/cc-224-espana-carrera-ordenador-audios-mp3_rf_13579363_1.html": [
@@ -4135,7 +4203,7 @@
 ],
 "https://www.ivoox.com/en/cc-227-ingobernables-june-fernandez-depedro-audios-mp3_rf_13677942_1.html": [
 "feminism.movement",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-228-trump-monstruo-viene-a-audios-mp3_rf_13694371_1.html": [
 "world.us"
@@ -4148,7 +4216,7 @@
 ],
 "https://www.ivoox.com/en/cc-231-eduardo-madina-o-sister-audios-mp3_rf_13795514_1.html": [
 "politics.left",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-231-entrevista-eduardo-madina-entrevista-cortada-audios-mp3_rf_13795009_1.html": [
 "politics.left"
@@ -4157,7 +4225,7 @@
 "culture.sports"
 ],
 "https://www.ivoox.com/en/cc-233-el-amor-del-reves-de-audios-mp3_rf_13880704_1.html": [
-"culture.books",
+"culture.nonfiction",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/cc-234-cies-razones-para-cierre-audios-mp3_rf_13942150_1.html": [
@@ -4165,8 +4233,8 @@
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/cc-235-fernando-trueba-javier-corcobado-audios-mp3_rf_14234017_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-236-especial-tecnologia-start-ups-espanolas-audios-mp3_rf_14295397_1.html": [
 "science.tech",
@@ -4177,17 +4245,17 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-238-leonard-cohen-nuestro-hombre-programa-audios-mp3_rf_14691188_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-239-editorial-bruguera-nido-rojos-audios-mp3_rf_14925673_1.html": [
-"culture.books",
+"culture.nonfiction",
 "history.other"
 ],
 "https://www.ivoox.com/en/cc-240-cuba-sin-fidel-programa-completo-audios-mp3_rf_14962859_1.html": [
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/cc-241-el-lorca-mas-radical-programa-audios-mp3_rf_15024410_1.html": [
-"culture.books",
+"culture.fiction",
 "history.republic-civil-war"
 ],
 "https://www.ivoox.com/en/cc-242-la-regla-ultimo-tabu-audios-mp3_rf_15203038_1.html": [
@@ -4198,10 +4266,10 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-244-antonio-torre-el-audios-mp3_rf_15302428_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-245-mejores-documentales-2016-programa-audios-mp3_rf_15464791_1.html": [
-"culture.film-tv",
+"culture.film",
 "show.year-review"
 ],
 "https://www.ivoox.com/en/cc-246-las-noticias-mas-importantes-de-audios-mp3_rf_15500535_1.html": [
@@ -4219,7 +4287,7 @@
 "show.year-review"
 ],
 "https://www.ivoox.com/en/cc-250-tomo-lomo-entrevista-sergio-audios-mp3_rf_15845506_1.html": [
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/cc-251-dario-adanti-limites-audios-mp3_rf_16050171_1.html": [
 "culture.comedy"
@@ -4228,7 +4296,7 @@
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-253-nino-elche-dando-el-audios-mp3_rf_16174501_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-254-cuando-tu-ciudad-se-convierte-audios-mp3_rf_16411700_1.html": [
 "climate.tourism-cities",
@@ -4257,7 +4325,7 @@
 "work.jobs"
 ],
 "https://www.ivoox.com/en/cc-261-peter-pan-celia-otros-audios-mp3_rf_16772065_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-262-aleida-guevara-hija-del-audios-mp3_rf_16789687_1.html": [
 "world.latin-america"
@@ -4270,7 +4338,7 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-265-el-viaje-juan-perro-audios-mp3_rf_16916549_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-266-vistalegre-2-y-ahora-que-audios-mp3_rf_16994474_1.html": [
 "politics.left"
@@ -4284,28 +4352,28 @@
 ],
 "https://www.ivoox.com/en/cc-269-la-espana-negra-gurumbe-programa-audios-mp3_rf_17126734_1.html": [
 "history.colonialism",
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-270-machismo-musica-mas-audios-mp3_rf_17161705_1.html": [
 "feminism.movement",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-271-23f-otras-versiones-de-audios-mp3_rf_17181281_1.html": [
 "history.transition"
 ],
 "https://www.ivoox.com/en/cc-272-carnecrudatour-ouka-leele-rayden-audios-mp3_rf_17257435_1.html": [
 "culture.art-theater",
-"culture.music",
+"music.rap",
 "show.meta"
 ],
 "https://www.ivoox.com/en/cc-273-cien-anos-gloria-fuertes-audios-mp3_rf_17292920_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-274-soziedad-alkoholika-contra-sistema-audios-mp3_rf_17313057_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-275-antonio-orihuela-voz-del-audios-mp3_rf_17392770_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-276-comer-perjudica-seriamente-salud-audios-mp3_rf_17428474_1.html": [
 "science.health",
@@ -4342,7 +4410,7 @@
 "science.tech"
 ],
 "https://www.ivoox.com/en/cc-285-tomo-lomo-maneras-de-audios-mp3_rf_17837564_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/cc-286-ajoblanco-vuelve-revuelve-programa-audios-mp3_rf_17858342_1.html": [
@@ -4350,21 +4418,21 @@
 "history.transition"
 ],
 "https://www.ivoox.com/en/cc-287-asier-etxeandia-iseo-el-audios-mp3_rf_17940388_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.other",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-288-ibex-35-quien-manda-ahi-audios-mp3_rf_17976803_1.html": [
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-289-historias-del-nilo-del-audios-mp3_rf_17997621_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-290-chuck-berry-muerte-de-audios-mp3_rf_18076767_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-291-musicas-contra-poder-programa-audios-mp3_rf_18107994_1.html": [
-"culture.music",
+"music.other",
 "politics.activism"
 ],
 "https://www.ivoox.com/en/cc-292-la-revuelta-ciclista-programa-completo-audios-mp3_rf_18194287_1.html": [
@@ -4379,28 +4447,28 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/cc-295-ray-loriga-pablo-und-audios-mp3_rf_18322514_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-296-la-ropa-al-desnudo-los-audios-mp3_rf_18349769_1.html": [
 "work.jobs",
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-297-party-borroka-jovenes-musicas-audios-mp3_rf_18370218_1.html": [
-"culture.music",
+"music.rock",
 "politics.regions",
 "history.eta-gal"
 ],
 "https://www.ivoox.com/en/cc-298-ian-gibson-quijote-contra-audios-mp3_rf_18444431_1.html": [
 "history.franco-memory",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/cc-299-la-tierra-esclava-programa-completo-audios-mp3_rf_18475437_1.html": [
 "climate.rural",
 "work.jobs"
 ],
 "https://www.ivoox.com/en/cc-300-residente-mas-alla-calle-audios-mp3_rf_18496075_1.html": [
-"culture.music",
+"music.rap",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/cc-301-joan-ribo-alcalde-valencia-audios-mp3_rf_18574308_1.html": [
@@ -4422,33 +4490,33 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/cc-306-juan-diego-actor-fondo-audios-mp3_rf_18762414_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-307-lucia-lijtmaer-feminismo-guerrilla-audios-mp3_rf_18842962_1.html": [
 "feminism.movement",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/cc-308-poetas-2017-la-poesia-pasa-audios-mp3_rf_18874769_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-309-guy-delisle-referente-mundial-de-audios-mp3_rf_18892820_1.html": [
-"culture.books",
+"culture.nonfiction",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/cc-310-victoria-rosell-canarias-libre-de-audios-mp3_rf_18965659_1.html": [
 "politics.corruption-courts",
 "migration.borders",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-311-tomo-lomo-la-vida-audios-mp3_rf_18998496_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-312-accidente-metro-valencia-audios-mp3_rf_19018874_1.html": [
 "politics.corruption-courts",
 "politics.regions"
 ],
 "https://www.ivoox.com/en/cc-313-raul-zurita-poesia-contra-el-audios-mp3_rf_19096419_1.html": [
-"culture.books",
+"culture.fiction",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/cc-314-arden-redes-debate-con-audios-mp3_rf_19130457_1.html": [
@@ -4466,12 +4534,12 @@
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/cc-318-vigalondo-freedonia-el-debatuiter-audios-mp3_rf_19279362_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.other",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-319-sgae-el-monopolio-decadencia-audios-mp3_rf_19357051_1.html": [
-"culture.music",
+"music.other",
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-320-estamos-preparados-para-ciberguerra-audios-mp3_rf_19387914_1.html": [
@@ -4487,28 +4555,28 @@
 ],
 "https://www.ivoox.com/en/cc-323-orgullo-carmen-paris-la-audios-mp3_rf_19516848_1.html": [
 "feminism.lgtbi",
-"culture.music",
+"music.flamenco",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/cc-324-lorenzo-silva-presenta-recordaran-tu-audios-mp3_rf_19535523_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-325-leticia-dolera-virginia-maestro-audios-mp3_rf_19609676_1.html": [
-"culture.film-tv",
+"culture.film",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/cc-326-tomasito-cristina-garcia-rodero-audios-mp3_rf_19732227_1.html": [
-"culture.music",
+"music.flamenco",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/cc-327-de-purissima-roma-calderon-audios-mp3_rf_19854008_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/cc-328-ana-curra-paralisis-permanente-y-audios-mp3_rf_19976756_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-329-nacho-vegas-ultimo-programa-de-audios-mp3_rf_20065420_1.html": [
-"culture.music",
+"music.songwriters",
 "show.meta"
 ],
 "https://www.ivoox.com/en/cc-330-vuelve-carne-cruda-ada-audios-mp3_rf_20830465_1.html": [
@@ -4523,21 +4591,21 @@
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/cc-333-farina-narcos-espanol-desde-audios-mp3_rf_20954541_1.html": [
-"culture.film-tv",
+"culture.tv",
 "science.drugs"
 ],
 "https://www.ivoox.com/en/cc-334-manuel-bartual-novela-del-audios-mp3_rf_20987007_1.html": [
-"culture.books",
+"culture.fiction",
 "media.social-media"
 ],
 "https://www.ivoox.com/en/cc-335-anna-gabriel-si-gana-el-audios-mp3_rf_21010819_1.html": [
 "politics.regions"
 ],
 "https://www.ivoox.com/en/cc-336-2034-odisea-el-audios-mp3_rf_21091844_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-337-verano-1993-nuestra-candidata-al-audios-mp3_rf_21124473_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-338-economia-para-personas-programas-audios-mp3_rf_21146471_1.html": [
 "work.economy"
@@ -4564,7 +4632,7 @@
 "https://www.ivoox.com/en/cc-342-facu-diaz-debatuiter-the-audios-mp3_rf_21335567_1.html": [
 "culture.comedy",
 "humor.sections",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/cc-343-cataluna-dui-155-referendum-audios-mp3_rf_21365688_1.html": [
 "politics.regions"
@@ -4579,43 +4647,44 @@
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/cc-346-los-episodios-nacionales-almudena-audios-mp3_rf_21529503_1.html": [
-"culture.books",
+"culture.fiction",
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/cc-347-flavita-banana-la-otra-audios-mp3_rf_21552483_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/cc-348-cataluna-habla-programa-completo-audios-mp3_rf_21646602_1.html": [
 "politics.regions"
 ],
 "https://www.ivoox.com/en/cc-349-fe-etarras-lo-ultimo-audios-mp3_rf_21677458_1.html": [
-"culture.film-tv",
+"culture.film",
 "history.eta-gal"
 ],
 "https://www.ivoox.com/en/cc-350-educacion-o-adoctrinamiento-programa-completo-audios-mp3_rf_21701907_1.html": [
 "work.public-services",
-"politics.regions"
+"politics.regions",
+"work.education"
 ],
 "https://www.ivoox.com/en/cc-351-el-dia-despues-la-audios-mp3_rf_21789168_1.html": [
 "politics.regions"
 ],
 "https://www.ivoox.com/en/cc-352-raul-arevalo-gaby-moreno-y-audios-mp3_rf_21860094_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.latin",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/cc-353-cronica-jonda-cara-oculta-audios-mp3_rf_21922456_1.html": [
-"culture.music",
+"music.flamenco",
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/cc-354-guillermo-arriaga-amores-perros-audios-mp3_rf_21948745_1.html": [
-"culture.film-tv",
-"culture.books"
+"culture.film",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cc-355-jaume-balaguero-maestro-del-audios-mp3_rf_21972045_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-356-villarejo-cloacas-del-audios-mp3_rf_22057880_1.html": [
 "politics.corruption-courts",
@@ -4626,11 +4695,11 @@
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/cc-91-leer-ninos-santiago-alba-audios-mp3_rf_8997497_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/cc-92-capitalismo-literatura-programa-completo-audios-mp3_rf_9091531_1.html": [
-"culture.books",
+"culture.fiction",
 "work.economy"
 ],
 "https://www.ivoox.com/en/cc-93-nosotros-o-caos-programa-audios-mp3_rf_9113260_1.html": [
@@ -4650,7 +4719,7 @@
 "science.tech"
 ],
 "https://www.ivoox.com/en/cc-97-la-gran-noche-alex-audios-mp3_rf_9204217_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cc-98-locas-mierda-poderosas-audios-mp3_rf_9255507_1.html": [
 "science.mental-health",
@@ -4666,7 +4735,7 @@
 "https://www.ivoox.com/en/cc139-titiriteros-strawberry-abel-azcona-la-audios-mp3_rf_10454947_1.html": [
 "politics.police-repression",
 "culture.art-theater",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/censura-siempre-contra-cultura-de-audios-mp3_rf_143646103_1.html": [
 "culture.art-theater",
@@ -4688,37 +4757,38 @@
 "https://www.ivoox.com/en/chicanos-revuelta-del-brown-power-ensalada-tropical-audios-mp3_rf_127723304_1.html": [
 "world.us",
 "migration.racism",
-"culture.music"
+"music.latin"
 ],
 "https://www.ivoox.com/en/chicas-listas-se-cobran-su-venganza-en-audios-mp3_rf_172621215_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/chile-gano-rechazo-a-la-audios-mp3_rf_92157934_1.html": [
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/christina-rosenvinge-en-crudo-en-directo-promo-audios-mp3_rf_22198860_1.html": [
-"culture.music",
+"music.rock",
 "show.meta"
 ],
 "https://www.ivoox.com/en/christina-rosenvinge-en-crudo-en-directo-promo-audios-mp3_rf_22326971_1.html": [
-"culture.music",
+"music.rock",
 "show.meta"
 ],
 "https://www.ivoox.com/en/chuck-palahniuk-entrevista-salvaje-al-autor-8220el-audios-mp3_rf_98313367_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/ciencia-covid-ensayo-error-a-ciencias-audios-mp3_rf_66991360_1.html": [
 "science.science",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/ciencia-ficcion-feminista-afrofuturismo-espias-ensalada-tropical-audios-mp3_rf_86930419_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement",
 "migration.racism"
 ],
 "https://www.ivoox.com/en/cinco-lobitos-llamaras-a-tu-madre-despues-de-audios-mp3_rf_87914161_1.html": [
-"culture.film-tv",
+"culture.film",
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/cirios-hostias-tormentas-semana-santa-audios-mp3_rf_126844943_1.html": [
@@ -4762,7 +4832,8 @@
 ],
 "https://www.ivoox.com/en/colegios-elite-meritocracia-son-padres-audios-mp3_rf_170780602_1.html": [
 "work.public-services",
-"work.economy"
+"work.economy",
+"work.education"
 ],
 "https://www.ivoox.com/en/colombia-aguante-paz-carne-cruda-tour-1738-audios-mp3_rf_184231944_1.html": [
 "world.latin-america",
@@ -4812,7 +4883,7 @@
 "work.public-services"
 ],
 "https://www.ivoox.com/en/como-hollywood-sexualiza-a-mujeres-carne-cruda-audios-mp3_rf_104322031_1.html": [
-"culture.film-tv",
+"culture.film",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/como-mirar-arte-abstracto-yturralde-f-audios-mp3_rf_68677673_1.html": [
@@ -4851,7 +4922,7 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/como-se-hace-pelicula-carne-cruda-desde-audios-mp3_rf_130286380_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/como-se-regulariza-a-medio-millon-personas-audios-mp3_rf_172267864_1.html": [
 "migration.borders",
@@ -4961,7 +5032,7 @@
 "history.ancient-medieval"
 ],
 "https://www.ivoox.com/en/con-viggo-mortensen-hasta-fin-del-mundo-audios-mp3_rf_128571588_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/congo-cuantas-vidas-cuesta-tu-tecnologia-carne-cruda-audios-mp3_rf_120723547_1.html": [
 "world.africa",
@@ -4975,14 +5046,14 @@
 "https://www.ivoox.com/en/consentimiento-segun-clara-serra-vicky-luengo-carne-audios-mp3_rf_123349889_1.html": [
 "feminism.sex-love",
 "feminism.violence",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/consumir-sin-consumirnos-carne-cruda-981-audios-mp3_rf_79831756_1.html": [
 "ideas.society",
 "climate.climate"
 ],
 "https://www.ivoox.com/en/contando-infelices-escritores-vidas-novela-carne-audios-mp3_rf_140350479_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/contra-ilustracion-oscura-pensamiento-del-mal-audios-mp3_rf_181333754_1.html": [
 "ideas.philosophy",
@@ -5049,17 +5120,17 @@
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/cuando-valencia-era-fiesta-carne-cruda-1094-audios-mp3_rf_92802976_1.html": [
-"culture.music",
+"music.other",
 "history.other"
 ],
 "https://www.ivoox.com/en/cuando-western-se-volvio-antipatriotico-temazo-audios-mp3_rf_120929528_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/cuba-el-fin-revolucion-carne-cruda-audios-mp3_rf_168972217_1.html": [
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/cuentame-cuento-arte-del-relato-tomo-audios-mp3_rf_124718921_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/cuento-navidad-fantasmas-pobreza-audios-mp3_rf_136941122_1.html": [
 "work.economy"
@@ -5095,11 +5166,12 @@
 ],
 "https://www.ivoox.com/en/dani-rovira-jose-gonzalez-dos-hombres-tranquilos-audios-mp3_rf_170036602_1.html": [
 "culture.comedy",
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/david-lynch-estas-suenos-temazo-audios-mp3_rf_138016872_1.html": [
-"culture.film-tv"
+"culture.film",
+"culture.tv"
 ],
 "https://www.ivoox.com/en/de-alemania-al-mundo-imperios-contraatacan-carne-audios-mp3_rf_140390082_1.html": [
 "world.europe",
@@ -5164,7 +5236,8 @@
 "climate.nature"
 ],
 "https://www.ivoox.com/en/depedro-nat-simons-dos-gigantes-el-audios-mp3_rf_127276671_1.html": [
-"culture.music"
+"music.songwriters",
+"music.rock"
 ],
 "https://www.ivoox.com/en/dependencia-atencion-cuidados-todo-incluido-1-carne-audios-mp3_rf_102052650_1.html": [
 "work.public-services"
@@ -5183,7 +5256,7 @@
 ],
 "https://www.ivoox.com/en/derroteros-anonimato-sabina-urraca-carne-cruda-extra-audios-mp3_rf_135797702_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/derroteros-banarse-sabina-urraca-carne-cruda-extra-audios-mp3_rf_134459755_1.html": [
 "ideas.philosophy"
@@ -5538,7 +5611,7 @@
 ],
 "https://www.ivoox.com/en/derroteros-que-es-para-sirve-la-audios-mp3_rf_175134625_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/derroteros-quien-quiere-vivir-para-siempre-santiago-audios-mp3_rf_169125490_1.html": [
 "ideas.philosophy",
@@ -5549,12 +5622,12 @@
 ],
 "https://www.ivoox.com/en/derroteros-rebecca-solnit-camino-inesperado-carne-cruda-audios-mp3_rf_151127379_1.html": [
 "ideas.philosophy",
-"culture.books",
+"culture.nonfiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/derroteros-rebecca-solnit-no-straight-road-takes-you-audios-mp3_rf_151127467_1.html": [
 "ideas.philosophy",
-"culture.books",
+"culture.nonfiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/derroteros-rizos-sabina-urraca-carne-cruda-extra-audios-mp3_rf_140585845_1.html": [
@@ -5562,7 +5635,7 @@
 ],
 "https://www.ivoox.com/en/derroteros-roald-dahl-maria-bastaros-carne-cruda-audios-mp3_rf_103904288_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/derroteros-romantizar-tuberculosis-sabina-urraca-carne-audios-mp3_rf_164142933_1.html": [
 "ideas.philosophy",
@@ -5657,7 +5730,7 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/despentes-contra-capullos-carne-cruda-1241-audios-mp3_rf_116409316_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/desterradas-climaticas-sin-casa-ni-asilo-carne-cruda-audios-mp3_rf_130730872_1.html": [
@@ -5676,10 +5749,10 @@
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/dia-del-libro-ano-furia-lectora-audios-mp3_rf_69019200_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/dia-del-libro-programa-especial-traficantes-de-audios-mp3_rf_18244889_1.html": [
-"culture.books",
+"culture.fiction",
 "show.meta"
 ],
 "https://www.ivoox.com/en/diccionario-boe-espanol-lenguaje-te-gobierna-carne-audios-mp3_rf_72050685_1.html": [
@@ -5693,7 +5766,7 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/domingos-extasis-alauda-ruiz-de-audios-mp3_rf_169122951_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/donana-como-secar-mayor-humedal-europa-audios-mp3_rf_88074973_1.html": [
 "climate.nature",
@@ -5748,15 +5821,16 @@
 "history.ancient-medieval"
 ],
 "https://www.ivoox.com/en/edu-casanova-lana-del-rey-amas-audios-mp3_rf_101311005_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/eduard-fernandez-actor-mil-caras-audios-mp3_rf_135141642_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/eeuu-caza-al-diferente-amnistia-carne-cruda-audios-mp3_rf_162354620_1.html": [
 "world.us",
-"migration.borders"
+"migration.borders",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/eeuu-rusia-china-batalla-tras-otra-carne-audios-mp3_rf_166741114_1.html": [
 "world.geopolitics",
@@ -5780,19 +5854,19 @@
 ],
 "https://www.ivoox.com/en/elizabeth-duval-contra-melancolia-izquierda-audios-mp3_rf_106647873_1.html": [
 "politics.left",
-"culture.books",
+"culture.nonfiction",
 "ideas.philosophy"
 ],
 "https://www.ivoox.com/en/ellas-brillan-lo-oscuro-mujeres-hicieron-audios-mp3_rf_87597235_1.html": [
 "history.womens-history",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/ellas-hacen-ruido-mujeres-musica-experimental-audios-mp3_rf_76557066_1.html": [
-"culture.music",
+"music.other",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/ellas-hicieron-plazas-ellos-la-plazuela-carne-audios-mp3_rf_163959809_1.html": [
-"culture.music",
+"music.flamenco",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/ellas-pintan-mucho-biznaga-teatro-carne-cruda-audios-mp3_rf_72008159_1.html": [
@@ -5804,10 +5878,10 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/elvira-lindo-caperucitas-hoy-tomo-audios-mp3_rf_117481988_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/emilia-pardo-bazan-libertad-las-audios-mp3_rf_70643950_1.html": [
-"culture.books",
+"culture.fiction",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/en-busca-vida-eterna-ciencia-audios-mp3_rf_172808194_1.html": [
@@ -5828,7 +5902,7 @@
 "science.science"
 ],
 "https://www.ivoox.com/en/entrevista-a-caitlin-moran-censura-a-audios-mp3_rf_95395934_1.html": [
-"culture.books",
+"culture.nonfiction",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/eres-pobre-porque-quieres-otros-mitos-de-audios-mp3_rf_136061801_1.html": [
@@ -5895,7 +5969,7 @@
 "politics.elections"
 ],
 "https://www.ivoox.com/en/especial-premios-goya-20-000-especies-cine-audios-mp3_rf_123523976_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/estado-a-pies-del-papa-carne-audios-mp3_rf_175201875_1.html": [
 "ideas.religion",
@@ -5924,8 +5998,8 @@
 "media.social-media"
 ],
 "https://www.ivoox.com/en/esto-no-lo-vimos-venir-godard-los-estanques-audios-mp3_rf_92953641_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/eternamente-jovenes-panico-a-envejecer-petazetas-carne-audios-mp3_rf_143464068_1.html": [
 "ideas.generations",
@@ -5953,7 +6027,7 @@
 ],
 "https://www.ivoox.com/en/eurosion-propaganda-israeli-carne-cruda-1514-audios-mp3_rf_147243227_1.html": [
 "world.palestine-israel",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/euskadi-hegemonia-esta-cambiando-nido-de-rojos-audios-mp3_rf_127900232_1.html": [
 "politics.regions",
@@ -6013,11 +6087,11 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/femmes-fatales-mujeres-lado-oscuro-audios-mp3_rf_120345664_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/fernando-aramburu-diario-suicida-carne-cruda-audios-mp3_rf_75398016_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/fervor-petardeo-historia-nuestras-fiestas-y-audios-mp3_rf_88524910_1.html": [
 "history.other",
@@ -6079,7 +6153,7 @@
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/freaks-celebracion-lo-raro-toma-y-audios-mp3_rf_163763703_1.html": [
-"culture.film-tv",
+"culture.film",
 "ideas.society"
 ],
 "https://www.ivoox.com/en/friburgo-ciudad-alemana-demuestra-no-audios-mp3_rf_180799450_1.html": [
@@ -6093,7 +6167,7 @@
 ],
 "https://www.ivoox.com/en/fuego-quemar-al-violador-tu-hija-carne-audios-mp3_rf_104906382_1.html": [
 "feminism.violence",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/fusion-verdades-mentiras-energia-infinita-audios-mp3_rf_102612630_1.html": [
 "climate.energy",
@@ -6104,7 +6178,7 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/gabriela-wiener-otras-escritoras-salvajes-tomo-y-audios-mp3_rf_136565685_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/gal-cal-viva-del-estado-carne-audios-mp3_rf_76991748_1.html": [
@@ -6129,7 +6203,7 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/gata-cattana-fugaz-eterna-planazo-carne-audios-mp3_rf_104650881_1.html": [
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/gaza-cesa-fuego-no-a-ocupacion-audios-mp3_rf_137980586_1.html": [
 "world.palestine-israel",
@@ -6143,10 +6217,10 @@
 ],
 "https://www.ivoox.com/en/gen-z-otro-ritmo-noche-carne-audios-mp3_rf_169591404_1.html": [
 "ideas.generations",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/generacion-dakou-cuando-china-hizo-cultura-nuestra-audios-mp3_rf_107072826_1.html": [
-"culture.music",
+"music.other",
 "world.middle-east"
 ],
 "https://www.ivoox.com/en/generacion-iba-a-ser-lo-que-audios-mp3_rf_171973108_1.html": [
@@ -6156,10 +6230,12 @@
 "https://www.ivoox.com/en/genocidio-gaza-otros-conflictos-del-2023-audios-mp3_rf_121427997_1.html": [
 "world.palestine-israel",
 "world.geopolitics",
-"show.year-review"
+"show.year-review",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/genocidios-olvidados-sudan-recuerdo-ruanda-audios-mp3_rf_128005104_1.html": [
-"world.africa"
+"world.africa",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/gente-haciendo-cosas-raras-bonitas-carne-cruda-audios-mp3_rf_130921340_1.html": [
 "ideas.society"
@@ -6174,7 +6250,8 @@
 ],
 "https://www.ivoox.com/en/ghana-me-persiguen-ser-bruja-amnistia-audios-mp3_rf_160829577_1.html": [
 "world.africa",
-"feminism.violence"
+"feminism.violence",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/gideon-levy-azote-israeli-del-sionismo-carne-audios-mp3_rf_135876587_1.html": [
 "world.palestine-israel",
@@ -6187,14 +6264,14 @@
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/goya-2023-peliculas-hay-ver-sesion-audios-mp3_rf_102779189_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/gran-apagon-lo-vimos-sin-luz-audios-mp3_rf_145779050_1.html": [
 "climate.energy"
 ],
 "https://www.ivoox.com/en/gran-wyoming-nacido-para-incordiar-carne-cruda-audios-mp3_rf_129012054_1.html": [
 "culture.comedy",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/guernica-otras-historias-arte-en-audios-mp3_rf_87222718_1.html": [
 "culture.art-theater",
@@ -6226,7 +6303,7 @@
 ],
 "https://www.ivoox.com/en/guillermo-fesser-monstruo-invisible-del-hambre-audios-mp3_rf_88371622_1.html": [
 "world.africa",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/habla-calle-le-pides-tu-a-audios-mp3_rf_109993208_1.html": [
 "politics.left",
@@ -6246,7 +6323,7 @@
 ],
 "https://www.ivoox.com/en/hawai-cultura-tiki-busca-del-audios-mp3_rf_69688119_1.html": [
 "history.other",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/hay-vida-mas-alla-del-alzheimer-carne-cruda-audios-mp3_rf_173727020_1.html": [
 "science.health"
@@ -6256,7 +6333,7 @@
 ],
 "https://www.ivoox.com/en/hermanito-libro-escrito-sin-papeles-carne-cruda-audios-mp3_rf_78460735_1.html": [
 "migration.borders",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/hijos-de8230-la-meritocracia-son-padres-nuevo-audios-mp3_rf_101201360_1.html": [
 "work.economy",
@@ -6286,7 +6363,8 @@
 "https://www.ivoox.com/en/huelga-historica-educacion-valenciana-carne-cruda-audios-mp3_rf_174342569_1.html": [
 "work.jobs",
 "work.public-services",
-"politics.regions"
+"politics.regions",
+"work.education"
 ],
 "https://www.ivoox.com/en/huella-tu-movil-mina-audios-mp3_rf_125054236_1.html": [
 "science.tech",
@@ -6304,7 +6382,7 @@
 ],
 "https://www.ivoox.com/en/ian-gibson-memorias-del-guardian-memoria-audios-mp3_rf_106859524_1.html": [
 "history.franco-memory",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/ice-gestapo-trump-toma-calles-audios-mp3_rf_167336023_1.html": [
 "world.us",
@@ -6318,7 +6396,7 @@
 "politics.regions"
 ],
 "https://www.ivoox.com/en/imagina-duende-nuclear-cara-nube-audios-mp3_rf_183290329_1.html": [
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/inaki-gabilondo-inaugura-republica-independiente-la-audios-mp3_rf_125046600_1.html": [
 "culture.radio-podcasts",
@@ -6332,11 +6410,11 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/indie-sonido-generacion-precaria-carne-audios-mp3_rf_146311081_1.html": [
-"culture.music",
+"music.rock",
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/indomitas-libros-son-mas-libros-carne-audios-mp3_rf_129807964_1.html": [
-"culture.books",
+"culture.fiction",
 "show.meta"
 ],
 "https://www.ivoox.com/en/indultos-armas-doble-filo-carne-cruda-889-audios-mp3_rf_70919802_1.html": [
@@ -6405,8 +6483,8 @@
 "world.europe"
 ],
 "https://www.ivoox.com/en/isabel-coixet-tulsa-amadoras-carne-cruda-1265-audios-mp3_rf_118998004_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/isabel-ii-oscuro-legado-reina-audios-mp3_rf_101690556_1.html": [
 "world.europe",
@@ -6418,12 +6496,13 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/ismael-serrano-mas-crudo-mas-directo-carne-cruda-audios-mp3_rf_148483821_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/israel-palestina-muro-vacunaciones-audios-mp3_rf_68934469_1.html": [
 "world.palestine-israel",
 "science.health",
-"world.neocolonialism"
+"world.neocolonialism",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/izquierda-a-zurdazos-nuevo-gobierno-audios-mp3_rf_119974786_1.html": [
 "politics.left",
@@ -6437,10 +6516,10 @@
 "politics.regions"
 ],
 "https://www.ivoox.com/en/james-ellroy-padrino-del-noir-planazo-audios-mp3_rf_139593078_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/javier-bardem-fernando-leon-aranoa-patrones-audios-mp3_rf_76816975_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/javier-ruiz-ascensor-social-esta-roto-carne-audios-mp3_rf_99892914_1.html": [
 "work.economy",
@@ -6462,17 +6541,17 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/joe-dante-director-gremlins-carne-cruda-953-audios-mp3_rf_77820797_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/jomo-es-nuevo-fomo-placer-de-audios-mp3_rf_175788554_1.html": [
 "ideas.society",
 "science.mental-health"
 ],
 "https://www.ivoox.com/en/jorge-ilegales-40-anos-rock-a-muerte-audios-mp3_rf_85996177_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/jorge-javier-vazquez-su-salsa-roja-carne-audios-mp3_rf_103207489_1.html": [
-"culture.film-tv",
+"culture.tv",
 "feminism.lgtbi"
 ],
 "https://www.ivoox.com/en/jose-mujica-cultivando-utopias-carne-cruda-957-audios-mp3_rf_78120021_1.html": [
@@ -6480,22 +6559,22 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/jota-zulueta-colision-dos-planetas-temazo-audios-mp3_rf_117030382_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/jovenes-futuro-seremos-mundo-a-distancia-audios-mp3_rf_126219823_1.html": [
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/juan-diego-botto-lorca-mas-politico-audios-mp3_rf_72205832_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater",
 "history.republic-civil-war"
 ],
 "https://www.ivoox.com/en/juan-diego-botto-pelicula-merecian-audios-mp3_rf_93494930_1.html": [
-"culture.film-tv",
+"culture.film",
 "work.housing"
 ],
 "https://www.ivoox.com/en/juan-oscar-marine-padres-del-cine-y-audios-mp3_rf_67083160_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/juana-rivas-arrancamiento-madres-coraje-contra-audios-mp3_rf_137788188_1.html": [
@@ -6511,8 +6590,8 @@
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/juego-oca-historia-de-audios-mp3_rf_85236787_1.html": [
-"culture.film-tv",
-"culture.books"
+"culture.tv",
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/juegos-videojuegos-para-cambiar-mundo-consuma-audios-mp3_rf_97839512_1.html": [
 "culture.art-theater",
@@ -6525,12 +6604,12 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/julian-lopez-antonio-arias-seres-otro-audios-mp3_rf_76507238_1.html": [
-"culture.music",
+"music.rock",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/julio-iglesias-otras-casas-del-terror-audios-mp3_rf_166969104_1.html": [
 "feminism.violence",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/khadija-mujer-contra-talibanes-carne-cruda-audios-mp3_rf_173946842_1.html": [
 "world.middle-east",
@@ -6544,17 +6623,17 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/lagartija-nick-otros-perros-andaluces-contracultura-del-audios-mp3_rf_102409942_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/lengua-salvaje-hablan-animales-mundos-audios-mp3_rf_149912247_1.html": [
 "climate.nature",
 "science.science"
 ],
 "https://www.ivoox.com/en/leon-benavente-en-crudo-en-directo-carne-audios-mp3_rf_117611245_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/leticia-dolera-arte-muhe-este-jueves-en-audios-mp3_rf_24630248_1.html": [
-"culture.film-tv",
+"culture.film",
 "show.meta"
 ],
 "https://www.ivoox.com/en/ley-bienestar-animal-mejora-que-audios-mp3_rf_103408395_1.html": [
@@ -6562,7 +6641,8 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/ley-celaa-educacion-especial-carne-audios-mp3_rf_69117242_1.html": [
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/ley-mordaza-ley-iceta-control-social-digital-carne-audios-mp3_rf_78310518_1.html": [
 "politics.police-repression",
@@ -6580,10 +6660,10 @@
 "world.palestine-israel"
 ],
 "https://www.ivoox.com/en/libros-familia-heridas-heredamos-tomo-audios-mp3_rf_103897810_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/libros-para-toda-vida-tomo-lomo-audios-mp3_rf_158268248_1.html": [
-"culture.books",
+"culture.fiction",
 "show.meta"
 ],
 "https://www.ivoox.com/en/liga-antiabortista-global-hacer-realidad-8220el-cuento-de-audios-mp3_rf_101937925_1.html": [
@@ -6597,17 +6677,17 @@
 ],
 "https://www.ivoox.com/en/llorar-tele-morir-streaming-petazetas-audios-mp3_rf_161590510_1.html": [
 "media.social-media",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/lo-bello-vello-historia-la-audios-mp3_rf_110278321_1.html": [
 "history.womens-history",
 "feminism.body-reproduction"
 ],
 "https://www.ivoox.com/en/lo-raro-es-vivir-libros-al-borde-de-audios-mp3_rf_168040867_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/locas-e-intensas-si-gracias-tomo-y-lomo-audios-mp3_rf_107555385_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.movement",
 "science.mental-health"
 ],
@@ -6617,19 +6697,19 @@
 ],
 "https://www.ivoox.com/en/lorca-grietas-siguen-abiertas-documental-sonoro-audios-mp3_rf_108011726_1.html": [
 "history.republic-civil-war",
-"culture.books",
+"culture.fiction",
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/loturak-contar-migracion-otras-maneras-carne-audios-mp3_rf_67046232_1.html": [
 "migration.borders",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/love-story-poliamor-crushes-rupturas-historicas-puto-audios-mp3_rf_103518585_1.html": [
 "feminism.sex-love",
 "history.other"
 ],
 "https://www.ivoox.com/en/lucia-lijtmaer-trampas-del-amor-tomo-audios-mp3_rf_92115082_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/luciana-peker-contra-motosierra-milei-carne-audios-mp3_rf_168512376_1.html": [
@@ -6645,8 +6725,8 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/luis-zahera-rufus-t-firefly-todas-cosas-audios-mp3_rf_145326037_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/lula-vuelve-liz-truss-se-fue-se-ira-audios-mp3_rf_95350854_1.html": [
 "world.latin-america",
@@ -6667,11 +6747,11 @@
 "media.social-media"
 ],
 "https://www.ivoox.com/en/macrofestivales-malos-tiempos-para-lirica-carne-cruda-audios-mp3_rf_110481430_1.html": [
-"culture.music",
+"music.other",
 "work.economy"
 ],
 "https://www.ivoox.com/en/mafia-ticketeras-como-te-roban-la-audios-mp3_rf_175336923_1.html": [
-"culture.music",
+"music.other",
 "work.economy"
 ],
 "https://www.ivoox.com/en/malestar-digital-como-cortar-pantallas-petazetas-audios-mp3_rf_138979130_1.html": [
@@ -6681,18 +6761,19 @@
 "https://www.ivoox.com/en/maltrato-prime-time-los-chikos-del-audios-mp3_rf_67387942_1.html": [
 "feminism.violence",
 "media.journalism",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/malversacion-jueces-golpistas-golpes-estado-nido-audios-mp3_rf_99560780_1.html": [
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/manana-teatro-figaro-paco-leon-carmina-durante-el-audios-mp3_rf_30028364_1.html": [
 "show.meta",
-"culture.film-tv",
+"culture.film",
+"culture.tv",
 "humor.sections"
 ],
 "https://www.ivoox.com/en/manolo-kabezabolo-k-punk-carne-cruda-audios-mp3_rf_68981627_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/manual-del-trabajo-digno-carne-cruda-1352-audios-mp3_rf_128210327_1.html": [
 "work.jobs"
@@ -6717,7 +6798,8 @@
 "climate.nature"
 ],
 "https://www.ivoox.com/en/maria-galiana-toda-vida-libre-carne-cruda-audios-mp3_rf_173091067_1.html": [
-"culture.film-tv"
+"culture.film",
+"culture.tv"
 ],
 "https://www.ivoox.com/en/maria-herreros-machismo-te-crio-carne-audios-mp3_rf_107758351_1.html": [
 "feminism.masculinity",
@@ -6725,7 +6807,7 @@
 ],
 "https://www.ivoox.com/en/maria-moliner-vida-diccionario-carne-audios-mp3_rf_144100460_1.html": [
 "history.womens-history",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/maricarmen-tengo-87-anos-me-van-a-audios-mp3_rf_161413328_1.html": [
 "work.housing"
@@ -6751,28 +6833,31 @@
 "world.africa"
 ],
 "https://www.ivoox.com/en/marta-nieto-reina-cartelera-carne-cruda-audios-mp3_rf_116979804_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/martin-caparros-cronicas-desigualdad-carne-cruda-audios-mp3_rf_80982760_1.html": [
 "work.economy",
-"culture.books",
+"culture.nonfiction",
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/maruja-torres-biznaga-insumisos-carne-cruda-1394-audios-mp3_rf_134142797_1.html": [
 "media.journalism",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/masacre-marruecos-avalada-sanchez-carne-audios-mp3_rf_89056309_1.html": [
 "migration.borders",
-"world.sahara-morocco"
+"world.sahara-morocco",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/mascarillas-comisiones-buitres-covid-audios-mp3_rf_86044088_1.html": [
-"politics.corruption-courts"
+"politics.corruption-courts",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/matanza-bucha-periodista-asesinada-audios-mp3_rf_87084544_1.html": [
 "world.ukraine-russia",
 "world.palestine-israel",
-"media.journalism"
+"media.journalism",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/matar-al-mensajero-periodistas-gaza-carne-cruda-audios-mp3_rf_157466615_1.html": [
 "world.palestine-israel",
@@ -6808,11 +6893,11 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/miguel-rellan-el-hombre-guillotina-carne-cruda-1644-audios-mp3_rf_171402413_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/miguel-rios-contigo-empezo-todo-carne-cruda-1053-audios-mp3_rf_86966292_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/milei-otros-monstruos-julia-mengolini-carne-audios-mp3_rf_136335423_1.html": [
 "world.latin-america",
@@ -6826,7 +6911,7 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/mon-laferte-canciones-para-llorar-f-llar-carne-audios-mp3_rf_161742493_1.html": [
-"culture.music"
+"music.latin"
 ],
 "https://www.ivoox.com/en/monica-garcia-medica-se-enfrenta-a-audios-mp3_rf_67227932_1.html": [
 "politics.elections",
@@ -6850,7 +6935,7 @@
 "history.other"
 ],
 "https://www.ivoox.com/en/muguruza-revoluciones-drogas-servicios-secretos-planazo-carne-audios-mp3_rf_93741530_1.html": [
-"culture.music",
+"music.rock",
 "science.drugs"
 ],
 "https://www.ivoox.com/en/mujer-secuestro-avion-palestina-audios-mp3_rf_134570083_1.html": [
@@ -6879,14 +6964,14 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/nacho-vegas-don-ternura-carne-audios-mp3_rf_82386960_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/nacho-vegas-vida-semipreciosa-carne-cruda-1607-audios-mp3_rf_167174549_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/nacho-vigalondo-joe-crepusculo-desilusion-forever-carne-audios-mp3_rf_140886451_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/nacional-i-el-viaje-de-chillida-capitulo-1-audios-mp3_rf_137056613_1.html": [
 "culture.art-theater"
@@ -6937,13 +7022,14 @@
 "media.far-right"
 ],
 "https://www.ivoox.com/en/necesita-mejorar-educacion-a-examen-carne-cruda-audios-mp3_rf_133734606_1.html": [
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/negocios-vox-espana-no-audios-mp3_rf_85900870_1.html": [
 "media.far-right"
 ],
 "https://www.ivoox.com/en/neorrural-libros-vuelven-al-pueblo-puro-cuento-audios-mp3_rf_170186143_1.html": [
-"culture.books",
+"culture.fiction",
 "climate.rural"
 ],
 "https://www.ivoox.com/en/neurodivergentes-comprender-mentes-incomprendidas-carne-cruda-1663-audios-mp3_rf_173301899_1.html": [
@@ -6972,11 +7058,11 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/nido-rojos-ladilla-rusa-politica-y-audios-mp3_rf_122289467_1.html": [
-"culture.music",
+"music.flamenco",
 "politics.government"
 ],
 "https://www.ivoox.com/en/nirvana-espiritu-noventa-planazo-audios-mp3_rf_76862426_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/no-8216las-ninas8217-revuelta-de-audios-mp3_rf_102299875_1.html": [
 "work.jobs",
@@ -6984,7 +7070,7 @@
 ],
 "https://www.ivoox.com/en/no-callarem-vivir-condenado-tus-rimas-carne-audios-mp3_rf_94972989_1.html": [
 "politics.police-repression",
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/no-es-estetica-es-politica-vuelve-delgadez-audios-mp3_rf_171568882_1.html": [
 "feminism.body-reproduction",
@@ -7000,7 +7086,7 @@
 ],
 "https://www.ivoox.com/en/no-me-llame-follonero-llameme-evole-carne-cruda-audios-mp3_rf_122975750_1.html": [
 "media.journalism",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/no-puedo-mas-apagas-noticias-audios-mp3_rf_159232054_1.html": [
 "media.journalism",
@@ -7067,8 +7153,8 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/odio-carcoma-toundra-layla-martinez-planazo-audios-mp3_rf_82021766_1.html": [
-"culture.music",
-"culture.books"
+"music.rock",
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/odio-eterno-al-deporte-moderno-mundos-posibles-audios-mp3_rf_176425163_1.html": [
 "culture.sports",
@@ -7079,7 +7165,7 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/odisea-mujeres-ellas-tambien-viajan-tomo-y-audios-mp3_rf_79435212_1.html": [
-"culture.books",
+"culture.nonfiction",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/okuparlo-todo-recuperar-lo-nuestro-carne-cruda-1588-audios-mp3_rf_163711614_1.html": [
@@ -7087,7 +7173,7 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/oliver-laxe-rave-fin-del-audios-mp3_rf_149135884_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/opus-paraiso-fiscal-infierno-terrenal-carne-cruda-1402-audios-mp3_rf_134611042_1.html": [
 "ideas.religion",
@@ -7112,7 +7198,7 @@
 ],
 "https://www.ivoox.com/en/otra-espana-es-posible-santiago-alba-carne-cruda-audios-mp3_rf_69507181_1.html": [
 "ideas.philosophy",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/otro-israel-judios-contra-apartheid-carne-audios-mp3_rf_118665549_1.html": [
 "world.palestine-israel",
@@ -7181,7 +7267,7 @@
 "climate.disasters"
 ],
 "https://www.ivoox.com/en/paloma-chamorro-edad-oro-de-audios-mp3_rf_108411241_1.html": [
-"culture.film-tv",
+"culture.tv",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/panico-a-lo-woke-no-lo-invento-audios-mp3_rf_141542742_1.html": [
@@ -7191,7 +7277,8 @@
 "https://www.ivoox.com/en/pasar-pantalla-moviles-ordenadores-clase-audios-mp3_rf_150414058_1.html": [
 "science.tech",
 "ideas.generations",
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/pasionaria-increible-vida-dolores-ibarruri-carne-audios-mp3_rf_159660999_1.html": [
 "history.womens-history",
@@ -7218,7 +7305,7 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/pedro-vallin-si-espana-fuera-star-wars-carne-audios-mp3_rf_77635384_1.html": [
-"culture.film-tv",
+"culture.film",
 "politics.government"
 ],
 "https://www.ivoox.com/en/pegasus-a-quien-puede-espiar-estado-carne-audios-mp3_rf_86367131_1.html": [
@@ -7230,7 +7317,8 @@
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/pico-reja-fosa-prueba-exterminio-audios-mp3_rf_88423217_1.html": [
-"history.franco-memory"
+"history.franco-memory",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/pinchazos-que-os-pasa-hombres-carne-cruda-1088-audios-mp3_rf_92311430_1.html": [
 "feminism.violence",
@@ -7277,7 +7365,7 @@
 "history.ancient-medieval"
 ],
 "https://www.ivoox.com/en/por-criticar-regueton-puede-ser-racista-audios-mp3_rf_85094022_1.html": [
-"culture.music",
+"music.rap",
 "migration.racism"
 ],
 "https://www.ivoox.com/en/por-espana-va-bien-tu-no-audios-mp3_rf_166206964_1.html": [
@@ -7306,7 +7394,7 @@
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/por-te-vas-ghosting-los-audios-mp3_rf_161948999_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/por-tenemos-volver-a-hablar-de-audios-mp3_rf_180725818_1.html": [
@@ -7314,11 +7402,12 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/por-todo-mundo-ama-a-dolly-audios-mp3_rf_129275557_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/por-vox-quiere-educar-a-tus-hijos-audios-mp3_rf_110769187_1.html": [
 "media.far-right",
-"work.public-services"
+"work.public-services",
+"work.education"
 ],
 "https://www.ivoox.com/en/por-ya-no-hablamos-desahucios-carne-audios-mp3_rf_88117459_1.html": [
 "work.housing"
@@ -7413,7 +7502,8 @@
 ],
 "https://www.ivoox.com/en/puede-activismo-parar-genocidio-con-un-audios-mp3_rf_158151179_1.html": [
 "politics.activism",
-"world.palestine-israel"
+"world.palestine-israel",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/puede-inteligencia-artificial-sustituirnos-carne-cruda-1178-audios-mp3_rf_104480530_1.html": [
 "science.tech"
@@ -7423,11 +7513,11 @@
 "world.us"
 ],
 "https://www.ivoox.com/en/punk-nazis-cafeteras-un-podcast-para-unirlos-audios-mp3_rf_148202496_1.html": [
-"culture.music",
+"music.rock",
 "media.far-right"
 ],
 "https://www.ivoox.com/en/punk-no-ha-muerto-punk-ha-audios-mp3_rf_168707614_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/putinistan-maniobras-imperiales-oscuridad-carne-cruda-audios-mp3_rf_125315805_1.html": [
 "world.ukraine-russia",
@@ -7439,7 +7529,7 @@
 ],
 "https://www.ivoox.com/en/que-habia-mochila-labordeta-salvaje-audios-mp3_rf_99349711_1.html": [
 "climate.nature",
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/que-hace-joven-como-tu-una-audios-mp3_rf_68776283_1.html": [
 "ideas.generations",
@@ -7459,7 +7549,8 @@
 ],
 "https://www.ivoox.com/en/que-pasa-escuela-cuando-hay-una-audios-mp3_rf_182188308_1.html": [
 "work.public-services",
-"world.geopolitics"
+"world.geopolitics",
+"work.education"
 ],
 "https://www.ivoox.com/en/que-pasa-espana-mientras-miras-a-ucrania-audios-mp3_rf_83659763_1.html": [
 "politics.government"
@@ -7507,7 +7598,7 @@
 "media.journalism"
 ],
 "https://www.ivoox.com/en/quien-salvo-libros-quema-carne-audios-mp3_rf_116428519_1.html": [
-"culture.books",
+"culture.nonfiction",
 "history.franco-memory",
 "show.meta"
 ],
@@ -7526,7 +7617,7 @@
 "humor.sections"
 ],
 "https://www.ivoox.com/en/rap-no-se-toca-contra-raperos-audios-mp3_rf_174135805_1.html": [
-"culture.music",
+"music.rap",
 "media.far-right",
 "migration.racism"
 ],
@@ -7535,7 +7626,7 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/rave-bailando-margenes-carne-cruda-1145-audios-mp3_rf_101365444_1.html": [
-"culture.music",
+"music.other",
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/rearme-como-guerra-mata-tambien-al-planeta-audios-mp3_rf_126060273_1.html": [
@@ -7579,7 +7670,8 @@
 ],
 "https://www.ivoox.com/en/regalo-verano-orgullo-lgtbi-africa-amnistia-audios-mp3_rf_130892429_1.html": [
 "feminism.lgtbi",
-"world.africa"
+"world.africa",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/regla-parto-embarazo-esas-audios-mp3_rf_87446950_1.html": [
 "feminism.body-reproduction",
@@ -7593,7 +7685,7 @@
 "culture.radio-podcasts"
 ],
 "https://www.ivoox.com/en/reincidentes-ni-paso-atras-carne-cruda-890-audios-mp3_rf_70958067_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/remedios-zafra-autoexplotacion-precariedad-carne-cruda-897-audios-mp3_rf_71425943_1.html": [
 "work.jobs",
@@ -7619,14 +7711,15 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/rep-grison-la-perra-blanco-juntos-pero-audios-mp3_rf_176683111_1.html": [
-"culture.music"
+"music.rap",
+"music.rock"
 ],
 "https://www.ivoox.com/en/rep-humor-raro-ignatius-laura-marquez-laura-audios-mp3_rf_176683816_1.html": [
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/rep-ian-gibson-britanico-vivio-por-audios-mp3_rf_179445290_1.html": [
 "history.franco-memory",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/rep-la-infancia-gaza-arrancar-vida-audios-mp3_rf_176685895_1.html": [
 "world.palestine-israel"
@@ -7644,7 +7737,7 @@
 "politics.activism"
 ],
 "https://www.ivoox.com/en/rep-miguel-rellan-actor-total-audios-mp3_rf_179597901_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/rep-neurodivergentes-entender-mentes-diferentes-audios-mp3_rf_179071803_1.html": [
@@ -7655,7 +7748,7 @@
 "science.mental-health"
 ],
 "https://www.ivoox.com/en/rep-robe-druida-nos-ensancho-el-audios-mp3_rf_178877363_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/rep-un-eclipse-total-e-historico-espana-audios-mp3_rf_178776093_1.html": [
 "science.science"
@@ -7666,7 +7759,8 @@
 ],
 "https://www.ivoox.com/en/residencias-asi-dejaron-morir-carne-cruda-1098-audios-mp3_rf_93124121_1.html": [
 "work.public-services",
-"science.health"
+"science.health",
+"science.pandemic"
 ],
 "https://www.ivoox.com/en/residentes-vs-visitantes-malestar-ciudades-audios-mp3_rf_108487755_1.html": [
 "climate.tourism-cities",
@@ -7676,12 +7770,12 @@
 "show.year-review"
 ],
 "https://www.ivoox.com/en/revancha-del-extrarradio-kiko-amat-parquesvr-audios-mp3_rf_69352798_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.rap"
 ],
 "https://www.ivoox.com/en/revival-nostalgia-toma-y-daca-audios-mp3_rf_172456061_1.html": [
-"culture.film-tv",
-"culture.music",
+"culture.film",
+"music.other",
 "ideas.society"
 ],
 "https://www.ivoox.com/en/rey-voraz-estado-feroz-carne-cruda-audios-mp3_rf_134863639_1.html": [
@@ -7693,7 +7787,7 @@
 ],
 "https://www.ivoox.com/en/ricardo-moya-vs-el-hombre-que-se-enamoro-audios-mp3_rf_116356610_1.html": [
 "culture.radio-podcasts",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/ricos-famosos-fascinan-nuevo-mundo-audios-mp3_rf_82885159_1.html": [
 "work.economy",
@@ -7708,21 +7802,21 @@
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/robe-nos-ensanchaba-alma-carne-cruda-1593-audios-mp3_rf_164298167_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/roberto-saviano-8220yo-tengo-llaves-mi-audios-mp3_rf_184632316_1.html": [
-"culture.books",
+"culture.nonfiction",
 "media.journalism"
 ],
 "https://www.ivoox.com/en/rocio-carrasco-raquel-orantes-denuncia-televisada-audios-mp3_rf_96712414_1.html": [
 "feminism.violence",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/rodrigo-cortes-musical-del-holocausto-sesion-continua-audios-mp3_rf_79137928_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/rodrigo-cuevas-tanxugueiras-revuelta-folclorica-carne-audios-mp3_rf_119364297_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/rojava-utopia-libertaria-kurdos-carne-audios-mp3_rf_169391535_1.html": [
 "world.middle-east",
@@ -7737,7 +7831,7 @@
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/rozalen-crudo-directo-carne-cruda-audios-mp3_rf_105023931_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/rufian-republicano-corte-del-rey-audios-mp3_rf_136790237_1.html": [
 "politics.monarchy",
@@ -7748,10 +7842,10 @@
 "politics.elections"
 ],
 "https://www.ivoox.com/en/rufus-wainwright-mejor-cantante-del-mundo-carne-audios-mp3_rf_71884881_1.html": [
-"culture.music"
+"music.songwriters"
 ],
 "https://www.ivoox.com/en/ruidos-garaje-cuando-rock-se-audios-mp3_rf_119156110_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/ruina-soy-pringada-club-audios-mp3_rf_133848568_1.html": [
 "culture.comedy",
@@ -7764,7 +7858,7 @@
 "world.ukraine-russia"
 ],
 "https://www.ivoox.com/en/sabina-urraca-como-convertirse-escritora-tomo-y-audios-mp3_rf_149791190_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/sahara-ano-traicion-carne-cruda-audios-mp3_rf_95157540_1.html": [
 "world.sahara-morocco",
@@ -7788,7 +7882,7 @@
 ],
 "https://www.ivoox.com/en/samantha-hudson-obrera-clase-carne-cruda-916-audios-mp3_rf_75353255_1.html": [
 "feminism.lgtbi",
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/sanchez-feijoo-bipartidismo-reloaded-carne-cruda-1035-audios-mp3_rf_85146611_1.html": [
 "politics.elections"
@@ -7803,7 +7897,7 @@
 "politics.police-repression"
 ],
 "https://www.ivoox.com/en/sara-mesa-libro-mas-aclamado-2020-audios-mp3_rf_67427711_1.html": [
-"culture.books"
+"culture.fiction"
 ],
 "https://www.ivoox.com/en/sastre-facu-maldonado-historia-polihumor-audios-mp3_rf_128257768_1.html": [
 "culture.comedy",
@@ -7822,11 +7916,12 @@
 "climate.climate"
 ],
 "https://www.ivoox.com/en/ser-nino-gaza-infancias-rotas-el-audios-mp3_rf_160216342_1.html": [
-"world.palestine-israel"
+"world.palestine-israel",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/ser-querido-pipiolas-matar-al-padre-audios-mp3_rf_180359326_1.html": [
-"culture.film-tv",
-"culture.music"
+"culture.film",
+"music.rock"
 ],
 "https://www.ivoox.com/en/serigne-mbaye-refugiado-climatico-a-candidato-politico-audios-mp3_rf_68822306_1.html": [
 "migration.borders",
@@ -7841,7 +7936,7 @@
 "science.health"
 ],
 "https://www.ivoox.com/en/sicalipticas-cupleteras-copleras-otras-reinas-del-cabaret-audios-mp3_rf_80782550_1.html": [
-"culture.music",
+"music.flamenco",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/silvia-federici-caza-brujas-herstoricas-audios-mp3_rf_76776244_1.html": [
@@ -7862,12 +7957,13 @@
 ],
 "https://www.ivoox.com/en/sinsombrero-otras-disidencias-del-27-putomikel-audios-mp3_rf_94912138_1.html": [
 "history.womens-history",
-"culture.books"
+"culture.nonfiction"
 ],
 "https://www.ivoox.com/en/sionismo-ii-ideologia-para-genocidio-carne-cruda-audios-mp3_rf_162542032_1.html": [
 "world.palestine-israel",
 "history.other",
-"world.neocolonialism"
+"world.neocolonialism",
+"world.human-rights"
 ],
 "https://www.ivoox.com/en/sionismo-raices-del-supremacismo-judio-puto-mikel-audios-mp3_rf_159903243_1.html": [
 "world.palestine-israel",
@@ -7879,7 +7975,7 @@
 "ideas.generations"
 ],
 "https://www.ivoox.com/en/sirex-banda-mas-longeva-del-mundo-audios-mp3_rf_139937961_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/siria-se-libera-mundo-se-rompe-audios-mp3_rf_136719219_1.html": [
 "world.middle-east",
@@ -7915,10 +8011,12 @@
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/sorogoyen-autodefensa-bestias-sesion-continua-audios-mp3_rf_99832388_1.html": [
-"culture.film-tv"
+"culture.film",
+"culture.tv"
 ],
 "https://www.ivoox.com/en/sorrentino-gaspar-noe-la-casa-papel-audios-mp3_rf_76234775_1.html": [
-"culture.film-tv"
+"culture.film",
+"culture.tv"
 ],
 "https://www.ivoox.com/en/sos-colombia-violencia-no-cesa-carne-audios-mp3_rf_69825603_1.html": [
 "world.latin-america"
@@ -7928,7 +8026,7 @@
 "world.middle-east"
 ],
 "https://www.ivoox.com/en/stanich-peris-mencheta-universos-paralelos-carne-cruda-1618-audios-mp3_rf_168289871_1.html": [
-"culture.music",
+"music.rock",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/sudan-congo-guerras-no-ves-audios-mp3_rf_146710461_1.html": [
@@ -7936,7 +8034,7 @@
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/sugar-daddies-libro-no-es-amor-es-audios-mp3_rf_164466653_1.html": [
-"culture.books",
+"culture.fiction",
 "feminism.sex-love"
 ],
 "https://www.ivoox.com/en/sumar-acuerdo-desacuerdos-carne-cruda-1224-audios-mp3_rf_110209509_1.html": [
@@ -7947,7 +8045,7 @@
 "politics.left"
 ],
 "https://www.ivoox.com/en/supersubmarina-otras-vidas-perras-cara-b-audios-mp3_rf_129758614_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/supremacismo-judio-raices-del-sionismo-audios-mp3_rf_176684286_1.html": [
 "world.palestine-israel",
@@ -7967,7 +8065,7 @@
 ],
 "https://www.ivoox.com/en/tamano-importa-sr-tropical-sr-sanabria-audios-mp3_rf_161143061_1.html": [
 "science.science",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/tanques-mantequilla-hacer-armas-y-audios-mp3_rf_144156022_1.html": [
 "world.geopolitics",
@@ -7986,7 +8084,7 @@
 ],
 "https://www.ivoox.com/en/terapia-drogas-rock-and-roll-salud-audios-mp3_rf_125339821_1.html": [
 "science.mental-health",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/terapia-grupo-como-estamos-como-nos-audios-mp3_rf_185110998_1.html": [
 "politics.activism",
@@ -7998,7 +8096,7 @@
 "politics.government"
 ],
 "https://www.ivoox.com/en/terry-gilliam-monty-python-a-quijote-del-audios-mp3_rf_88568924_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.comedy"
 ],
 "https://www.ivoox.com/en/teruel-existe-teruel-resiste-carne-cruda-desde-allepuz-audios-mp3_rf_118204367_1.html": [
@@ -8012,7 +8110,7 @@
 "world.neocolonialism"
 ],
 "https://www.ivoox.com/en/the-autumn-defense-otra-cara-wilco-audios-mp3_rf_2970418_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/tienes-paquete-la-huella-tu-compra-audios-mp3_rf_106702963_1.html": [
 "climate.climate",
@@ -8028,7 +8126,7 @@
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/tigres-antonio-torre-barbara-lennie-audios-mp3_rf_161361363_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/tnt-trump-neofeudalismo-tecnocapitalismo-carne-cruda-1458-audios-mp3_rf_139021088_1.html": [
 "world.us",
@@ -8040,10 +8138,10 @@
 "science.mental-health"
 ],
 "https://www.ivoox.com/en/todas-revueltas-grison-carne-cruda-1620-audios-mp3_rf_168461805_1.html": [
-"culture.music"
+"music.rap"
 ],
 "https://www.ivoox.com/en/todo-saura-pintor-del-cine-sesion-continua-audios-mp3_rf_105390603_1.html": [
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/todos-foodies-obsesion-comida-carne-cruda-audios-mp3_rf_166806605_1.html": [
 "climate.food",
@@ -8130,7 +8228,7 @@
 ],
 "https://www.ivoox.com/en/ugo-sin-hache-8220-cuanta-gente-discapacidad-ves-audios-mp3_rf_180530422_1.html": [
 "ideas.society",
-"culture.film-tv"
+"culture.tv"
 ],
 "https://www.ivoox.com/en/ummo-cuando-ovnis-invadieron-espana-carne-cruda-audios-mp3_rf_103153864_1.html": [
 "history.other",
@@ -8148,15 +8246,15 @@
 ],
 "https://www.ivoox.com/en/un-punetazo-estomago-africa-atraviesa-la-audios-mp3_rf_149357690_1.html": [
 "world.africa",
-"culture.film-tv"
+"culture.film"
 ],
 "https://www.ivoox.com/en/una-casa-propia-libros-para-entrar-a-vivir-audios-mp3_rf_139385452_1.html": [
-"culture.books",
+"culture.fiction",
 "work.housing"
 ],
 "https://www.ivoox.com/en/una-melodia-improvisada-gaza-medicusmundi-carne-audios-mp3_rf_175022008_1.html": [
 "world.palestine-israel",
-"culture.music"
+"music.other"
 ],
 "https://www.ivoox.com/en/una-vision-critica-papa-critico-carne-audios-mp3_rf_145356077_1.html": [
 "ideas.religion"
@@ -8166,17 +8264,19 @@
 "show.year-review"
 ],
 "https://www.ivoox.com/en/underground-cosas-pasan-lugares-oscuros-ensalada-audios-mp3_rf_123141460_1.html": [
-"culture.music",
+"music.other",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/universidad-critica-clase-a-calle-audios-mp3_rf_129442117_1.html": [
 "ideas.generations",
 "politics.activism",
-"show.meta"
+"show.meta",
+"work.education"
 ],
 "https://www.ivoox.com/en/universidad-privatizacion-cum-laude-carne-cruda-1437-audios-mp3_rf_136749422_1.html": [
 "work.public-services",
-"ideas.generations"
+"ideas.generations",
+"work.education"
 ],
 "https://www.ivoox.com/en/urda-falla-alta-velocidad-carne-audios-mp3_rf_183198153_1.html": [
 "work.public-services"
@@ -8206,7 +8306,7 @@
 "history.franco-memory"
 ],
 "https://www.ivoox.com/en/valle-inclan-otros-punks-gallegos-ensalada-tropical-audios-mp3_rf_78499772_1.html": [
-"culture.books",
+"culture.fiction",
 "history.other"
 ],
 "https://www.ivoox.com/en/valor-de-la-montana-cap-1-el-audios-mp3_rf_118444726_1.html": [
@@ -8225,8 +8325,8 @@
 "show.meta"
 ],
 "https://www.ivoox.com/en/vamonos-fiesta-libros-se-bailan-tomo-audios-mp3_rf_130565829_1.html": [
-"culture.books",
-"culture.music"
+"culture.fiction",
+"music.other"
 ],
 "https://www.ivoox.com/en/varsovia-su-torre-comunista-su-casco-audios-mp3_rf_176663478_1.html": [
 "climate.tourism-cities",
@@ -8248,7 +8348,7 @@
 "world.latin-america"
 ],
 "https://www.ivoox.com/en/venganza-punks-vivien-goldman-bikini-audios-mp3_rf_70349884_1.html": [
-"culture.music",
+"music.rock",
 "feminism.movement"
 ],
 "https://www.ivoox.com/en/verano-azul-verdoso-pp-se-arrodilla-ante-audios-mp3_rf_111174285_1.html": [
@@ -8260,7 +8360,7 @@
 "politics.regions"
 ],
 "https://www.ivoox.com/en/viaje-a-fernando-fernan-gomez-artista-infinito-audios-mp3_rf_87955273_1.html": [
-"culture.film-tv",
+"culture.film",
 "culture.art-theater"
 ],
 "https://www.ivoox.com/en/vida-no-es-videojuego-menas-y-audios-mp3_rf_71200954_1.html": [
@@ -8290,7 +8390,7 @@
 "ideas.society"
 ],
 "https://www.ivoox.com/en/vuelta-al-mundo-ochenta-musicas-ensalada-audios-mp3_rf_135292517_1.html": [
-"culture.music",
+"music.other",
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/vuelva-usted-manana-racismo-ventanilla-efecto-llamada-audios-mp3_rf_164140467_1.html": [
@@ -8320,11 +8420,12 @@
 "world.geopolitics"
 ],
 "https://www.ivoox.com/en/yellow-mellow-nathy-peluso-teatro-audios-mp3_rf_25479566_1.html": [
-"culture.music",
+"music.rock",
+"music.rap",
 "show.meta"
 ],
 "https://www.ivoox.com/en/yerai-cortes-guitarrista-enamoro-a-c-audios-mp3_rf_143513271_1.html": [
-"culture.music"
+"music.flamenco"
 ],
 "https://www.ivoox.com/en/yo-acoso-yo-acuso-mar-desokupa-manos-audios-mp3_rf_137751132_1.html": [
 "politics.corruption-courts",
@@ -8335,7 +8436,7 @@
 "politics.corruption-courts"
 ],
 "https://www.ivoox.com/en/yo-soy-sylvia-plath-incandescente-fugaz-tomo-audios-mp3_rf_122770680_1.html": [
-"culture.books",
+"culture.fiction",
 "history.womens-history"
 ],
 "https://www.ivoox.com/en/yo-vieja-vejez-nos-hace-libres-carne-audios-mp3_rf_106533478_1.html": [
@@ -8347,11 +8448,11 @@
 "migration.racism"
 ],
 "https://www.ivoox.com/en/zahara-me-too-musica-espanola-audios-mp3_rf_70601271_1.html": [
-"culture.music",
+"music.rock",
 "feminism.violence"
 ],
 "https://www.ivoox.com/en/zahara-rabia-a-ternura-carne-audios-mp3_rf_140574553_1.html": [
-"culture.music"
+"music.rock"
 ],
 "https://www.ivoox.com/en/zapatero-otras-joyas-del-psoe-carne-cruda-audios-mp3_rf_175855233_1.html": [
 "politics.corruption-courts",

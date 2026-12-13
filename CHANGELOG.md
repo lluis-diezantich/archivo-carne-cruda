@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Música is now its own theme, split by genre: rock/pop/indie, rap and urban, flamenco/copla/folk, singer-songwriters, Latin American and other.
+- "Cine y televisión" is split into "Cine" and "Series y televisión"; "Libros y escritores" into "Novela y poesía" and "Ensayo y no ficción".
+- New subthemes: "Coronavirus y pandemia" (48 episodes), "Educación y universidad" (17) and "Derechos humanos y genocidios" (15).
 - New subtheme "Colonialismo actual y neocolonialismo" under Internacional (28 episodes: Sáhara, Palestina, extractivism, imperialism); the history subtheme is renamed "Historia colonial y esclavitud".
 - Sections: 33 recurring sections (Puto Mikel, Derroteros, Tomo y Lomo…) found in the titles, as a filter in the panel and a tag on each episode.
 - Guests: 555 people across 701 episodes, shown on each episode and clickable as a filter.
