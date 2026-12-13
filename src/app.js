@@ -53,26 +53,6 @@ function prepare(data) {
 }
 
 let loaded = false;
-
-const store = {
-  get(key, fallback) {
-    try {
-      const v = localStorage.getItem(key);
-      return v == null ? fallback : JSON.parse(v);
-    } catch {
-      return fallback;
-    }
-  },
-  set(key, value) {
-    try {
-      localStorage.setItem(key, JSON.stringify(value));
-    } catch {}
-  },
-};
-const SEEN_KEY = "cc-listened";
-const HIDE_KEY = "cc-hide-listened";
-let seen = new Set(store.get(SEEN_KEY, []));
-let hideSeen = store.get(HIDE_KEY, false) === true;
 const state = {
   themes: new Set(),
   subs: new Set(),
@@ -99,7 +79,6 @@ function filtered(skip) {
   const words = state.q ? state.q.split(/\s+/) : [];
   return EPS.filter(
     e =>
-      (!hideSeen || !seen.has(e.u)) &&
       (skip === "year" || !state.year || e.y === state.year) &&
       (skip === "secs" || !state.secs.size || e.sec.some(s => state.secs.has(s))) &&
       (!state.guests.size || e.g.some(g => state.guests.has(g))) &&
@@ -231,13 +210,8 @@ function renderSummary(total) {
   state.guests.forEach(g => pills.push(pill(260, `g:${g}`, g)));
   if (state.year) pills.push(pill(4, "year", state.year));
   if (state.q) pills.push(pill(220, "q", `“${state.raw}”`));
-  const nSeen = EPS.filter(e => seen.has(e.u)).length;
-  const toggle =
-    nSeen || hideSeen
-      ? `<button class="seen-toggle" id="hideSeen" aria-pressed="${hideSeen}">${hideSeen ? "Mostrar" : "Ocultar"} escuchados <span class="n">${count(nSeen)}</span></button>`
-      : "";
   $("summary").innerHTML =
-    `<strong>${count(total)}</strong> episodios${pills.length ? " ·" : ""} ${pills.join("")}${toggle}`;
+    `<strong>${count(total)}</strong> episodios${pills.length ? " ·" : ""} ${pills.join("")}`;
   $("reset").hidden = !pills.length;
   $("done").textContent = `Ver ${count(total)} episodios`;
 }
@@ -249,9 +223,7 @@ function row(e) {
       .map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${esc(s)}">${esc(LABEL[s] || s)}</button>`)
       .join("") +
     e.g.map(g => `<button class="tag guest" data-g="${esc(g)}">con ${esc(g)}</button>`).join("");
-  const on = seen.has(e.u);
-  return `<div class="row${on ? " seen" : ""}" style="--h:${e.s[0] ? hue(e.s[0]) : 0}" data-u="${esc(e.u)}">
-    <button class="check" aria-pressed="${on}" aria-label="Escuchado: ${esc(e.t)}" title="${on ? "Escuchado" : "Marcar como escuchado"}"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  return `<div class="row" style="--h:${e.s[0] ? hue(e.s[0]) : 0}">
     <time datetime="${e.d}">${e.nice}</time>
     <a class="title" href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>
     <div class="tags">${tags}</div>
@@ -394,36 +366,7 @@ $("years").onclick = ev => {
   state.year = state.year === b.dataset.y ? null : b.dataset.y;
   refresh();
 };
-function toggleSeen(row) {
-  const u = row.dataset.u;
-  seen.has(u) ? seen.delete(u) : seen.add(u);
-  store.set(SEEN_KEY, [...seen]);
-  if (hideSeen) {
-    const rows = [...$("list").querySelectorAll(".row")];
-    const i = rows.indexOf(row);
-    render();
-    const next = $("list").querySelectorAll(".row .check")[i];
-    (next || $("q")).focus({ preventScroll: true });
-    return;
-  }
-  const on = seen.has(u);
-  row.classList.toggle("seen", on);
-  const b = row.querySelector(".check");
-  b.setAttribute("aria-pressed", on);
-  b.title = on ? "Escuchado" : "Marcar como escuchado";
-  renderSummary(filtered().length);
-}
-
-addEventListener("storage", ev => {
-  if (ev.key !== SEEN_KEY && ev.key !== HIDE_KEY) return;
-  seen = new Set(store.get(SEEN_KEY, []));
-  hideSeen = store.get(HIDE_KEY, false) === true;
-  render();
-});
-
 $("list").onclick = ev => {
-  const check = ev.target.closest(".check");
-  if (check) return toggleSeen(check.closest(".row"));
   const b = ev.target.closest(".tag");
   if (!b) return;
   if (b.dataset.sec) addFilter("sec", b.dataset.sec);
@@ -446,13 +389,6 @@ $("suggest").onclick = ev => {
   $("q").focus();
 };
 $("summary").onclick = ev => {
-  if (ev.target.closest("#hideSeen")) {
-    hideSeen = !hideSeen;
-    store.set(HIDE_KEY, hideSeen);
-    refresh();
-    $("hideSeen")?.focus();
-    return;
-  }
   const b = ev.target.closest(".pill");
   if (b) removeFilter(b.dataset.x);
 };

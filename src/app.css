@@ -554,7 +554,7 @@ button {
 .row {
   --c: hsl(var(--h) var(--sat) var(--lit));
   display: grid;
-  grid-template-columns: 110px 1fr auto;
+  grid-template-columns: 110px 1fr;
   gap: 4px 18px;
   padding: 12px 18px;
   border-top: 1px solid var(--line);
@@ -584,57 +584,6 @@ button {
   height: 7px;
   border-radius: 50%;
   background: var(--c);
-}
-.check {
-  grid-column: 3;
-  grid-row: 1 / span 2;
-  align-self: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  border: 1.5px solid color-mix(in srgb, var(--muted) 45%, transparent);
-  background: var(--surface);
-  color: transparent;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition:
-    background 0.15s,
-    color 0.15s,
-    border-color 0.15s;
-}
-.check:hover {
-  border-color: var(--muted);
-  color: var(--muted);
-}
-.row.seen .check {
-  background: var(--fg);
-  border-color: var(--fg);
-  color: var(--bg);
-}
-.row.seen a.title {
-  color: var(--muted);
-}
-.seen-toggle {
-  margin-left: auto;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 999px;
-  padding: 4px 12px;
-  font-size: 12.5px;
-  cursor: pointer;
-}
-.seen-toggle .n {
-  color: var(--muted);
-  margin-left: 4px;
-}
-.seen-toggle[aria-pressed="true"] {
-  background: var(--fg);
-  border-color: var(--fg);
-  color: var(--bg);
-}
-.seen-toggle[aria-pressed="true"] .n {
-  color: inherit;
 }
 .row a.title {
   color: var(--fg);
@@ -742,15 +691,10 @@ button {
     margin: 0 10px;
   }
   .row {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr;
   }
   .tags {
     grid-column: 1;
-  }
-  .check {
-    grid-column: 2;
-    grid-row: 1 / span 3;
-    align-self: start;
   }
   .search kbd {
     display: none;
