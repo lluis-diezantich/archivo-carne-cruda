@@ -3,7 +3,7 @@
 ## Fix a tag
 
 1. Find the episode's iVoox link in `episodes.tsv`.
-2. In `tags.json`, change the list for that link. Use 1–3 subtheme ids from `taxonomy.json`.
+2. In `tags.json`, change the list for that link. Use 1–4 subtheme ids from `taxonomy.json`.
 3. Run `python3 build.py`. It fails if an id does not exist.
 4. Open a pull request.
 

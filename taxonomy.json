@@ -92,6 +92,10 @@
         "label": "África"
       },
       {
+        "id": "world.neocolonialism",
+        "label": "Colonialismo actual y neocolonialismo"
+      },
+      {
         "id": "world.europe",
         "label": "Europa y UE"
       },
@@ -201,7 +205,7 @@
       },
       {
         "id": "history.colonialism",
-        "label": "Colonialismo y esclavitud"
+        "label": "Historia colonial y esclavitud"
       },
       {
         "id": "history.ancient-medieval",
