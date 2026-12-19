@@ -14,6 +14,16 @@ test("shows the first page of episodes", async ({ page }) => {
   expect(Number((await total(page).textContent()).replace(/\D/g, ""))).toBeGreaterThan(2000);
 });
 
+test("marks an episode as listened and keeps it after reload", async ({ page }) => {
+  const dot = rows(page).first().locator(".dot");
+  await dot.click();
+  await expect(rows(page).first()).toHaveClass(/heard/);
+  await page.reload();
+  await expect(dot).toHaveAttribute("aria-pressed", "true");
+  await dot.click();
+  await expect(rows(page).first()).not.toHaveClass(/heard/);
+});
+
 test("theme, subtheme, pill and reset filters", async ({ page, isMobile }) => {
   const all = await total(page).textContent();
   await page.locator('#chips [data-t="history"]').click();

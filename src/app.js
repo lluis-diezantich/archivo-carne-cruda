@@ -23,6 +23,14 @@ const count = n => n.toLocaleString("es-ES");
 
 const hue = id => HUE[themeOf(id)] ?? 0;
 
+const heard = new Set(JSON.parse(localStorage.getItem("heard") || "[]"));
+function setHeard(row, u, on) {
+  on ? heard.add(u) : heard.delete(u);
+  localStorage.setItem("heard", JSON.stringify([...heard]));
+  row.classList.toggle("heard", on);
+  row.querySelector(".dot").setAttribute("aria-pressed", on);
+}
+
 function prepare(data) {
   TAXONOMY = data.taxonomy;
   TAXONOMY.forEach((t, i) => {
@@ -210,8 +218,9 @@ function row(e) {
     e.s
       .map(s => `<button class="tag" style="--h:${hue(s)}" data-s="${esc(s)}">${esc(LABEL[s] || s)}</button>`)
       .join("");
-  return `<div class="row" style="--h:${e.s[0] ? hue(e.s[0]) : 0}">
-    <time datetime="${e.d}">${e.nice}</time>
+  const on = heard.has(e.u);
+  return `<div class="row${on ? " heard" : ""}" data-u="${esc(e.u)}" style="--h:${e.s[0] ? hue(e.s[0]) : 0}">
+    <time datetime="${e.d}"><button class="dot" aria-pressed="${on}" aria-label="Escuchado"></button>${e.nice}</time>
     <a class="title" href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>
     <div class="tags">${tags}</div>
   </div>`;
@@ -399,6 +408,9 @@ $("years").onclick = ev => {
   refresh();
 };
 $("list").onclick = ev => {
+  const r = ev.target.closest(".row");
+  if (ev.target.closest(".dot")) return setHeard(r, r.dataset.u, !heard.has(r.dataset.u));
+  if (ev.target.closest("a.title")) setHeard(r, r.dataset.u, true);
   const b = ev.target.closest(".tag");
   if (!b) return;
   if (b.dataset.sec) addFilter("sec", b.dataset.sec);
