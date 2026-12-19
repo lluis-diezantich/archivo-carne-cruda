@@ -63,6 +63,16 @@ test("year filter", async ({ page, isMobile }) => {
   await expect(page.locator("#list time").first()).toHaveAttribute("datetime", /^2020-/);
 });
 
+test("remembers filters after reload", async ({ page, isMobile }) => {
+  await page.locator('#chips [data-t="history"]').click();
+  if (isMobile) await page.locator("#xpand").click();
+  await page.locator('#years [data-y="2020"]').click();
+  const before = await total(page).textContent();
+  await page.reload();
+  await expect(total(page)).toHaveText(before);
+  await expect(page.locator("#list time").first()).toHaveAttribute("datetime", /^2020-/);
+});
+
 test("phone panel opens, locks the page and closes with Escape", async ({ page, isMobile }) => {
   test.skip(!isMobile, "phone only");
   const panel = page.locator("#panel");

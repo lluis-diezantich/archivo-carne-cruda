@@ -258,8 +258,28 @@ function restoreFocus(spot) {
   next.focus({ preventScroll: true });
 }
 
+function saveFilters() {
+  const { themes, subs, secs, auto, year, raw } = state;
+  localStorage.setItem(
+    "filters",
+    JSON.stringify({ themes: [...themes], subs: [...subs], secs: [...secs], auto: [...auto], year, raw }),
+  );
+}
+function loadFilters() {
+  const f = JSON.parse(localStorage.getItem("filters") || "null");
+  if (!f) return;
+  const known = id => id in LABEL;
+  f.themes.filter(known).forEach(t => state.themes.add(t));
+  f.subs.filter(known).forEach(s => state.subs.add(s));
+  f.auto.filter(known).forEach(t => state.auto.add(t));
+  f.secs.filter(s => s in SECTION).forEach(s => state.secs.add(s));
+  if (YEARS.includes(f.year)) state.year = f.year;
+  if (f.raw) setQuery(f.raw);
+}
+
 function render() {
   if (!loaded) return;
+  saveFilters();
   const spot = focusSpot();
   renderChips();
   renderSections();
@@ -478,6 +498,7 @@ fetch("data.json")
   })
   .then(data => {
     prepare(data);
+    loadFilters();
     loaded = true;
     render();
   })
